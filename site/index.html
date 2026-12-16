@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RageShip helps you turn an idea into software you can try, change, and hand off without giving up creative control.">
+<link rel="icon" href="assets/rageship-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<title>RageShip — Build out loud. Stay in control.</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main"><a class="brand" href="#main"><img src="assets/rageship-mark.svg" alt="" width="34" height="34">RageShip</a><a href="#install">Get started</a><a href="#docs">Docs</a></nav></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="headline">
+<div><p class="label">OPEN-SOURCE SKILL / FIELD NOTES 002</p><h1 id="headline">Build out loud.<br> Stay in control.</h1><p class="lead">You direct. RageShip brings the engineering.</p><p>Add RageShip to an AI coding tool like Codex or Claude Code. Then tell it what you want to make, in words you’d actually use. Try a private preview, tell it what feels off, and decide when it’s ready to ship. No technical background needed.</p>
+<div class="links"><a class="cta" href="#install">Add RageShip</a><a href="#garage">See how it works</a></div></div>
+<figure><img src="assets/rageship-hero.svg" width="1000" height="385" alt="Garage zine illustration of a hand-built robot with a salvaged wheel."><figcaption>FIG. 01 / THE GARAGE</figcaption></figure>
+</section>
+<section class="garage" id="garage"><div class="wrap">
+<p class="label">01 / THE CREATOR LOOP</p><h2>“Give C the wheels from B.”</h2><p class="lede">A walkthrough, not a live build. Here’s what you’d ask for and what RageShip would have the agent do.</p>
+<div class="cards">
+<article><p class="label">01 / ASK</p><h3>Keep the whole idea.</h3><p>“Build a robot city with a garage where I can compare three builds.” The agent can split up the engineering without cutting the city from the plan.</p></article>
+<article><p class="label">02 / TRY</p><h3>Make it yours.</h3><p>Walk through the garage preview and try the builds. Ask for C with B’s wheels. The agent makes a new version, keeps the originals, and checks that the unchanged parts stay put.</p></article>
+<article><p class="label">03 / DECIDE</p><h3>Pick it, undo it, ship it.</h3><p>Go back, keep iterating, or approve that design. “Looks good” doesn’t publish anything; shipping still takes separate approval.</p></article>
+</div>
+<fieldset class="compare">
+<legend>Try the wheel swap</legend>
+<p>Choose a version to compare the wheels. The body stays the same.</p>
+<input type="radio" name="garage-preview" id="original" checked>
+<label for="original">Original C</label>
+<input type="radio" name="garage-preview" id="hybrid">
+<label for="hybrid">C with B’s wheels</label>
+<div class="compare-views">
+<figure class="original"><svg viewBox="0 0 180 100" width="180" height="100" role="img" aria-label="Robot C with its original small cream wheels."><path d="M66 23h48v52H66z" fill="#ff728e" stroke="#24122c" stroke-width="4"/><path d="M90 23V12m-12 30h2m19 0h2m-22 16h22" stroke="#24122c" stroke-width="4" stroke-linecap="round"/><g fill="#fff1db" stroke="#24122c" stroke-width="4"><circle cx="65" cy="74" r="10"/><circle cx="115" cy="74" r="10"/></g><path d="M39 92h102" stroke="#24122c" stroke-width="2"/></svg><figcaption>Original C / small wheels</figcaption></figure>
+<figure class="hybrid"><svg viewBox="0 0 180 100" width="180" height="100" role="img" aria-label="The same robot body with larger pink wheels from B."><path d="M66 23h48v52H66z" fill="#ff728e" stroke="#24122c" stroke-width="4"/><path d="M90 23V12m-12 30h2m19 0h2m-22 16h22" stroke="#24122c" stroke-width="4" stroke-linecap="round"/><g fill="#ff728e" stroke="#24122c" stroke-width="4"><circle cx="65" cy="74" r="17"/><circle cx="115" cy="74" r="17"/></g><path d="M39 92h102" stroke="#24122c" stroke-width="2"/></svg><figcaption>C with B’s wheels / larger wheels</figcaption></figure>
+</div></fieldset></div></section>
+<section class="wrap section" aria-labelledby="roles"><p class="label">02 / WHO DOES WHAT</p><h2 id="roles">You keep the controls.</h2><div class="split">
+<div><h3>You set the direction</h3><p>What you want to build, how it should feel, which version to keep, and whether to ship. Use chat or a voice turn you explicitly submit in a compatible host.</p></div>
+<div><h3>The agent handles the engineering</h3><p>Turn requests into requirements, plan the architecture, use Git, and bring in domain specialists where available. Replay the actual user journey, check sensitive changes and performance, and keep the decisions and evidence in portable Markdown.</p></div>
+</div><p class="note">RageShip provides workflow guidance. It doesn’t listen in the background, supply a game engine, host your app, or grant anyone publishing access. Preview and testing capabilities depend on your coding agent and project.</p></section>
+<section class="wrap section" id="install"><p class="label">03 / INSTALL</p><h2>Start with your own idea.</h2><div class="split">
+<div><h3>Ask your coding agent</h3><blockquote>Install RageShip for this project from https://github.com/moathabuhamad/rageship. Put the skill in this project’s skill folder, not in my global settings. Tell me how to invoke it.</blockquote></div>
+<div><h3>Or use the terminal</h3><p>From your project directory, with Node.js:</p><pre><code>npx skills add moathabuhamad/rageship --skill rageship</code></pre><p>Choose your host. Invoke <code>$rageship</code> in Codex or <code>/rageship</code> in Claude Code.</p></div>
+</div></section>
+<section class="wrap section" id="docs"><p class="label">04 / UNDER THE HOOD</p><h2>Take a closer look.</h2><p class="lede">The full workflow, from the first request to a project another team can take over.</p><ul class="docs">
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/SKILL.md">Skill entry point</a><span>The complete workflow and principal guardrails.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/creator-control.md">Creator control</a><span>Scope, comparison, undo, stop, and exact release approval.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/creator-experience.md">Requirements</a><span>Acceptance journeys and review without distracting playtests.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/architecture.md">Architecture</a><span>Technical boundaries, clean code, and decisions.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/domain-research.md">Domain research</a><span>Relevant, source-backed briefs for game, commerce, and other specialists.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/swarm.md">Agent coordination</a><span>Bounded parallel work, ownership, and integration.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/project-memory.md">Project memory</a><span>Portable Markdown for intent, decisions, and the current preview.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/preview-evidence.md">Verification</a><span>Evidence tied to the exact candidate revision.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/security-review.md">Security review</a><span>Defensive, independent review for sensitive changes.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/performance.md">Performance</a><span>Set budgets and measure the actual user journey.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/team-handoff.md">Release & handoff</a><span>Setup, verification, operations, and recovery for the next team.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/review-gallery.md">Review gallery</a><span>Compare, combine, and preserve creative variations.</span></li>
+<li><a href="https://github.com/moathabuhamad/rageship/blob/main/rageship/references/quality-and-release.md">Release checks</a><span>Decide separately whether the verified revision is ready to publish.</span></li>
+</ul></section>
+</main><footer><div class="wrap"><span>RageShip / MIT open source</span><a href="https://github.com/moathabuhamad/rageship">View on GitHub</a></div></footer>
+</body></html>

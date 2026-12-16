@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+
+Makes creator control an explicit part of the workflow: preserve the creator's requested scope and unchanged decisions, show comparable private revisions, recover or undo targeted edits, and separate design acceptance from approval to ship the exact build to the exact destination. Introduces the RageShip preview-ship mark, updated README, and deployable static landing page.
+
 ## 0.7.0
 
 Adds domain-specific research briefs for substantive changes. The coordinator routes by product domain and stack, gives each specialist the relevant versioned rules, and ties review and handoff to checks on the actual candidate.

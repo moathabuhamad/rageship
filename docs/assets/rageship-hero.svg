@@ -12,9 +12,9 @@
   <path fill="url(#dots)" opacity=".21" d="M650 30h332v324H633z"/>
   <path d="M315 30l-11 322M326 30l-10 322" stroke="#282139" stroke-width="2"/>
   <g fill="#282139" font-family="ui-monospace,monospace" font-size="16" font-weight="800" letter-spacing="2">
-    <text x="44" y="65">FIELD NOTES / 001</text>
-    <text x="44" y="293">FOR PEOPLE WHO</text>
-    <text x="44" y="317">BUILD OUT LOUD.</text>
+    <text x="44" y="65">FIELD NOTES / 002</text>
+    <text x="44" y="293">BUILD OUT LOUD.</text>
+    <text x="44" y="317">STAY IN CONTROL.</text>
     <text x="815" y="337">REV C / GARAGE</text>
   </g>
   <g fill="#211a2d" font-family="system-ui,sans-serif" font-weight="1000" font-style="italic">
@@ -51,4 +51,5 @@
   <g fill="#fff1d9" font-family="ui-monospace,monospace" font-size="25" font-weight="900" transform="rotate(-4 774 162)">
     <text x="767" y="152">GIVE IT</text><text x="767" y="182">B’S WHEELS.</text>
   </g>
+  <g transform="translate(239 275) scale(.77)"><rect width="64" height="64" rx="14" fill="#FFF1DB"/><path d="M14 31 49 16 41 41 31 34 25 43 23 35Z" fill="#FF728E" stroke="#24122C" stroke-width="2.6" stroke-linejoin="round"/><path d="m23 35 26-19-18 18-6 9" fill="none" stroke="#24122C" stroke-width="2.6" stroke-linejoin="round"/><path d="M14 50h36" stroke="#24122C" stroke-width="3.2" stroke-linecap="round"/><circle cx="34" cy="50" r="4.3" fill="#24122C"/></g>
 </svg>

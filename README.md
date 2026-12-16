@@ -1,16 +1,16 @@
 # RageShip
 
-![RageShip garage zine: a scrappy robot wears a salvaged wheel under the note “Give it B’s wheels.”](docs/assets/rageship-hero.svg)
+**Build out loud. Stay in control.**
 
-**You're the creative director. Your coding agent is the engineering team.**
+![RageShip garage zine: a hand-built robot gets a salvaged wheel under the note “Give it B’s wheels.”](docs/assets/rageship-hero.svg)
 
-Describe the thing you want in your own words. RageShip is an open-source skill that gives your coding agent a way to turn that brief into a design, a private build you can play with, and a repo someone else can actually take over.
+RageShip is a free, open-source skill for coding agents. Describe the software you want in your own words, even if you don't code. Try it privately, tell the agent what feels off, and decide what to keep or ship. The agent handles the engineering and leaves a project someone else can pick up.
 
-> **You:** “I want a whole robot city. Put the three builds in a garage. Give C the wheels from B. Don’t publish it.”
+> **You:** “I want a whole robot city. Put three robot designs in a garage. Give C the wheels from B. Keep the lighting. Don’t publish it.”
 >
-> **RageShip:** Keep the whole city in scope. Split the engineering, not the vision. Save the original variants, build a new revision, and replay the garage visit in that revision before saying it works.
+> **RageShip:** Keep the city as the goal. Make a new robot without overwriting the originals. Check the wheels and lighting on the new preview. Leave publishing alone.
 
-*Illustrative prompt, not a recorded run.* [Install](#install) · [What the skill does](#what-the-skill-does)
+*Illustrative example, not a recorded run.* [Install](#install) · [How it works](#how-it-works) · [Inside the skill](#inside-the-skill)
 
 ## Install
 
@@ -26,7 +26,15 @@ Prefer to ask your coding agent? Paste this:
 
 > Install RageShip for this project from https://github.com/moathabuhamad/rageship. Put the skill in this project’s skill folder for your host, not in my global settings. Tell me how to invoke it.
 
-## What the skill does
+## How it works
+
+1. **Say what you want.** Type or submit a voice turn through your coding agent. You don't need a spec. RageShip turns the brief into something the team can build and check without shrinking the idea.
+2. **Try it, change it, keep what works.** The agent checks what fits your project, picks the relevant specialists, and shows a private preview when your tools support one. Compare options, borrow a detail, or say “undo that.” It's your call, not the agent's.
+3. **Check it and decide what ships.** The agent tests the actual path and tells you what passed, what was simulated, and what it couldn't verify. Liking a preview doesn't publish it. Publishing needs separate approval for the exact build and destination.
+
+[Creator control contract](rageship/references/creator-control.md) · [Review gallery](rageship/references/review-gallery.md)
+
+## Inside the skill
 
 | Job | What RageShip asks the agent to do |
 | --- | --- |
@@ -41,4 +49,4 @@ Prefer to ask your coding agent? Paste this:
 
 Use text or a voice turn your host explicitly submits. RageShip does not listen to background audio, install a Roblox integration, host your app, or grant access to publish. It is workflow guidance, not a security boundary.
 
-[Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
+[Skill instructions](rageship/SKILL.md) · [Landing page source and deploy guide](site/README.md) · [Brand kit](docs/brand.md) · [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
