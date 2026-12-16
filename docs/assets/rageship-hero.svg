@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="288" viewBox="0 0 1000 288" role="img" aria-labelledby="title description">
+  <title id="title">RageShip</title>
+  <desc id="description">A lime voice waveform turns into a private preview and a checked verification card on a dark blue background.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#21334A" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="288" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#101B2C" d="M0 0h1000v288H0z"/>
+    <path fill="url(#grid)" d="M550 0h450v288H550z"/>
+    <path d="M0 0H1000" stroke="#C9F977" stroke-width="10"/>
+    <path d="M539 42v204" stroke="#344963" stroke-width="1"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text x="54" y="77" fill="#C9F977" font-size="18" font-weight="700" letter-spacing="3">CREATOR-LED BUILD WORKFLOW</text>
+      <text x="50" y="155" fill="#F6FAFF" font-size="78" font-weight="800" letter-spacing="-4">RageShip</text>
+      <text x="55" y="205" fill="#D6E4F3" font-size="30" font-weight="600">Talk big. Ship right.</text>
+    </g>
+    <g fill="#101B2C" stroke="#536B87" stroke-width="2">
+      <rect x="578" y="91" width="112" height="106" rx="12"/>
+      <rect x="711" y="91" width="112" height="106" rx="12"/>
+      <rect x="844" y="91" width="112" height="106" rx="12"/>
+    </g>
+    <g fill="none" stroke="#C9F977" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M597 133h8l6 8 8-20 8 27 8-34 7 28 7-14 6 5h16"/>
+      <rect x="731" y="115" width="72" height="37" rx="5"/>
+      <path d="M759 124l17 10-17 10z"/>
+      <path d="M868 133l8 8 15-17m8 10h31"/>
+      <path d="M694 145h12m121 0h12" stroke="#7C94AE"/>
+    </g>
+    <g fill="#E4EDF7" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700">
+      <text x="634" y="177">PROMPT</text>
+      <text x="767" y="177">PREVIEW</text>
+      <text x="900" y="177">VERIFY</text>
+    </g>
+    <g stroke="#536B87" stroke-width="1" fill="none">
+      <path d="M578 224v8h378v-8"/>
+    </g>
+  </g>
+</svg>
