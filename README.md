@@ -1,67 +1,47 @@
 # RageShip
 
-![RageShip: Talk big. Ship right. A voice prompt leads to a preview and a verification check.](docs/assets/rageship-hero.svg)
+![RageShip garage zine: a scrappy robot wears a salvaged wheel under the note “Give it B’s wheels.”](docs/assets/rageship-hero.svg)
 
-**Describe the game or app you want. Play the preview. Change what feels wrong.**
+**You're the creative director. Your coding agent is the engineering team.**
 
-RageShip is an open-source skill for coding agents. You direct the work in plain language; the agent turns your feedback into testable changes and leaves a handoff for the next engineer.
+Describe the thing you want in your own words. RageShip is an open-source skill that gives your coding agent a way to turn that brief into a design, a private build you can play with, and a repo someone else can actually take over.
 
-[Install](#install) · [See the workflow](#what-rageship-adds) · [Read the evidence](docs/evidence.md)
-
-## “Keep A’s layout. Give it B’s colors.”
-
-*Illustrative dialogue using fake game-jam data. This is not a recorded run or a benchmark result.*
-
-> **You:** Build a private countdown screen for a game jam. Put two styles side by side so I can compare them. Don't publish anything.
+> **You:** “I want a whole robot city. Put the three builds in a garage. Give C the wheels from B. Don’t publish it.”
 >
-> **Agent:** Preview A has a big countdown; B uses brighter colors. Both are still private.
->
-> **You:** Keep A’s layout, use B’s colors, and keep both originals.
->
-> **Agent:** The hybrid is preview C. A and B are unchanged. I replayed “open the comparison and switch between all three.” That passed locally. A real-device check is still open; nothing was published.
+> **RageShip:** Keep the whole city in scope. Split the engineering, not the vision. Save the original variants, build a new revision, and replay the garage visit in that revision before saying it works.
+
+*Illustrative prompt, not a recorded run.* [Install](#install) · [What the skill does](#what-the-skill-does) · [What we've tested](#what-weve-tested)
 
 ## Install
 
-From the root of **the project you want to work on**, use the matching folder and invocation:
-
-| Host | Set `host_dir` to | Invoke |
-| --- | --- | --- |
-| [Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills` | `$rageship` |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills` | `/rageship` |
-
-The Git and POSIX shell commands below copy **v0.6.1** into that project only. They do not execute downloaded scripts or replace an existing install. For Claude Code, change the first line before running.
+From your project directory, with Node.js and [Vercel's Skills CLI](https://github.com/vercel-labs/skills):
 
 ```sh
-host_dir=.agents/skills
-(
-  set -eu
-  if [ -e "$host_dir/rageship" ] || [ -L "$host_dir/rageship" ]; then
-    printf '%s\n' "RageShip already exists at $host_dir/rageship. Review it before replacing it." >&2
-    exit 1
-  fi
-  tmp=$(mktemp -d)
-  trap 'rm -rf -- "$tmp"' EXIT
-  git clone --depth 1 --branch v0.6.1 https://github.com/moathabuhamad/rageship.git "$tmp/source"
-  mkdir -p "$host_dir"
-  cp -R "$tmp/source/rageship" "$host_dir/rageship"
-)
+npx skills add moathabuhamad/rageship --skill rageship
 ```
 
-Open the project in your coding agent, invoke the skill, and try the first prompt above. You can type or use a voice turn your host explicitly submits. RageShip does not supply a microphone or interpret recordings on its own.
+Choose your coding agent when prompted. Invoke **`$rageship`** in [Codex](https://learn.chatgpt.com/docs/build-skills) or **`/rageship`** in [Claude Code](https://code.claude.com/docs/en/skills). Try the prompt above, or describe something of your own.
 
-## What RageShip adds
+No Node.js? Download the [tagged source ZIP](https://github.com/moathabuhamad/rageship/releases/tag/v0.6.1), unzip it, and copy the inner `rageship/` folder to `.agents/skills/` for Codex or `.claude/skills/` for Claude Code. Review the [skill instructions](rageship/SKILL.md) before installing into a project with sensitive access.
 
-1. **Keep the vision.** If the goal is a whole city, the agent can split up the engineering without shrinking the preview to a single street.
-2. **Compare before changing.** Label variations, preserve the originals, and tie feedback to the exact preview you meant.
-3. **Check the real journey.** Replay what a user does, distinguish working features from mocks and skipped checks, and keep publishing a separate decision.
-4. **Leave a handoff, not a chat log.** Keep requirements, architectural decisions, evidence, and recovery steps in the repo.
+## What the skill does
 
-RageShip is [instructions for a coding agent](rageship/SKILL.md), not hosting, isolation, a permission boundary, or a Roblox Studio integration. Review skills before installing them into a project with sensitive access. The skill has no service, API key, or package dependencies. Python 3 is only needed for the optional local checkers and tests.
+| Job | What RageShip asks the agent to do |
+| --- | --- |
+| **Product & requirements** | Turn a messy brief into a user journey, constraints, and acceptance checks. Ask one question when the answer changes the build; otherwise work from an explicit assumption. [Requirements & creator experience](rageship/references/creator-experience.md) |
+| **Software architect** | Pick a design that fits the constraints, define component boundaries and data flow, and record tradeoffs as architecture decision records. Divide the engineering without cutting the creator’s scope. [Architecture & clean code](rageship/references/architecture.md) |
+| **Design & feedback** | Label variations, keep the originals, and apply feedback to the exact preview the creator meant. Give the creator something to try, not a list of implementation details. [Review gallery](rageship/references/review-gallery.md) |
+| **Project memory** | Keep the brief, last accepted preview, decisions, and test evidence in Markdown in the repo. A fresh agent can pick up where you left off without an old chat or a hosted wiki. Raw voice and secrets stay out. [Project memory](rageship/references/project-memory.md) |
+| **Agent management** | Pick specialists for the job: product, design, 3D, engineering, or security. Parallelize independent tasks only when the host can enforce limits. One coordinator integrates and verifies; otherwise work sequentially. [Specialist team](rageship/references/team.md) · [Swarm playbook](rageship/references/swarm.md) |
+| **Engineering & verification** | Work with Git checkpoints. Re-run the actual user journey on the exact revision. Set performance budgets and seek independent defensive review for sensitive changes. Show what's verified, mocked, or still untested. [Preview evidence](rageship/references/preview-evidence.md) · [Security](rageship/references/security-review.md) · [Performance](rageship/references/performance.md) |
+| **Release & handoff** | Leave setup, specs, decisions, verification, and recovery instructions behind. Keep deployment and publishing separate from approving a preview. [Quality & release](rageship/references/quality-and-release.md) · [Team handoff](rageship/references/team-handoff.md) |
 
-## Evidence and limits
+Use text or a voice turn your host explicitly submits. RageShip does not listen to background audio, install a Roblox integration, host your app, or grant access to publish. It is workflow guidance, not a security boundary.
 
-In [an exploratory cold-handoff pilot](docs/evidence.md), builds with and without RageShip tied on checklist and game behavior. RageShip left more complete handoff notes, but did not show a reliable speed advantage. No human team, live voice, or production deployment was tested.
+## What we've tested
 
-Run `python3 scripts/validate.py` from this repository's root. The local checkers validate [record structure](examples/README.md); they don't verify that referenced evidence is genuine or grant approval to release.
+In a [small blind takeover pilot](docs/evidence.md), AI reviewers with and without RageShip completed the same web and game changes. The builds with RageShip left more complete handoff notes. The pilot did **not** show a reliable speed advantage or test a human team, live voice, or a production rollout.
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
+The [local checkers](examples/README.md) validate record structure, not the truth of the underlying evidence. Run `python3 scripts/validate.py` from the repository root to test them.
+
+[Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
