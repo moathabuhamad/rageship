@@ -29,10 +29,10 @@ Prefer to ask your coding agent? Paste this:
 ## How it works
 
 1. **Say what you want.** Type or submit a voice turn through your coding agent. You don't need a spec. RageShip turns the brief into something the team can build and check without shrinking the idea.
-2. **Try it, change it, keep what works.** The agent checks what fits your project, picks the relevant specialists, and shows a private preview when your tools support one. Compare options, borrow a detail, or say “undo that.” It's your call, not the agent's.
+2. **Try it, change it, keep what works.** The agent figures out which parts belong together, gives each specialist the right research, and shows a private preview when your tools support one. It flags a gotcha only when it matters to your project. Use an in-preview chooser when supported, or compare labeled options by text or voice. Borrow a detail, keep the original, or say “undo that.” It's your call, not the agent's.
 3. **Check it and decide what ships.** The agent tests the actual path and tells you what passed, what was simulated, and what it couldn't verify. Liking a preview doesn't publish it. Publishing needs separate approval for the exact build and destination.
 
-[Creator control contract](rageship/references/creator-control.md) · [Review gallery](rageship/references/review-gallery.md)
+[Creator control contract](rageship/references/creator-control.md) · [How RageShip gives advice](rageship/references/creator-advice.md) · [Review gallery](rageship/references/review-gallery.md)
 
 ## Inside the skill
 

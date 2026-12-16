@@ -4,7 +4,7 @@ Run a **domain relevance pass before each substantive build, edit, review, or re
 
 ## 1. Route and scope
 
-Read the creator’s accepted intent and inspect the actual stack, versions and target. Name the product domain, affected subsystem, platform, audience/use conditions, and material risks. Route by the domain and the change, not the framework or project label: a React storefront checkout needs commerce rules; a React game settings page may need web accessibility and game input conventions. For mixed domains, identify each owner and the shared boundary; use only the rules that apply. If the domain is new, research it rather than defaulting to web practices. Ask one question only if an unknown changes a material decision; otherwise mark an assumption and keep work reversible.
+Read the creator’s accepted intent and inspect the actual stack, versions and target. Name the product domain, affected subsystem, platform, audience/use conditions, and material risks. Route by the domain and the change, not the framework or project label: a React storefront checkout needs commerce rules; a React game settings page may need web accessibility and game input conventions. For mixed domains, identify candidate ownership and shared boundaries; use only the rules that apply. The coordinator validates those candidates with the [decomposition pass](coordination.md#research-the-split-before-staffing-the-work) before assigning independent work. If the domain is new, research it rather than defaulting to web practices. Ask one question only if an unknown changes a material decision; otherwise mark an assumption and keep work reversible.
 
 ## 2. Research or reuse
 

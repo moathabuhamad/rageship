@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0
+
+Researches where to split a cross-cutting request before assigning specialists. Each specialist still researches the practices for their own block. Adds a creator advice guide for raising concrete, consequential gotchas without pushing a design preference or turning previews into interviews, plus a host-aware chooser that separates trying an option from keeping it.
+
 ## 0.9.0
 
 Adds domain-aware planning and specialist coordination. One coordinator keeps the creator’s intent, decides whether work needs splitting, resolves specialist research against shared rules, tracks interfaces and progress, and verifies one integrated result. Creators can ask for more detail without changing the quality gates.
