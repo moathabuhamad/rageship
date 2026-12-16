@@ -10,7 +10,7 @@ Describe the thing you want in your own words. RageShip is an open-source skill 
 >
 > **RageShip:** Keep the whole city in scope. Split the engineering, not the vision. Save the original variants, build a new revision, and replay the garage visit in that revision before saying it works.
 
-*Illustrative prompt, not a recorded run.* [Install](#install) · [What the skill does](#what-the-skill-does) · [What we've tested](#what-weve-tested)
+*Illustrative prompt, not a recorded run.* [Install](#install) · [What the skill does](#what-the-skill-does)
 
 ## Install
 
@@ -22,7 +22,9 @@ npx skills add moathabuhamad/rageship --skill rageship
 
 Choose your coding agent when prompted. Invoke **`$rageship`** in [Codex](https://learn.chatgpt.com/docs/build-skills) or **`/rageship`** in [Claude Code](https://code.claude.com/docs/en/skills). Try the prompt above, or describe something of your own.
 
-No Node.js? Download the [tagged source ZIP](https://github.com/moathabuhamad/rageship/releases/tag/v0.6.1), unzip it, and copy the inner `rageship/` folder to `.agents/skills/` for Codex or `.claude/skills/` for Claude Code. Review the [skill instructions](rageship/SKILL.md) before installing into a project with sensitive access.
+Prefer to ask your coding agent? Paste this:
+
+> Install RageShip for this project from https://github.com/moathabuhamad/rageship. Put the skill in this project’s skill folder for your host, not in my global settings. Tell me how to invoke it.
 
 ## What the skill does
 
@@ -37,11 +39,5 @@ No Node.js? Download the [tagged source ZIP](https://github.com/moathabuhamad/ra
 | **Release & handoff** | Leave setup, specs, decisions, verification, and recovery instructions behind. Keep deployment and publishing separate from approving a preview. [Quality & release](rageship/references/quality-and-release.md) · [Team handoff](rageship/references/team-handoff.md) |
 
 Use text or a voice turn your host explicitly submits. RageShip does not listen to background audio, install a Roblox integration, host your app, or grant access to publish. It is workflow guidance, not a security boundary.
-
-## What we've tested
-
-In a [small blind takeover pilot](docs/evidence.md), AI reviewers with and without RageShip completed the same web and game changes. The builds with RageShip left more complete handoff notes. The pilot did **not** show a reliable speed advantage or test a human team, live voice, or a production rollout.
-
-The [local checkers](examples/README.md) validate record structure, not the truth of the underlying evidence. Run `python3 scripts/validate.py` from the repository root to test them.
 
 [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
