@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0
+
+Adds domain-aware planning and specialist coordination. One coordinator keeps the creator’s intent, decides whether work needs splitting, resolves specialist research against shared rules, tracks interfaces and progress, and verifies one integrated result. Creators can ask for more detail without changing the quality gates.
+
 ## 0.8.0
 
 Makes creator control an explicit part of the workflow: preserve the creator's requested scope and unchanged decisions, show comparable private revisions, recover or undo targeted edits, and separate design acceptance from approval to ship the exact build to the exact destination. Introduces the RageShip preview-ship mark, updated README, and deployable static landing page.

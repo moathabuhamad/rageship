@@ -2,7 +2,7 @@
 name: rageship
 description: Help nontechnical creators build high-quality games and apps from plain-language ideas while keeping creative decisions and release under their control. Use for rapid prototyping, playable or side-by-side previews, feedback-driven fixes, and preparing a reviewed release or handing a project to an engineering team.
 metadata:
-  version: "0.8.0"
+  version: "0.9.0"
 ---
 # RageShip
 
@@ -17,6 +17,8 @@ If the host supplies only a clearly submitted user message, use that message and
 ## Two tracks, one delivery
 
 For every substantive build, edit, review, or release request, run the [domain relevance pass](references/domain-research.md) before assigning work. Reuse an applicable vetted brief; refresh affected guidance when context or risk changes. A read-only researcher prepares it, or the coordinator fills that role if the host has no separate worker. All relevant workers get the same brief revision and applicable rule IDs/checks.
+
+For multi-capability work or material risk, use the [coordination architecture](references/coordination.md): one creator brief, one coordinator, and domain-specific work split around owned boundaries. Specialists research uncertain parts within scope, and the coordinator vets the rules and verifies the assembled journey. For a small reversible edit, keep one owner and a scoped check.
 
 Choose the smallest capable team for the scope using [Specialist team](references/team.md). Match roles to the domain and require evidence instead of asking agents to merely act senior. Use [Requirements and creator experience](references/creator-experience.md) for intent, domain-appropriate design reviews, and quiet playtests.
 

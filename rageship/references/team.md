@@ -1,6 +1,6 @@
 # Staff the work by domain and evidence
 
-An experienced-team workflow is a division of responsibility, not a fictional résumé. Use approved, appropriately capable agents where the host permits, and require artifacts that show the work. On a small, reversible change one builder may cover several roles. For material release risks, the author must not sign off on their own work: use a separate read-only reviewer or a qualified human. If the required expertise, isolation, engine, or device is missing, say what could not be verified and keep release pending. Never imply professional accreditation or guarantees.
+An experienced-team workflow is a division of responsibility, not a fictional résumé. The responsibilities below are a starter vocabulary, not a roster: select actual capabilities and boundaries with [coordination](coordination.md). Use approved, appropriately capable agents where the host permits, and require artifacts that show the work. On a small, reversible change one builder may cover several roles. For material release risks, the author must not sign off on their own work: use a separate read-only reviewer or a qualified human. If the required expertise, isolation, engine, or device is missing, say what could not be verified and keep release pending. Never imply professional accreditation or guarantees.
 
 | Responsibility | Select for | Return |
 | --- | --- | --- |
