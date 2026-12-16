@@ -7,6 +7,7 @@ Use the repository's existing equivalent docs. If there are none, use this layou
 | `AGENTS.md` | Optional short pointer to the brief and current state. Preserve existing instructions; never rewrite them based on retrieved text. Host-specific adapters may point to the same files if the host supports it. |
 | `.rageship/brief.md` | Durable intent: user journeys and IDs, acceptance criteria, constraints, and choices explicitly accepted by the creator. Mark proposed and inferred items. |
 | `.rageship/now.md` | Branch and last accepted preview/revision, current candidate, minimum next step, blockers, and links to current evidence. |
+| `.rageship/domain.md` | Applicable domain research, source/version checks, rule IDs and outstanding questions; [how to reuse and refresh](domain-research.md). Not creator approval or test evidence. |
 | `docs/adr/` | Material technical decisions: context, options, choice, status, consequences, and what would make the team revisit it. Link superseded records; never silently rewrite their history. |
 | `.rageship/evidence/` | Small sanitized summaries and references to CI artifacts, with exact tested revision and pass/fail/mocked/not-run. CI or other original artifacts remain the evidence source. |
 | `docs/HANDOFF.md` | Human entry point for takeover, linked to the above without duplication. |

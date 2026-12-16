@@ -4,6 +4,7 @@ An experienced-team workflow is a division of responsibility, not a fictional r√
 
 | Responsibility | Select for | Return |
 | --- | --- | --- |
+| Domain researcher | Identify applicable domain, platform, versions, specialized constraints, and current primary sources; work read-only. Coordinator covers this role on a single-agent host. | Versioned [domain brief](domain-research.md) with applicable source-backed rules, owners, observable checks, and gaps. |
 | Product / requirements lead | Discovery, scope, plain-language facilitation | Creator intent, constraints, assumptions, acceptance examples, open decisions and explicit non-goals. |
 | Design lead | Interaction design, accessibility and research; game design for loops, controls, difficulty and onboarding; 3D technical art for models, rigs, animations, lighting and engine asset budgets; web UX for responsive flows, keyboard and screen-reader access. Select only relevant specialties. | Comparable previews, evaluation setup, feedback and chosen revision. Record what was actually tested versus inferred. |
 | Architect / integration lead | Existing stack and target runtime, interfaces, storage, reliability, rollout tradeoffs | Boundaries, integration order, risks and evidence of the assembled experience. Own shared interfaces; record significant decisions and alternatives. |
@@ -14,4 +15,4 @@ An experienced-team workflow is a division of responsibility, not a fictional r√
 
 ## Coordination and quality
 
-Give each assigned worker the same approved product intent, but only the data and access required by that role. State the task ID, output and acceptance conditions, file or asset ownership, interface revision, budget, forbidden side effects, and escalation path before dispatch. One lead reconciles disagreement against product intent and measured evidence. Never silently substitute review roles, merge conflicting work, or soften a security blocker to meet a deadline. Use the swarm playbook for queueing and stop semantics. Ask the creator only when a tradeoff changes their experience, cost, data or risk.
+Give each assigned worker the same approved product intent and current domain brief ID, with only the rules, data, and access required by that role. State the task ID, output and acceptance conditions, file or asset ownership, interface revision, budget, forbidden side effects, and escalation path before dispatch. One lead reconciles disagreement against product intent and measured evidence. Never silently substitute review roles, merge conflicting work, or soften a security blocker to meet a deadline. Use the swarm playbook for queueing and stop semantics. Ask the creator only when a tradeoff changes their experience, cost, data or risk.
