@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.2
+
+Makes normal project chat the default usage path and documents explicit invocation as a fallback. Adds one technical architecture guide outside the installed skill.
+
 ## 0.10.1
 
 Trims the installed skill to instructions, references, reusable templates, and checkers. Removes standalone examples and outdated evaluation notes, and keeps validation tests outside the installed skill.

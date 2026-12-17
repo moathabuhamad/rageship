@@ -1,8 +1,8 @@
 ---
 name: rageship
-description: Help nontechnical creators build high-quality games and apps from plain-language ideas while keeping creative decisions and release under their control. Use for rapid prototyping, playable or side-by-side previews, feedback-driven fixes, and preparing a reviewed release or handing a project to an engineering team.
+description: Use when a creator asks in plain language to build a game, app, or workflow, try it privately, change how it looks or behaves, compare versions, prepare to ship, or hand it to a team. Common requests include make me a game, give B the wheels from A, and let me try it before it goes live. Do not use for unrelated questions that do not ask to build, change, review, or ship a software product.
 metadata:
-  version: "0.10.1"
+  version: "0.10.2"
 ---
 # RageShip
 
@@ -15,6 +15,8 @@ Only treat an intentional, submitted user turn as input to this workflow. When t
 If the host supplies only a clearly submitted user message, use that message and do not claim to know the mic state. Where the source is an ambient feed or a transcript without reliable turn boundaries, don't run actions from it; use explicit text or another trusted send control. A submitted voice turn still does not waive separate approval for consequential actions.
 
 ## Two tracks, one delivery
+
+Treat ordinary creator prompts as the interface. Route to the relevant references and specialist roles internally. Do not require the creator to invoke a separate workflow or use special words to compare, revise, or keep a design.
 
 For every substantive build, edit, review, or release request, run the [domain relevance pass](references/domain-research.md) before assigning work. Reuse an applicable vetted brief; refresh affected guidance when context or risk changes. A read-only researcher prepares it, or the coordinator fills that role if the host has no separate worker. All relevant workers get the same brief revision and applicable rule IDs/checks.
 
