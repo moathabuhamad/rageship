@@ -9,6 +9,8 @@ Prefer equivalent project docs. Keep guidance in the creator's repo, separate fr
 | [.rageship/now.md](../assets/templates/now.md) | At a checkpoint, save how to resume, where to find the current rules and the actual last kept version. |
 | [docs/adr/](../assets/templates/ADR.md) | Explain decisions that are costly to reverse. Preserve superseded history. |
 
+**Make it discoverable.** On the first writable checkpoint, save current state for work that will continue. Where project instructions are in scope, add one short pointer to the applicable project-level `AGENTS.md`, `CLAUDE.md` or equivalent. Point to the actual notes and say to check them against the current project on resume. Reuse an existing pointer. Preserve all unrelated instructions. Avoid duplicate files, global edits and changes to permissions. If instruction edits are out of scope, use the project's normal documentation index instead.
+
 **Resume.** Read current state, product decisions and relevant domain rules. Compare branch, revision, dirty files, preview and previous results with reality. Reconcile intervening edits. Use the latest confirmed creator intent. Notes never grant consent. Include sanitized rules and any linked guides in authorized transfers. Check the recipient can open them without this chat.
 
 **Keep.** Save a recoverable revision using project versioning or a private local snapshot of the relevant files. Include untracked work needed to reproduce the preview. Respect commit policy. Record the entry point, revision and verified behaviors. If a checkpoint cannot be saved, explain what will be lost before replacing it.

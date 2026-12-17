@@ -36,13 +36,14 @@ That’s your call. RageShip handles the timer, the payment checks and the test 
 | A multiplayer racing game | How steering, animation and sound work together, and what happens when a player reconnects mid-race. |
 | A restaurant ordering system | How a sold-out dish disappears from ordering while the kitchen keeps the orders it already accepted. |
 
-RageShip [researches your field](rageship/references/domain-research.md) and saves the useful practices in your project. When your idea changes, it revisits the affected decisions and [brings in new expertise](rageship/references/coordination.md). You keep talking to the same agent. If the host can’t run separate specialists, that agent covers the work in sequence.
+RageShip starts with how you work, [researches your field](rageship/references/domain-research.md) and keeps the useful findings in your project. When your idea changes, it revisits the affected decisions and [brings in new expertise](rageship/references/coordination.md). You keep talking to the same agent. If the host can’t run separate specialists, that agent covers the work in sequence.
 
 ## You decide what ships
 
 - **Try it.** Open a private preview. Ask for a change, compare versions or undo an edit.
 - **Keep it.** Save the version you like. It stays private.
 - **Publish it.** Decide which version goes live, where and for whom. RageShip walks you through any personal account steps and checks the live result when it has access.
+- **Look after it.** When you return to a live project, RageShip [checks for problems](rageship/references/upkeep.md) such as missed backups or a broken booking flow. Alerts between sessions need a monitoring service.
 
 RageShip handles setup, design, testing, security and performance checks. It tells you what worked, what’s simulated and what still needs attention. Your coding agent supplies the tools and permissions. If a decision needs expertise you don’t have, a private preview can help you show the question to someone who does. [High-risk operations](rageship/references/quality-and-release.md) require qualified human review before launch.
 
@@ -50,7 +51,7 @@ RageShip handles setup, design, testing, security and performance checks. It tel
 
 ## Get started
 
-Open a project folder in your coding agent and ask it to set up RageShip.
+Open a project folder in your coding agent and ask it to set up RageShip. The skill is entirely Markdown. Your agent can read it without installing a programming language or creating a sample project.
 
 > Install the RageShip skill from moathabuhamad/rageship for this project. Check that you can find it and use it when I ask to build, change, review or ship this product. Preserve my other project instructions.
 
@@ -59,7 +60,9 @@ Then tell it what you want to make. If you need to call the skill directly, type
 <details>
 <summary>Manual installation and setup for multiple agents</summary>
 
-Run the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js in your project folder and choose your coding agent. For Claude Code, make sure the project has a `.claude/skills/` folder first.
+Without Node.js or Git, [download the repository ZIP](https://github.com/moathabuhamad/rageship/archive/refs/heads/main.zip), extract it and copy the entire [`rageship/` folder](rageship/) into your agent’s skills directory. Keep `SKILL.md`, `references/` and `assets/` together. The project paths are [`.agents/skills/rageship/` for Codex](https://learn.chatgpt.com/docs/build-skills) and [`.claude/skills/rageship/` for Claude Code](https://code.claude.com/docs/en/skills). Reopen the project if needed.
+
+With Node.js, run the [Skills CLI](https://github.com/vercel-labs/skills) in your project folder and choose your coding agent. For Claude Code, make sure the project has a `.claude/skills/` folder first.
 
 ```sh
 npx skills add moathabuhamad/rageship --skill rageship
@@ -71,8 +74,6 @@ To set up both Codex and Claude Code in a fresh project, run these two commands.
 mkdir -p .claude/skills
 npx skills add moathabuhamad/rageship --skill rageship --agent codex claude-code
 ```
-
-You can also copy the entire [`rageship/` folder](rageship/) into your agent’s skills directory. Keep `SKILL.md`, `references/` and `assets/` together. The project paths are [`.agents/skills/rageship/` for Codex](https://learn.chatgpt.com/docs/build-skills) and [`.claude/skills/rageship/` for Claude Code](https://code.claude.com/docs/en/skills). Reopen the project if needed.
 
 </details>
 

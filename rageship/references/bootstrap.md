@@ -1,20 +1,21 @@
-# Start from an empty folder
+# Work with the environment the creator has
 
-Do this work quietly. Check the project root and parent repository first. Use existing conventions. Keep setup local until external actions are authorized. Do not require a hosting account to try a first build.
+## Check the environment
 
-1. **Protect the work.** Initialize local Git for a new standalone project when available. Adapt the [ignore rules](../assets/starters/gitignore.txt) into `.gitignore` before creating local data. Keep the domain brief and guides shareable. Verify ignored paths. Preserve existing config and changes. Use a private snapshot if Git is unavailable.
-2. **Make it reproducible.** Choose the supported runtime and smallest suitable stack. Record build, start and test commands. Generate the native lockfile for dependencies and check a clean install. For a dependency-free artifact skip package setup. Include safe sample data and placeholder config only.
-3. **Test a real outcome.** Add a test runner suited to the project. Adapt one relevant smoke test below to the actual product, selectors, fixtures and expected result. Include the most important failure from the domain brief. Run it locally and confirm it detects a broken outcome. Remove unused examples.
-4. **Protect the source and build.** Configure a local secret scanner such as Gitleaks with [default rules](../assets/starters/gitleaks.toml) in `.gitleaks.toml`. Run `gitleaks dir --redact .` on a clean source tree and scan the final output separately. Inspect what is actually bundled and which settings reach clients. Scanners can miss credentials. Check history before sharing it. Audit locked dependencies with tools such as `npm audit` or `pip-audit`, respecting metadata disclosure restrictions. Fix findings, redact reports and rerun. If tools are unavailable, prepare the checks and flag the specific untested exposure.
-5. **Catch regressions.** Set up automatic checks for a maintained project. Adapt the [GitHub Actions starter](../assets/starters/ci.yml) to `.github/workflows/check.yml` or use the project's CI. Match the runtime, install, audit, build and test commands. Verify pins and inspect triggers before enabling. Keep checks free of production credentials and deployment. Use a local test command when hosted CI is unavailable. Distinguish configured from actually run.
-6. **Make it easy to try.** Start a private preview, exercising the real entry point. Serve only intended assets on loopback. Keep runtime files, project notes and source out of public output. Provide one direct way to try the result and a recovery point.
+On first use, inspect the host’s available tools and the project. Verify only what the task needs with harmless local checks. Distinguish available, unavailable and untried. Check access to research, specialists, the filesystem, version history, runtimes, tests and a preview or browser. Check deployment and monitoring access when relevant. Never probe credentials or make a live change to discover access.
 
-## Smoke test starting points
+Keep this quiet. Explain a limitation once when it affects the experience, with the workaround already in progress. For example, “I can prepare a private demo here. Live bookings will need a shared service.” Save useful constraints and the date in [current state](../assets/templates/now.md) at the next writable checkpoint. Refresh on a different host, changed access or unexpected failure. Skip new records for small edits and read-only turns.
 
-Copy only the applicable template into the project's tests, removing the `.tmpl` suffix. The browser examples use Playwright Test with a private local `baseURL` and synthetic fixtures. Install it as a locked development dependency only when appropriate. For other stacks, translate the behavior into native tests.
+- **No Git.** Preserve a recoverable private snapshot before editing. Check parent directories before initializing a local repository.
+- **No Node, Python or required runtime.** Use a suitable installed toolchain or an authorized managed workspace. For static work use a directly viewable artifact where feasible. Preserve backend requirements. If installation is necessary, handle it within permissions or guide the creator through the one personal step. Never silently replace a shared product with a local simulation.
+- **No browser or target device.** Run available logic and integration checks. Offer a private way to try the product. Keep visual or device checks explicitly unchecked.
+- **No web or workers.** Use project evidence and the creator’s account. Mark uncertain guidance provisional and work in sequence.
 
-- [Website](../assets/starters/site.spec.js.tmpl) — keyboard navigation to meaningful content.
-- [Shared app](../assets/starters/app.spec.js.tmpl) — two people try for the last seat. Also test simultaneous writes directly at the storage boundary.
-- [Store](../assets/starters/store.spec.js.tmpl) — an abandoned test checkout grants nothing. Add a provider-specific server test for duplicate events.
-- [Game](../assets/starters/game.spec.js.tmpl) — input changes play and reset restores the original state.
-- [Local workflow](../assets/starters/test_cli.py.tmpl) — process a sample in isolation and inspect the output.
+## Set up only what the product needs
+
+1. Establish local history and ignore rules before creating private files. Keep secrets, local databases, dependency directories and build output out of source control. Follow [project memory](project-memory.md) for a resume pointer.
+2. Use the chosen stack’s native tools. Record the runtime and build, start and test steps. Lock actual dependencies and verify a clean install. Skip package tooling for a dependency-free product.
+3. Create focused tests against real product behavior using synthetic data. Put the relevant rule ID in each test name or map existing tests in the brief. Exercise the most important failure and verify the check would catch it.
+4. Configure appropriate secret scanning and dependency auditing. Inspect source, client output and history before sharing. Respect restrictions on disclosing private dependency metadata. Remediate findings, redact reports and rerun.
+5. For maintained products, set up project-native automated checks. Run them on the proposed revision with minimal permissions and no production credentials. Prefer a protected deployment path requiring successful checks. Respect existing controls. Use local checks where hosted automation is unavailable and avoid silently installing hooks or changing repository permissions.
+6. Start the private preview and exercise its real entry point. Serve only intended assets. Keep project notes and private files out of the bundle. Give the creator one direct way to try the result.

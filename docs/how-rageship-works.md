@@ -46,7 +46,9 @@ Before selecting a team or architecture, the agent [researches how people do the
 
 A pottery studio has six wheels. A test could prove that the booking page accepts exactly six students and still leave one of them without a wheel. The teacher uses one for demonstrations.
 
-The teacher’s account of a real class establishes the local rule. The software check then has a clear job. Start with four bookings, let two students race for the final place and confirm that exactly one succeeds. In the preview, the teacher can check whether this matches a typical Saturday.
+The teacher’s account of a real class establishes the local rule. Call it D1. Start with four bookings, let two students race for the final place and confirm that exactly one succeeds. Reopen the class and verify five saved bookings. In the preview, the teacher can check whether this matches a typical Saturday.
+
+The agent puts D1 in the test name or links the rule to an existing check. At release, it accounts for each active rule on the actual build. A skipped check remains unchecked. If the teacher changes the policy, the agent updates the rule and reruns the affected checks.
 
 Where the creator doesn’t know the practice, a rule written by the agent remains an assumption until there’s a reliable basis for it. Useful evidence might be an existing procedure, a worked example from a practitioner or an applicable standard. A second agent can challenge the reasoning. It can’t supply missing professional judgment.
 
@@ -78,14 +80,14 @@ Imagine a museum asking for “a way to find our objects.” For a team using [C
 
 Use equivalent project documentation when present. Keep the notes scoped to the project and free of private records. [Project memory](../rageship/references/project-memory.md) explains how to preserve work and recover from failed fixes. A reusable skill makes sense when a stable procedure applies across projects and the owner wants it packaged. Ordinary project guidance stays in Markdown alongside the work.
 
-The [coordinator](../rageship/references/coordination.md) passes only the relevant guidance and checks to each [assignment](../rageship/assets/templates/task.json). Workers in isolated copies get the actual text if they cannot see the same revision. A specialist can propose a better practice with a source. The coordinator resolves conflicts, updates guidance, reissues affected work and checks the integrated result. The same rules inform [review](../rageship/references/security-review.md) and [handoff](../rageship/references/team-handoff.md).
+The [coordinator](../rageship/references/coordination.md) identifies missing expertise even in a solo session. Only when delegating does it use the [assignment guidance](../rageship/references/dispatch.md). Workers in isolated copies get the relevant text if they cannot see the same revision. A specialist can challenge a rule with a source. The coordinator resolves conflicts, updates guidance, reissues affected work and checks the integrated result. The same rules inform [review](../rageship/references/security-review.md) and [handoff](../rageship/references/team-handoff.md).
 
 ## From an empty folder to a live product
 
-- **Start locally.** [Set up the project](../rageship/references/bootstrap.md) with version history, reproducible builds and tests. Apply [design](../rageship/references/design.md) and [engineering](../rageship/references/engineering.md) guidance to the actual product. A private trial can use sample data before the creator has a hosting account.
+- **Start locally.** [Check what the environment supports](../rageship/references/bootstrap.md) and set up version history, builds and tests that fit the actual product. RageShip ships only Markdown. The agent applies [design](../rageship/references/design.md) and [engineering](../rageship/references/engineering.md) guidance to the project’s own tools. A private trial can use sample data before the creator has a hosting account.
 - **Check the experience.** Try the complete task, including failures and retries. Check access, data handling and [performance](../rageship/references/performance.md) where relevant. After repeated unsuccessful fixes, [recover the working preview](../rageship/references/project-memory.md#repair-a-recurring-problem) and change approach.
 - **Launch deliberately.** Apply the [release criteria](../rageship/references/quality-and-release.md) for the actual risk. Explain any unresolved limits, guide the creator through personal sign-in or billing steps and obtain specific approval. Follow the [deployment guide](../rageship/references/deploy.md) to check the live version, audience and recovery path.
-- **Pick up where work stopped.** Compare saved decisions with the current files before the next change. The same records help a new contributor understand why the product behaves as it does.
+- **Pick up where work stopped.** Use the project’s resume pointer to find current decisions, verify assumptions against the actual files and refresh changed tool access. On deployed products, [check operational health](../rageship/references/upkeep.md), relevant advisories, alerts and backups as needed.
 
 ## What the host provides
 

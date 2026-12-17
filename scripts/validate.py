@@ -1,5 +1,4 @@
 """Check the portable RageShip skill and its documentation."""
-import json
 from pathlib import Path
 import re
 from urllib.parse import unquote, urlsplit
@@ -29,10 +28,10 @@ def check_package():
         raise ValueError("Skill and changelog must agree")
 
     for path in ROOT.rglob("*"):
+        if path.is_relative_to(SKILL) and path.is_file() and path.suffix != ".md":
+            raise ValueError(f"{path.relative_to(ROOT)}: the installed skill is Markdown only")
         if any(part.startswith(".") for part in path.relative_to(ROOT).parts):
             continue
-        if path.suffix == ".json":
-            json.loads(path.read_text(encoding="utf-8"))
         if path.suffix != ".md":
             continue
         boundary = SKILL if path.is_relative_to(SKILL) else ROOT

@@ -62,8 +62,7 @@ These sources explain the design choices behind [RageShip’s workflow](how-rage
 
 ## Engineering checks
 
-- The CI starter follows GitHub's [secure use guidance](https://docs.github.com/en/actions/reference/security/secure-use) and pins [checkout](https://github.com/actions/checkout/commit/d23441a48e516b6c34aea4fa41551a30e30af803) and the [Gitleaks archive](https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1). Recheck both before adopting the starter.
-
+- GitHub’s [secure use guidance](https://docs.github.com/en/actions/reference/security/secure-use) covers permissions and dependency pinning for projects using Actions.
 - The [Django deployment checklist](https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/) and [framework security guide](https://docs.djangoproject.com/en/5.2/topics/security/) inform web defaults.
 - OWASP covers [REST controls](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html), [SQL parameters](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html), [output handling](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html), [CSRF](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Request_Forgery_Prevention_Cheat_Sheet.html), [sessions](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html), [password storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) and [secret management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html).
 - Use the relevant provider rules for [Supabase row-level policies](https://supabase.com/docs/guides/database/postgres/row-level-security), [Stripe webhooks](https://docs.stripe.com/webhooks) and [Roblox client and server responsibilities](https://create.roblox.com/docs/scripting/security/client-server-boundary).

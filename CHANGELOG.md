@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.15.0
+
+- Start with the creator’s real workflow. Check consequential assumptions against practitioner examples or applicable sources and preserve uncertainty when evidence is missing.
+- Link active domain rules to tests or repeatable checks on the release candidate. Keep skipped and stale results visible.
+- Check available tools, guide setup on an empty machine and make project decisions discoverable on resume.
+- Separate choosing expertise from delegating work. Add guidance for health checks, alerts, backups and advisories after launch.
+- Make the installed skill Markdown only. Remove starter code, configuration samples and the JSON assignment form.
+
 ## 0.14.0
 
 Ship a single portable Agent Skill for Codex, Claude Code and other compatible hosts. Remove the separate Claude plugin, marketplace, hooks and bundled reviewer. Project recovery and review guidance live in the skill. The host supplies available agents and enforces permissions.

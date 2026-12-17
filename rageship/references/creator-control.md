@@ -8,6 +8,8 @@ Adapt the help to the moment. For a rough idea, work through a typical day with 
 
 Listen for the problem behind a proposed solution. “Parents keep texting me” might mean they need a reliable pickup time. Check what already exists. Offer a simpler route when it helps, preserve the requested option and let them decide. Avoid adding features because similar products have them.
 
+When a workflow is uncertain, try “What happened the last time this came up?” Use their answer to check one realistic example. If the creator is learning the field too, find a reliable source or identify the practitioner needed. Keep technical decisions with the agent.
+
 ## Choose the lightest useful interaction
 
 - **Handle silently.** Choose sound defaults for tools, staffing, testing, recovery and reversible details. Translate an error into a practical remedy and carry it out.
