@@ -1,6 +1,6 @@
 # Design and implementation sources
 
-These sources explain the design choices behind RageShip. The installed skill works offline. Consult relevant versioned guidance only when a project has an unresolved question. Links from earlier design notes are retained for context.
+These sources explain the design choices behind RageShip. Research the creator's specific field and check current primary guidance when applying the skill. Offline work can use local evidence and provisional assumptions.
 
 ## Coordination
 
@@ -69,6 +69,8 @@ These sources explain the design choices behind RageShip. The installed skill wo
 
 ## Engineering checks
 
+- The CI starter follows GitHub's [secure use guidance](https://docs.github.com/en/actions/reference/security/secure-use) and pins [checkout](https://github.com/actions/checkout/commit/d23441a48e516b6c34aea4fa41551a30e30af803) and the [Gitleaks archive](https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1). Recheck both before adopting the starter.
+
 - The [Django deployment checklist](https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/) and [framework security guide](https://docs.djangoproject.com/en/5.2/topics/security/) inform web defaults.
 - OWASP covers [REST controls](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html), [SQL parameters](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html), [output handling](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html), [CSRF](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Request_Forgery_Prevention_Cheat_Sheet.html), [sessions](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html), [password storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) and [secret management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html).
 - Use the relevant provider rules for [Supabase row-level policies](https://supabase.com/docs/guides/database/postgres/row-level-security), [Stripe webhooks](https://docs.stripe.com/webhooks) and [Roblox client and server responsibilities](https://create.roblox.com/docs/scripting/security/client-server-boundary).
@@ -77,5 +79,6 @@ These sources explain the design choices behind RageShip. The installed skill wo
 ## Deployments
 
 - [Cloudflare Pages Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/) and [Render deployments](https://render.com/docs/deploys) cover static files and specific service revisions.
+- Render documents [initial service creation](https://render.com/docs/web-services), [filesystem persistence](https://render.com/docs/disks) and [managed databases](https://render.com/docs/databases).
 - [Roblox publishing](https://create.roblox.com/docs/production/publishing/publish-games-and-places) covers places and audience changes.
 - [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) and [protected environments](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments) cover packaging and gated jobs.

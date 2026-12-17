@@ -1,0 +1,4 @@
+title = "Project secret scan"
+
+[extend]
+useDefault = true

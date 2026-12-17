@@ -1,76 +1,67 @@
 # How RageShip works
 
-RageShip is a project-scoped skill for a coding agent, not a separate app or an orchestration service. It turns normal prompts into a repeatable workflow: understand the requested outcome, build a private revision, let the creator try it, verify what actually changed, and preserve a path to handoff. The creator owns taste, scope and release; the coding host owns permissions and execution.
+RageShip gives the coding agent two connected responsibilities. As product lead it learns the creator's field and guides decisions in familiar language. As coordinator it brings in the expertise needed to deliver and check the product. The creator works with one point of contact throughout.
 
-## 1. Entry point and responsibilities
+## How a project takes shape
 
 ```mermaid
 flowchart TD
-    Creator["Creator: normal chat or a submitted voice turn"] --> Host["Coding host: discover the installed skill"]
-    Host --> Entry["SKILL.md: route to relevant playbooks"]
-    Entry --> Coord["Coordinator: brief, plan, integration and creator updates"]
-    Memory["Project repo: Git, brief, ADRs and review evidence"] <--> Coord
-    Coord -->|Small reversible edit| Single["One builder and a focused check"]
-    Coord -->|Independent work with enforced limits| Team["Scoped specialists and independent review as needed"]
-    Single --> Candidate["One integrated private candidate"]
-    Team --> Candidate
-    Candidate -->|Try, compare, keep, undo or revise| Creator
-    Candidate --> Gates["Revision-bound checks and separate release approval"]
+    Idea["Creator describes a need or changes direction"] --> Lead["Update the product goal and real workflow"]
+    Lead -->|Small edit within known rules| Edit["Make the edit and check it"]
+    Lead -->|New or changed needs| Learn["Research industry practice and exceptions"]
+    Learn --> Rules["Update the project domain brief"]
+    Rules --> Skills["Choose expertise and adapt the product advice"]
+    Skills --> Work["Assign independent work or cover roles in sequence"]
+    Work --> Check["Integrate and replay the whole journey"]
+    Check -->|Missing expertise or changed assumption| Learn
+    Check --> Preview["One private preview"]
+    Edit --> Preview
+    Preview -->|Feedback| Lead
+    Preview -->|Keep| Saved["Recoverable private revision"]
+    Saved --> Ready["Recheck the release and its impact"]
+    Ready -->|Owner approves exact build and destination| Live["Deploy and check actual access and behavior"]
 ```
 
-Install once for the project, open it in your host, and ask as you normally would. Codex and Claude Code can select skills automatically, but matching depends on the host and prompt. To make RageShip a standing choice in one project, use the [project setup instructions](../README.md#install) to add a short instruction to the host’s project instructions. If the host still misses it, use `$rageship` in Codex or `/rageship` in Claude Code. The [entry point](../rageship/SKILL.md) loads the relevant references; there are no separate commands for research, design, security or handoff. Voice input is a host capability: use only explicitly submitted turns, not ambient audio, viewer chat or canceled recordings. Typed prompts use the same flow.
+The [entry point](../rageship/SKILL.md) also handles questions, reviews and existing previews without changing files. A creator can simply ask to compare versions, blend two ideas, undo a change or stop. [Creator control](../rageship/references/creator-control.md) covers that interaction. There is no separate research command.
 
-## 2. Coordinate when work crosses boundaries
+## From industry knowledge to working software
 
-1. **Capture intent.** Record the outcome, audience, current preview, what must change, what must stay, and a journey someone can replay. Use a reversible assumption for low-risk gaps. Ask one plain-language question only when the creator owns a consequential decision.
-2. **Choose the scope of work.** For a review or a trial, preserve project files. For a small edit, make the change and check it directly. For new products and changes to access, storage or capacity, start with the [engineering defaults](../rageship/references/engineering.md). Inspect the actual system and research unfamiliar boundaries. Group work by ownership, invariants and interfaces, not by framework or a fixed team roster. Reuse applicable checked guidance for small edits; do not spin up workers or refresh unrelated research.
-3. **Research each block.** For parallel work, give each worker its owned area, baseline revision, interface contract, applicable source-backed rules, testable output and limits. Specialists research uncertain details; the coordinator vets the sources and reconciles conflicts. Unrelated or superseded rules do not travel with the task.
-4. **Integrate and replay.** One coordinator reconciles worker outputs, rejects stale handbacks and tests the combined candidate through the real entry point. Keep concurrent work bounded and isolated; when the host cannot enforce that, do the work sequentially. Use the [release tiers](../rageship/references/quality-and-release.md) to choose the required checks and reviewers.
+The [domain guide](../rageship/references/domain-research.md) starts with the work people actually do. Find where decisions happen, what gets handed over, where mistakes happen and how people recover. Check current sources for the setting and versions involved. Distinguish evidence, a business owner's policy and a proposed default.
 
-| Product | Possible split | What the creator tries |
+Consider a workshop with six seats. A project might develop as follows.
+
+| New information | Product lead's response | What the team checks |
 | --- | --- | --- |
-| Game | Physics, animation and audio share movement and contact events. | Drive the same route in each private build. |
-| ERP | Procurement, authorization and finance agree approval and posting rules. | Try a purchase with synthetic data, including a denied approval and a retry. |
-| Learning platform | Course UX, assessment and accessibility share learner-progress rules. | Resume an interrupted lesson and check what counts as completion. |
-| SaaS | Onboarding, membership and billing share workspace and entitlement boundaries. | Try both onboarding flows with test accounts and mock payment. |
+| “I keep getting too many bookings.” | Treat availability as shared. Show the student what happens when a class fills up. | Two sessions compete for one seat. Only one reservation succeeds. |
+| “Take a deposit.” | Revisit what counts as a reservation. Research provider rules and clarify the hold policy if needed. | Add payment expertise. Test interruption, expiry and repeated payment notifications. |
+| “Sometimes I take cash at the studio.” | Understand who records the payment and whether a walk-in can take an online seat. | Reconcile both booking paths against one capacity rule. Check staff access. |
+| “Make the button warmer.” | Apply the edit to the current preview. | Check appearance, contrast and unchanged behavior. |
 
-These are routing examples, not built-in modules or claims of live testing in those products. See [coordination](../rageship/references/coordination.md), [domain research](../rageship/references/domain-research.md) and [the task record](../rageship/assets/templates/task.json).
+These are illustrative decisions. A class, a clinic and a restaurant each need their own research even if all three use calendars. The active project determines the rules.
 
-## 3. Preview, keep and publish are different actions
+### A practice drawn from an industry standard
 
-```mermaid
-flowchart TD
-    Draft["Draft change"] --> Preview["Private preview for an exact revision"]
-    Preview -->|Try A or B| Preview
-    Preview -->|Explicit Keep| Kept["Accepted design; still private"]
-    Preview -->|Mix or request an edit| Draft
-    Preview -->|Dismiss| Original["Last accepted design remains"]
-    Kept -->|Required checks pass| Ready["Release candidate for an exact revision"]
-    Ready -->|Owner approves exact revision and target| Deploy["Authorized release through the host"]
-    Deploy -->|Platform confirms outcome| Published["Published"]
-```
+Imagine a museum asking for “a way to find our objects.” For a team using [Collections Trust's Spectrum 5.1 guidance on location and movement control](https://collectionstrust.org.uk/wp-content/uploads/2017/09/5-1-EN-03-Location-and-movement-control-print.pdf#page=2), the history of moves matters alongside the current location. Here is how that finding could travel through one project.
 
-Use the interaction the project and host already support: a playable scene, product preview, choice buttons, or labeled text and voice. Browsing or dismissing a preview is not acceptance. Keep the requested version intact when proposing an alternative; a mix creates a different revision. Mention a gotcha only when there is a concrete consequence the creator can judge. A checked design is not permission to publish.
+- **Product conversation.** “When an object goes to the photography room for the afternoon, who records the move?” This uncovers the museum's actual policy.
+- **Project rule D1.** Give each location a stable identifier and retain the date of each recorded move. Cite the applicable standard, check date and local policy. Treat the choice of interface as a design decision.
+- **Specialist work.** A collections workflow specialist checks terminology and exceptions. The data specialist preserves history. The designer makes recording a move straightforward at the point of handoff.
+- **Integrated check.** Move a sample object from its shelf to photography and back. Search for it again. The shelf should be current and both dated moves should still be visible.
 
-Use the project's tests and try the affected path on the version the creator will see. Include relevant failure cases. Say which checks ran, which failed and which parts are simulated. See [creator control](../rageship/references/creator-control.md), [advice](../rageship/references/creator-advice.md) and [release decisions](../rageship/references/quality-and-release.md).
+## What agents share
 
-## 4. The repository is the handoff
-
-| Record | Purpose |
+| In the creator's project | Purpose |
 | --- | --- |
-| `.rageship/brief.md` and `.rageship/now.md` | Confirmed intent, acceptance criteria, current candidate, last accepted revision and next step. |
-| `.rageship/domain.md` | Applicable rules, source and version, date checked, and open questions. |
-| `docs/adr/` | Material architecture decisions, alternatives, consequences and when to revisit them. |
-| `docs/HANDOFF.md` | Entry point for setup, CI, deployment, rollback, observability and ownership. |
+| [`.rageship/domain.md`](../rageship/assets/templates/domain.md) | The starting point for the industry workflow, sources, current decisions, open assumptions, required expertise and checks. |
+| [`.rageship/expertise/<area>.md`](../rageship/assets/templates/expertise.md) | Optional instructions for a recurring specialty, including how to advise the creator in this particular domain. |
+| [`.rageship/brief.md`](../rageship/assets/templates/brief.md) and [`.rageship/now.md`](../rageship/assets/templates/now.md) | Longer-lived product decisions, how to try or restore a revision, and where to resume. |
 
-Use equivalent docs already in the project instead of adding duplicate files. A fresh reviewer should be able to set up the project, replay the main journey and make a small change without the original chat. Do not retain raw voice/chat, secret values or live customer data. A note or a saved decision cannot authorize a new release. See [project memory](../rageship/references/project-memory.md) and [team handoff](../rageship/references/team-handoff.md).
+Use equivalent project documentation when present. Keep the notes scoped to the project and free of private records. [Project memory](../rageship/references/project-memory.md) explains how to preserve work and recover from failed fixes. A reusable skill makes sense when a stable procedure applies across projects and the owner wants it packaged. Ordinary project guidance stays in Markdown alongside the work.
 
-A private working note can be untracked. Before claiming a portable handoff, check that the receiving team can actually access the sanitized records from a clean checkout or the reviewed packet. Record the tested code revision separately from later documentation updates.
+The [coordinator](../rageship/references/coordination.md) passes only the relevant guidance and checks to each [assignment](../rageship/assets/templates/task.json). Workers in isolated copies get the actual text if they cannot see the same revision. A specialist can propose a better practice with a source. The coordinator resolves conflicts, updates guidance, reissues affected work and checks the integrated result. The same rules inform [review](../rageship/references/security-review.md) and [handoff](../rageship/references/team-handoff.md).
 
-## Deployment and enforcement
+## What the host provides
 
-Use the [target-specific deployment instructions](../rageship/references/deploy.md) after the owner has approved the exact release. The [optional Claude plugin](claude-code.md) adds host hooks and a separate read-only reviewer. [Design sources](sources.md) live outside the installed skill.
+The host controls tool access, delegation, cost limits, isolation, credentials and deployments. An installed skill can guide a single session or coordinate available workers. In a single session it cannot supply independent review. Without current sources it can test provisional behavior locally and isolate the affected live operation.
 
-## What the skill cannot guarantee
-
-The host, not Markdown, enforces sandbox permissions, identity, network access, worker isolation and spending limits. A skill install does not provide a microphone, build server, preview surface or hosting service. Discovery is not guaranteed on every turn, and missing checks must be reported rather than inferred as passing. Keep the preview private and hand off unsupported production actions to an authorized operator.
+For a new project the [setup guide](../rageship/references/bootstrap.md) supplies adaptable starting files. The [release tiers](../rageship/references/quality-and-release.md) and [deployment guide](../rageship/references/deploy.md) cover first-time setup, live verification and recovery. The [optional Claude plugin](claude-code.md) adds a read-only reviewer and targeted hooks. [Sources](sources.md) explain the design.

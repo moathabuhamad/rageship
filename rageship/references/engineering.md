@@ -1,11 +1,11 @@
 # Engineering defaults
 
-Use the project's supported stack and conventions first. Pick the smallest applicable path for a new build. Apply these defaults in the implementation and verify the failure cases. Skip unrelated rows.
+Choose a design that fits the domain brief and supported stack. For other product types, derive equivalent choices and tests from the industry's workflow and target platform. [Create missing foundations](bootstrap.md) for a new build.
 
 | Product | Starting design | Acceptance check |
 | --- | --- | --- |
 | Static site or browser toy | Semantic HTML, CSS and native controls. Add a small module for interaction. Use a static build with no server secret, database, tracker or account by default. | Open on a narrow screen, use the keyboard, reload, check missing assets and inspect the shipped files. |
-| App, API or workflow | One supported framework with migrations and server validation. For an unconstrained CRUD app, start with Django, server-rendered forms and PostgreSQL. SQLite fits a local single-user prototype. Reuse managed identity and storage when available. | Run a clean migration, create and reopen a record, exercise a denied request, then test recovery from a failed write. |
+| App, API or workflow | One supported framework with migrations and server validation. For an unconstrained CRUD app, start with Django, server-rendered forms and PostgreSQL. SQLite fits a local prototype. Shared users need a common authoritative service. Enforce capacity and uniqueness atomically there. | Run a clean migration, reopen a record, exercise a denied request, race two sessions for the last item and recover from a failed write where applicable. |
 | Store or subscription | Use hosted checkout in test mode. Store order state and prices on the server. Verify the signed webhook over the original request body. Record provider event IDs and enforce a unique business operation per order in a transaction. | Repeat a valid test event, abandon checkout and simulate out-of-order delivery. No duplicate fulfillment, no benefit from a return URL alone. |
 | Game | Prefer the existing engine. For a small browser game start with Canvas and a fixed simulation step. In multiplayer keep inventory, rewards and score authoritative on the server. Validate ownership, bounds and frequency of client requests. | Replay spawn, movement, failure, reset and reconnect. Check duplicate rewards and measure a representative route. |
 
@@ -16,7 +16,7 @@ Use the project's supported stack and conventions first. Pick the smallest appli
 - Validate shapes, sizes and ranges. Prevent SQL injection with parameters and allowlisted identifiers. Keep contextual escaping on to prevent XSS, render text safely and sanitize intentionally supported rich HTML.
 - Rate limit login, costly endpoints and write paths by relevant identity and source. Bound uploads, request time and worker concurrency. Test rejection and recovery.
 - Keep secrets out of client builds, Git, logs and fixtures. Ignore local .env files, ship placeholders only and use the host's secret store. Disable debug in production. Minimize personal data (PII), restrict retention, encrypt sensitive storage and backups, and test deletion. For children or sensitive audiences keep collection off pending qualified review.
-- Use locked dependencies. Before release use the project's trusted secret scanner and dependency auditor. Check the release bundle as well as the source. If tooling is missing, describe the limited checks you ran. Get permission before sending private dependency metadata to an external service.
+- Lock dependencies. Configure missing [scans and audits](bootstrap.md) and check the source and release bundle. Obtain permission before disclosing private dependency metadata. Keep unverified checks explicit.
 
 ## Bound work and recover
 

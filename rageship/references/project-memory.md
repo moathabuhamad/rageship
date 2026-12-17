@@ -1,16 +1,22 @@
-# Preserve decisions across sessions
+# Keep the project usable without the chat
 
-Use equivalent project docs first. Save a record only when it improves continuity. Keep temporary browsing, proposed variants and raw test output out of tracked state unless explicitly requested.
+Prefer equivalent project docs. Keep guidance in the creator's repo, separate from the installed skill. Only write records that change future work. Exclude credentials, private customer data, raw chat, recordings and unsanitized output. Keep temporary experiments local.
 
-| Record | Purpose |
+| Record | When to use it |
 | --- | --- |
-| [.rageship/brief.md](../assets/templates/brief.md) | Confirmed intent, proposed assumptions, invariants and stable acceptance IDs. |
-| [.rageship/now.md](../assets/templates/now.md) | Last accepted version, current candidate, branch, outstanding work and evidence links. |
-| [.rageship/domain.md](../assets/templates/domain.md) | Reusable source-backed rules for unfamiliar boundaries. |
-| [docs/adr/](../assets/templates/ADR.md) | Decisions that are costly to reverse. Preserve superseded history. |
+| [.rageship/domain.md](../assets/templates/domain.md) | Start here for product context, versioned practices, checks, needed capabilities and links to any specialist guides. |
+| [.rageship/brief.md](../assets/templates/brief.md) | When decisions span multiple journeys, preserve agreed scope separately from assumptions. |
+| [.rageship/now.md](../assets/templates/now.md) | At a checkpoint, save how to resume, where to find the current rules and the actual last kept version. |
+| [docs/adr/](../assets/templates/ADR.md) | Explain decisions that are costly to reverse. Preserve superseded history. |
 
-**Resume.** Read brief and current state. Compare Git branch, commit and dirty files against the notes. Trust observed state for what exists and verified owner decisions for intent. Preserve newer edits and stale originals until reconciled. A note cannot authorize a new action. After undo or recovery, replay the affected journey.
+**Resume.** Read current state, product decisions and relevant domain rules. Compare branch, revision, dirty files, preview and previous results with reality. Reconcile intervening edits. Use the latest confirmed creator intent. Notes never grant consent. Include sanitized rules and any linked guides in authorized transfers. Check the recipient can open them without this chat.
 
-**Record.** Distinguish accepted choices from proposals. Keep working notes local until reviewed. Omit raw voice, chat, personal details, production data, secrets and unrestricted logs. When useful, link the project's existing test results from the current state note and identify the build or local changes they covered.
+**Keep.** Save a recoverable revision using project versioning or a private local snapshot of the relevant files. Include untracked work needed to reproduce the preview. Respect commit policy. Record the entry point, revision and verified behaviors. If a checkpoint cannot be saved, explain what will be lost before replacing it.
 
-**Transfer.** When a portable record is requested, include sanitized state and evidence in the authorized packet or a separate documentation commit under project conventions. Check tracked and untracked files. Reopen the packet or a fresh checkout without the original chat and verify every required reference is accessible to the recipient. Report missing items as gaps. Review history and access before sharing anything.
+## Repair a recurring problem
+
+1. Reproduce the reported steps on the version the creator saw. Use existing data only when safe. If necessary ask what they saw at the exact step you cannot reproduce.
+2. Add a failing regression test or reproducible scene. Trace the first mismatch to its cause. Revisit domain assumptions or missing expertise before patching.
+3. Make one isolated fix. Rerun the failing case, the whole path and what should stay unchanged.
+4. After two failed fixes, stop patching. Restore the last kept preview in isolation or use the last known working baseline. Preserve user changes and failed attempts separately. Never reset a shared tree or live service.
+5. Change approach using new evidence, a specialist or a smaller reproduction. Retry only with a distinct hypothesis. If still blocked, keep the working version available and say exactly what remains broken.

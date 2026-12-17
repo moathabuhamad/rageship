@@ -1,7 +1,7 @@
 {
   "name": "rageship",
-  "version": "0.12.0",
-  "description": "Build private previews, verify user journeys and review release decisions.",
+  "version": "0.13.0",
+  "description": "Research industry practices, coordinate specialists and guide a product from idea to release.",
   "author": {"name": "RageShip contributors"},
   "repository": "https://github.com/moathabuhamad/rageship",
   "license": "MIT",

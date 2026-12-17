@@ -1,0 +1,25 @@
+import { test, expect } from '@playwright/test';
+
+// Seed an isolated class with one remaining seat before this test.
+test('only one customer can take the last seat', async ({ page, browser, baseURL }) => {
+  const other = await browser.newPage({ baseURL });
+  try {
+    await Promise.all([page.goto('/class'), other.goto('/class')]);
+    const reserve = p => p.getByRole('button', { name: 'Reserve' });
+    const customers = [page, other];
+    for (const customer of customers) await expect(reserve(customer)).toBeEnabled();
+    await Promise.all(customers.map(customer => reserve(customer).click()));
+    const outcomes = await Promise.all(customers.map(async customer => {
+      const status = customer.getByRole('status');
+      await expect(status).toHaveText(/^(Reserved|Full)$/);
+      return status.innerText();
+    }));
+    expect(outcomes.sort()).toEqual(['Full', 'Reserved']);
+    for (const customer of customers) {
+      await customer.reload();
+      await expect(reserve(customer)).toBeDisabled();
+    }
+  } finally {
+    await other.close();
+  }
+});

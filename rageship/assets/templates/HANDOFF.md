@@ -9,7 +9,7 @@
 README instructions for clean build and test, sample data, primary journey, expected outcome, CI link, and required access with owner. No secret values.
 
 ## Product and design
-Link requirements and acceptance IDs, accepted preview decisions, UX/a11y needs, architecture and data-flow diagram, interfaces, ADRs, assets/licensing, and open decisions.
+Link the current domain brief and specialist guides, requirements and acceptance IDs, accepted preview decisions, UX/a11y needs, architecture and data-flow diagram, interfaces, ADRs, assets/licensing and open decisions.
 
 ## Run and release
 Link deployment configuration, staging steps, rollback and data restore, migration caveats, monitoring/alerts, on-call owner, capacity limits, budgets and evidence. Distinguish rehearsed from untested.

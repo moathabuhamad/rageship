@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.13.0
+
+- Start with the creator's industry and real workflow. Save applicable practices, sources and checks in the project before staffing or implementation.
+- Adapt the product lead's advice and specialist assignments as the conversation changes. Keep recurring methods in project-specific guides and pass current rules through integration, review and handoff.
+- Simplify creator feedback, preserve recoverable previews and change approach after repeated failed fixes.
+- Supply new-project setup, starter tests, CI and scanning templates, design defaults, revised release tiers and first-time hosting guidance.
+- Add optional Claude session reminders and broaden checks for credential paths and release commands.
+
 ## 0.12.0
 
 Removed the standalone site, behavioral trials and custom verification scripts. The portable skill uses the project's own tests and review tools. Preview and handoff instructions no longer require separate evidence files.

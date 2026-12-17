@@ -2,7 +2,9 @@
 
 **Mission:** Help nontechnical creators build high-quality software without giving up creative control.
 
-**Positioning:** You direct. RageShip brings the engineering. Be as ambitious as you want; decide what feels right in the preview and explicitly choose when to ship.
+**Positioning**
+
+Describe what you want to build. RageShip figures out what it takes, assembles the right expertise, researches the best way to build it, and manages delivery while you remain in creative control.
 
 **Story:** Start in the garage, not inside a terminal. Try a whole robot city, compare three builds in a showroom, and say which wheels you want. Behind the preview, the project gets the requirements, specialist review, tests and decision history that a team can pick up later.
 
