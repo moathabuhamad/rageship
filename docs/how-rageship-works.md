@@ -18,7 +18,7 @@ flowchart TD
     Candidate --> Gates["Revision-bound checks and separate release approval"]
 ```
 
-Install once for the project, open it in your host, and ask as you normally would. Codex and Claude Code can discover skills from their descriptions; matching depends on the host and prompt. If it misses, use `$rageship` in Codex or `/rageship` in Claude Code. The [entry point](../rageship/SKILL.md) loads the relevant references; there are no separate commands for research, design, security or handoff. Voice input is a host capability: use only explicitly submitted turns, not ambient audio, viewer chat or canceled recordings. Typed prompts use the same flow.
+Install once for the project, open it in your host, and ask as you normally would. Codex and Claude Code can select skills automatically, but matching depends on the host and prompt. Newer Codex CLI versions can omit skill descriptions from the initial skill list. To make RageShip a standing choice in one project, use the [project-scoped setup prompt](../README.md#install) to add a short instruction to the host’s project instructions. If the host still misses it, use `$rageship` in Codex or `/rageship` in Claude Code. The [entry point](../rageship/SKILL.md) loads the relevant references; there are no separate commands for research, design, security or handoff. Voice input is a host capability: use only explicitly submitted turns, not ambient audio, viewer chat or canceled recordings. Typed prompts use the same flow.
 
 ## 2. Split the engineering, not the vision
 

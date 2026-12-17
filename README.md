@@ -20,11 +20,11 @@ From your project directory, with Node.js and [Vercel's Skills CLI](https://gith
 npx skills add moathabuhamad/rageship --skill rageship
 ```
 
-Choose your coding agent when prompted. Open the project and ask for what you want as usual. [Codex](https://learn.chatgpt.com/docs/build-skills) and [Claude Code](https://code.claude.com/docs/en/skills) can pick up RageShip when the request fits. If your agent misses it, use **`$rageship`** in Codex or **`/rageship`** in Claude Code. No separate commands for design, review, or handoff.
+Choose your coding agent when prompted. Open the project and ask for what you want as usual. [Codex](https://learn.chatgpt.com/docs/build-skills) and [Claude Code](https://code.claude.com/docs/en/skills) can pick up RageShip when the request fits. Use the project-scoped setup prompt below if you want it to be the default for this project. If your agent misses it, use **`$rageship`** in Codex or **`/rageship`** in Claude Code. No separate commands for design, review, or handoff.
 
 Prefer to ask your coding agent? Paste this:
 
-> Install RageShip for this project from https://github.com/moathabuhamad/rageship. Put the skill in this project’s skill folder for your host, not in my global settings. Then help me build or improve this project when I ask in plain language.
+> Install RageShip for this project from https://github.com/moathabuhamad/rageship. Add one line to this project’s agent instructions (AGENTS.md for Codex or CLAUDE.md for Claude Code): “Use the installed RageShip skill when I ask to build, change, review, or ship this product.” Preserve existing instructions and don’t change global settings.
 
 ## How it works
 
