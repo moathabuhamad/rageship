@@ -6,9 +6,9 @@ import sys
 import tempfile
 import unittest
 
-ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "scripts" / "check_handoff.py"
-TEMPLATE = ROOT / "assets" / "templates" / "handoff-evidence.json"
+SKILL = Path(__file__).resolve().parents[1] / "rageship"
+SCRIPT = SKILL / "scripts" / "check_handoff.py"
+TEMPLATE = SKILL / "assets" / "templates" / "handoff-evidence.json"
 REV = "candidate-a"
 
 

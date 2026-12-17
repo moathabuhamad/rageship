@@ -96,7 +96,7 @@ def main():
         return 1
     print(f"Skill metadata, JSON, and {links} local Markdown links and {site_links} site URLs checked.", flush=True)
     return subprocess.call(
-        [sys.executable, "-B", "-m", "unittest", "discover", "-s", "rageship/tests", "-v"],
+        [sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests", "-v"],
         cwd=ROOT,
     )
 

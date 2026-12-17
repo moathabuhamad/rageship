@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1
+
+Trims the installed skill to instructions, references, reusable templates, and checkers. Removes standalone examples and outdated evaluation notes, and keeps validation tests outside the installed skill.
+
 ## 0.10.0
 
 Researches where to split a cross-cutting request before assigning specialists. Each specialist still researches the practices for their own block. Adds a creator advice guide for raising concrete, consequential gotchas without pushing a design preference or turning previews into interviews, plus a host-aware chooser that separates trying an option from keeping it.

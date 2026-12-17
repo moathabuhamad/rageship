@@ -6,14 +6,24 @@ import sys
 import tempfile
 import unittest
 
-SKILL = Path(__file__).resolve().parents[1]
+SKILL = Path(__file__).resolve().parents[1] / "rageship"
 CHECKER = SKILL / "scripts" / "check_evidence.py"
-EXAMPLE = SKILL.parent / "examples" / "preview-evidence.json"
+
 
 
 class EvidenceTest(unittest.TestCase):
     def setUp(self):
-        self.example = json.loads(EXAMPLE.read_text(encoding="utf-8"))
+        self.example = {
+            "source_preview": {"id": "test-preview", "revision": "example-base"},
+            "candidate_revision": "example-next",
+            "feedback": "Keep the layout and change the colors.",
+            "journeys": [{
+                "id": "compare-preview",
+                "scenario": "Open the comparison and confirm the original is preserved.",
+                "required": True,
+                "status": "not_run",
+            }],
+        }
         self.complete = copy.deepcopy(self.example)
         self.complete["journeys"][0].update(
             status="verified", revision="example-next", evidence="synthetic test result"
@@ -29,7 +39,7 @@ class EvidenceTest(unittest.TestCase):
             )
         return result.returncode, json.loads(result.stdout)
 
-    def test_public_example_has_unverified_journey(self):
+    def test_unrun_required_journey_blocks(self):
         code, result = self.invoke(self.example)
         self.assertEqual(code, 1)
         self.assertTrue(result["record_valid"])
