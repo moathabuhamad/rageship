@@ -21,5 +21,3 @@ RageShip speaks with one voice. The coordinator is responsible for checking slop
 | The physics and animation workers both think they should own wheel contact. | No creator interruption. Agree ownership and shared events internally, then test them together. |
 | The purchase workflow has no rule for a manager’s own request and it changes approval rights. | “Who should approve a manager’s own purchase: another manager, or someone in finance?” Treat any answer as a project policy decision, not as authorization to run real purchases. |
 | A creator asks for violet wheels in a private preview. | Apply the edit. Do not turn personal taste into a lecture or schedule new research unless the change introduces a concrete issue. |
-
-Design basis: [Microsoft HAX guidance on interruption timing](https://www.microsoft.com/en-us/haxtoolkit/guideline/time-services-based-on-context/) and [human–AI interaction guidelines](https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/) for timing, correction, and user control. These inform the interaction policy; they do not establish that the skill follows it reliably on every host.

@@ -1,4 +1,4 @@
-"""Check the repository with Python's standard library only."""
+"""Validate the portable skill, optional plugin, site and test suite."""
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -6,6 +6,8 @@ import re
 import subprocess
 import sys
 from urllib.parse import unquote, urlsplit
+
+import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "rageship"
@@ -57,19 +59,44 @@ def validate_landing(errors):
     return len(page.urls)
 
 
-def main():
+def validate_skill(skill, changelog, plugin):
     errors = []
-    entrypoint = (SKILL / "SKILL.md").read_text(encoding="utf-8")
+    entrypoint = (skill / "SKILL.md").read_text(encoding="utf-8")
     fields = entrypoint.split("---\n", 2)
-    if len(fields) != 3 or fields[0] or not re.search(r"^name: rageship$", fields[1], re.M):
-        errors.append("SKILL.md must identify the rageship skill")
-    else:
-        desc = re.search(r"^description: (.+)$", fields[1], re.M)
-        if not desc or not 1 <= len(desc[1].strip()) <= 1024:
-            errors.append("SKILL.md must include a discoverable description")
-        version = re.search(r'^  version: "(\d+\.\d+\.\d+)"$', fields[1], re.M)
-        if not version or f"## {version[1]}\n" not in (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"):
-            errors.append("The skill version must appear in CHANGELOG.md")
+    if len(fields) != 3 or fields[0] or not fields[2].strip():
+        return ["Missing skill frontmatter or instructions"]
+    try:
+        meta = yaml.safe_load(fields[1])
+    except yaml.YAMLError as exc:
+        return [f"Invalid SKILL.md YAML: {exc}"]
+    if not isinstance(meta, dict) or meta.get("name") != "rageship":
+        return ["SKILL.md must identify the rageship skill"]
+    desc = meta.get("description")
+    if not isinstance(desc, str) or not 1 <= len(desc.strip()) <= 1024:
+        errors.append("SKILL.md must include a discoverable description")
+    details = meta.get("metadata")
+    version = details.get("version") if isinstance(details, dict) else None
+    if (not isinstance(version, str) or not re.fullmatch(r"\d+\.\d+\.\d+", version)
+            or f"## {version}" not in changelog.splitlines() or plugin.get("version") != version):
+        errors.append("Skill, plugin and changelog versions must agree")
+    for doc in skill.rglob("*.md"):
+        body = doc.read_text(encoding="utf-8")
+        for match in MARKDOWN_LINK.finditer(body):
+            url = urlsplit(match[1])
+            if url.scheme or url.netloc or not url.path:
+                continue
+            target = (doc.parent / unquote(url.path)).resolve()
+            if not target.is_relative_to(skill) or not target.exists():
+                errors.append(f"{doc.name}: unavailable in installed skill: {match[1]}")
+        for path in re.findall(r"scripts/[\w.-]+\.py", body):
+            if not (skill / path).is_file():
+                errors.append(f"{doc.name}: missing helper {path}")
+    return errors
+
+
+def main():
+    plugin = json.loads((ROOT / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
+    errors = validate_skill(SKILL, (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"), plugin)
 
     links = 0
     for doc in ROOT.rglob("*.md"):
@@ -84,7 +111,7 @@ def main():
                 errors.append(f"{doc.relative_to(ROOT)}: broken local link: {match[1]}")
             links += 1
     for doc in ROOT.rglob("*.json"):
-        if any(part.startswith(".") for part in doc.relative_to(ROOT).parts):
+        if any(part.startswith(".") and part != ".claude-plugin" for part in doc.relative_to(ROOT).parts):
             continue
         try:
             json.loads(doc.read_text(encoding="utf-8"))
@@ -95,8 +122,14 @@ def main():
         print("\n".join(errors), file=sys.stderr)
         return 1
     print(f"Skill metadata, JSON, and {links} local Markdown links and {site_links} site URLs checked.", flush=True)
-    return subprocess.call(
+    tests = subprocess.call(
         [sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests", "-v"],
+        cwd=ROOT,
+    )
+    if tests:
+        return tests
+    return subprocess.call(
+        [sys.executable, "-B", str(SKILL / "scripts" / "verify.py"), "--secrets"],
         cwd=ROOT,
     )
 

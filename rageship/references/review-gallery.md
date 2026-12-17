@@ -1,12 +1,12 @@
 # Review gallery
 
-Use this when judging alternatives is easier by seeing or interacting than by reading.
+For an existing gallery, follow the active Try or Keep question. Use the existing control or direct link for a trial and leave project files alone. Only create a comparison when the creator needs new alternatives.
 
 - **Games / 3D:** Make a private comparison scene, never edit the live level to create the gallery. Spawn reviewed copies at labeled spots, with the same lighting, scale reference, initial camera, controls, and test path. Support a walk-through plus a predictable next/previous or reset shortcut where the engine supports it. For animations, synchronize timing and allow replay; for audio, level-match and allow solo/replay. Keep variants and source assets separately versioned. If a render or editor is unavailable, supply labeled screenshots or a manual setup and state the limitation.
 - **Web or app:** Show side-by-side previews or a toggle with the same fixture data, viewport, state and interaction. Provide stable A/B labels, keyboard-accessible controls, and text descriptions. No real user data in previews. Keep private previews truly private.
 - **Voice / accessibility:** State what each variant changes and where it is. Accept “show B again,” “what changed?”, “keep A,” “B with A's wheels,” and “none.” Work with screen readers by using semantic names and an equivalent list or keyboard path wherever supported. Avoid requiring visual cues or a spoken reply.
 - **Evidence:** Tie each variant to its own revision and compare the same relevant metric (e.g. frame time, asset size, or page responsiveness). Flag visible tradeoffs without overriding aesthetic judgment.
-- **Selection:** Record variant ID/revision, the creator's reason, and leave all other candidates unchanged. A mix is a new candidate. Promote only the accepted revision into the local working branch, then run checks on the integrated revision. Publication is a separate decision.
+- **Selection:** Record variant ID/revision, any volunteered reason, and leave all other candidates unchanged. A mix is a new candidate. Promote only the accepted revision into the local working branch, then run checks on the integrated revision. Publication is a separate decision.
 
 ## Give the creator controls, not a transcript
 
@@ -14,5 +14,5 @@ Choose the lightest supported surface: an existing private game scene or app pre
 
 - Start with the creator's current or requested version visible. Offer two comparable options when useful, a one-line difference for each, and a clear **Keep current / Not now** choice. Don't preselect the agent's recommendation. Use the same labels in previews, buttons, voice, text, and project memory. Do not withhold meaningful alternatives for the sake of a fixed number.
 - Keep **Try A/B** (preview only) distinct from **Keep A/B** (explicit design selection). Browsing, focus, play/replay, and closing the screen are not acceptance. If the selected revision is no longer available, show what changed and request a new selection instead of applying the old label to a new build. One click or submitted utterance may select a design, never authorize publishing.
-- Use native controls and visible focus when rendering a web surface; preserve keyboard, touch, and readable labels. Don't use color or sound alone. When comparing audio, let the creator play/replay deliberately, describe the distinction in text, and never require a microphone. See [W3C's radio group pattern](https://www.w3.org/WAI/ARIA/apg/patterns/radio/) when a single-selection control is appropriate.
+- Use native controls and visible focus when rendering a web surface; preserve keyboard, touch, and readable labels. Don't use color or sound alone. When comparing audio, let the creator play/replay deliberately, describe the distinction in text, and never require a microphone.
 - Verify the path that actually exists: try each option, keep or dismiss one, confirm the resulting preview revision, and confirm the originals and public release state are unchanged. For a custom screen, check its keyboard and narrow-layout paths before calling them ready. Record untested surfaces honestly.

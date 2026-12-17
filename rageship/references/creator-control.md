@@ -23,5 +23,3 @@
 | “Actually, go back. But keep the other edit.” | Use a targeted reversal or clarify the exact edit when ambiguous; do not overwrite unrelated work. |
 | “Looks good,” while reviewing preview R1; release candidate is now R2. | Record the design acceptance only; require explicit release authorization for R2 and its destination. |
 | “Stop.” | Stop dispatch, cancel supported jobs, and report unconfirmed cancellation without claiming success. |
-
-Design rationale: [Shneiderman's direct manipulation](https://doi.org/10.1109/MC.1983.1654471) informs visible, incremental, reversible work; [Horvitz's mixed-initiative principles](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/) inform when to act or ask; [Microsoft Research's human–AI interaction guidelines](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/) inform correction and user control. These are design inputs, not evidence that a specific host implements the controls.

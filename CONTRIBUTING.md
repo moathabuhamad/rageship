@@ -1,9 +1,14 @@
 # Contributing to RageShip
 
-Start with the behavior you want to improve. Include the prompt, host, the expected behavior, and what you observed. Use a synthetic project; do not attach client code, private chats, recordings, credentials, or personal data.
+Describe the creator request, host, expected behavior and observed result. Use synthetic projects and sanitized evidence. Keep client code, private chats, credentials, personal data and recordings out of reports.
 
-1. For a behavior change, update [the skill](rageship/SKILL.md) or the relevant reference. Put specialized guidance in a reference rather than expanding the main instructions.
-2. Run `python3 scripts/validate.py` and add a focused test if you change a checker. For a workflow change, describe how you tried it and what remains unverified.
-3. Open a pull request with the scope, test results, and any limits. Contributions are licensed under the repository's [MIT License](LICENSE).
+Use Python 3.9+ with PyYAML for repository checks. The installed skill scripts use only the standard library. In a development environment run
 
-Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+```sh
+python3 -m pip install PyYAML==6.0.3
+python3 -B scripts/validate.py
+```
+
+Keep common decisions in [SKILL.md](rageship/SKILL.md), specialized guidance in conditional references and design sources in [docs](docs/sources.md). Update the version in the skill, plugin and changelog together. Check the [Claude integration](docs/claude-code.md) if plugin behavior changes.
+
+Add focused tests for helpers. For changes to decisions or instructions, run the relevant [paired trials](evals/README.md) outside the installed skill. Include actual changes, verified outcomes, unexpected actions and gaps. Open a pull request under the [MIT license](LICENSE). Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).

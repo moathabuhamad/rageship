@@ -1,0 +1,19 @@
+{
+  "task_id": "",
+  "assignment_id": "",
+  "state": "planned",
+  "owner": "",
+  "goal": "",
+  "base_revision": "",
+  "brief_revision": "",
+  "interface_revision": "",
+  "owned_paths": [],
+  "dependencies": [],
+  "preserve": [],
+  "allowed_tools_and_data": [],
+  "rule_ids": [],
+  "required_checks": [],
+  "limits": {"deadline": null, "concurrency": 1, "attempts": 1, "spend": 0},
+  "stop_conditions": [],
+  "return": {"revision": "", "evidence": [], "gaps": []}
+}

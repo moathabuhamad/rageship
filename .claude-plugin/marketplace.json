@@ -1,0 +1,12 @@
+{
+  "name": "rageship-tools",
+  "metadata": {"description": "RageShip workflows and review tools for creator-led software projects."},
+  "owner": {"name": "RageShip contributors"},
+  "plugins": [
+    {
+      "name": "rageship",
+      "source": "./",
+      "description": "Creator-controlled software builds, private previews and release checks."
+    }
+  ]
+}

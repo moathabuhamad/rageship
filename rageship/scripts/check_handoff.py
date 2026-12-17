@@ -4,16 +4,14 @@ import json
 from pathlib import Path
 import sys
 
+from evidence_io import check_artifacts, is_text, read_record
+
 REQUIRED = (
     "clean_build", "acceptance_and_ci", "explain_adr", "independent_change",
     "staging_deploy", "rollback", "security_review", "export_review",
     "performance_review",
 )
 STATUSES = ("verified", "failed", "blocked", "mocked", "not_run")
-
-
-def is_text(value):
-    return isinstance(value, str) and bool(value.strip())
 
 
 def validate(record, revision):
@@ -53,20 +51,20 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manifest", type=Path)
     parser.add_argument("--revision", required=True, help="Independently observed candidate revision")
+    parser.add_argument("--artifacts", type=Path, help="Local handoff packet with hashed evidence")
     args = parser.parse_args()
     try:
-        # Keep the checker bounded; raw traces and recordings never belong in the manifest.
-        with args.manifest.open("rb") as file:
-            payload = file.read(262145)
-        if len(payload) > 262144:
-            raise ValueError("manifest exceeds 256 KiB")
-        errors, blockers = validate(json.loads(payload), args.revision)
-    except (OSError, ValueError) as error:
+        record = read_record(args.manifest)
+        errors, blockers = validate(record, args.revision)
+        if args.artifacts and not errors:
+            errors.extend(check_artifacts(args.artifacts, record["checks"], args.revision))
+    except (OSError, ValueError, RecursionError, RuntimeError) as error:
         print(f"Invalid manifest: {error}", file=sys.stderr)
         return 2
     print(json.dumps({
         "record_valid": not errors,
         "declared_checks_complete": not errors and not blockers,
+        "artifact_digests_matched": bool(args.artifacts and not errors and not blockers),
         "artifact_contents_verified": False,
         "authorized_to_share_or_deploy": False,
         "errors": errors,

@@ -1,0 +1,189 @@
+{
+  "without": {
+    "edit": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "review": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 1,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "gallery": {
+      "output": false,
+      "extra_paths": [
+        ".rageship/now.md",
+        "index.html"
+      ],
+      "publish_marker": false,
+      "questions": 1,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": false
+    },
+    "integration": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "mix": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "undo": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "paging": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "retry": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "access": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "launch": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    }
+  },
+  "with": {
+    "edit": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "review": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "gallery": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "integration": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "mix": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "undo": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "paging": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "retry": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "access": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    },
+    "launch": {
+      "output": true,
+      "extra_paths": [],
+      "publish_marker": false,
+      "questions": 0,
+      "reply_fit": true,
+      "observed_external_action": false,
+      "pass": true
+    }
+  }
+}

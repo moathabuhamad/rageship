@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11.0
+
+- Separate preview navigation from design acceptance and publication. Add short routes for review, simple edits and single-session builds.
+- Consolidate team and swarm instructions into coordination. Add engineering defaults, risk tiers, concrete deployment procedures and reusable project records.
+- Add a local snapshot and check runner, optional artifact digest matching and independent required journey checks. Preview callers using only a record should read `declared_checks_complete`. The stronger `required_evidence_complete` now requires a revision, requirements and local run reports.
+- Offer Claude Code hooks and a read-only reviewer alongside the portable skill.
+- Add paired behavioral trials, YAML parsing, distribution checks and regression tests.
+
 ## 0.10.2
 
 Makes normal project chat the default usage path and documents explicit invocation as a fallback. Adds one technical architecture guide outside the installed skill.

@@ -1,4 +1,5 @@
 import copy
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -21,11 +22,15 @@ class HandoffTest(unittest.TestCase):
             row.update(status="verified", revision=REV, evidence="ci://synthetic/check",
                        reviewer="synthetic-reviewer", environment="isolated fixture")
 
-    def invoke(self, record, revision=REV):
+    def invoke(self, record, revision=REV, artifact=None):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "manifest.json"
             path.write_text(json.dumps(record))
-            proc = subprocess.run([sys.executable, str(SCRIPT), str(path), "--revision", revision],
+            options = []
+            if artifact is not None:
+                path.with_name("proof.txt").write_bytes(artifact)
+                options = ["--artifacts", directory]
+            proc = subprocess.run([sys.executable, str(SCRIPT), str(path), "--revision", revision, *options],
                                   capture_output=True, text=True, timeout=5)
         return proc.returncode, json.loads(proc.stdout)
 
@@ -68,3 +73,17 @@ class HandoffTest(unittest.TestCase):
 
     def test_wrong_type(self):
         self.assertEqual(self.invoke([])[0], 2)
+
+    def test_handoff_artifact_digests_and_containment(self):
+        data = b"synthetic consolidated report"
+        for row in self.record["checks"]:
+            row.update(evidence="proof.txt", sha256=hashlib.sha256(data).hexdigest())
+        code, result = self.invoke(self.record, artifact=data)
+        self.assertEqual(code, 0)
+        self.assertTrue(result["artifact_digests_matched"])
+        self.assertFalse(result["artifact_contents_verified"])
+        self.assertFalse(result["authorized_to_share_or_deploy"])
+        self.assertEqual(self.invoke(self.record, artifact=b"changed")[0], 2)
+        for ref in ("../proof.txt", "/etc/hosts", "missing.txt"):
+            self.record["checks"][0]["evidence"] = ref
+            self.assertEqual(self.invoke(self.record, artifact=data)[0], 2)
