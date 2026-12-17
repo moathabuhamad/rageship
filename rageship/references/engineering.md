@@ -16,7 +16,7 @@ Use the project's supported stack and conventions first. Pick the smallest appli
 - Validate shapes, sizes and ranges. Prevent SQL injection with parameters and allowlisted identifiers. Keep contextual escaping on to prevent XSS, render text safely and sanitize intentionally supported rich HTML.
 - Rate limit login, costly endpoints and write paths by relevant identity and source. Bound uploads, request time and worker concurrency. Test rejection and recovery.
 - Keep secrets out of client builds, Git, logs and fixtures. Ignore local .env files, ship placeholders only and use the host's secret store. Disable debug in production. Minimize personal data (PII), restrict retention, encrypt sensitive storage and backups, and test deletion. For children or sensitive audiences keep collection off pending qualified review.
-- Use locked dependencies. Before release run a secret scan and dependency audit appropriate to the actual build. Remediate findings, recheck and preserve sanitized results.
+- Use locked dependencies. Before release use the project's trusted secret scanner and dependency auditor. Check the release bundle as well as the source. If tooling is missing, describe the limited checks you ran. Get permission before sending private dependency metadata to an external service.
 
 ## Bound work and recover
 

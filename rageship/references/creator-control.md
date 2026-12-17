@@ -10,6 +10,7 @@
 
 ## During review and after feedback
 
+- Match feedback to the version the creator saw. For a repeated issue, reproduce it on that version first. Try the same steps on the changed version and check what was meant to stay the same.
 - Show the actual scene or flow when supported. Say what changed and where to try it. For competing creative directions, show comparable variants, including the accepted version where useful, with short, stable labels. Let the creator pick, blend, reject, or ask for another option. Do not offer artificial choices on routine edits.
 - Keep changes reversible. Compare, keep, undo and stop must work in plain language; offer equivalent typed controls when the host supports them. Undo should restore the agreed preview or propose a new reversible revision if other edits would be lost. Do not equate undo of a preview with rollback of a published service. On stop, cancel downstream work where supported and report what is still running.
 - Record accepted decisions separately from proposals and engineering evidence in project Markdown. After a restart, recover the accepted preview and preserve the creator's latest decision. A quiet playtest is not consent; “looks good” is not release approval. If revision or destination changes after approval, ask again before publishing.

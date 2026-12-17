@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.0
+
+Removed the standalone site, behavioral trials and custom verification scripts. The portable skill uses the project's own tests and review tools. Preview and handoff instructions no longer require separate evidence files.
+
 ## 0.11.0
 
 - Separate preview navigation from design acceptance and publication. Add short routes for review, simple edits and single-session builds.

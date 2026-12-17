@@ -18,7 +18,7 @@ flowchart TD
     Candidate --> Gates["Revision-bound checks and separate release approval"]
 ```
 
-Install once for the project, open it in your host, and ask as you normally would. Codex and Claude Code can select skills automatically, but matching depends on the host and prompt. To make RageShip a standing choice in one project, use the [project-scoped setup prompt](../README.md#install) to add a short instruction to the host’s project instructions. If the host still misses it, use `$rageship` in Codex or `/rageship` in Claude Code. The [entry point](../rageship/SKILL.md) loads the relevant references; there are no separate commands for research, design, security or handoff. Voice input is a host capability: use only explicitly submitted turns, not ambient audio, viewer chat or canceled recordings. Typed prompts use the same flow.
+Install once for the project, open it in your host, and ask as you normally would. Codex and Claude Code can select skills automatically, but matching depends on the host and prompt. To make RageShip a standing choice in one project, use the [project setup instructions](../README.md#install) to add a short instruction to the host’s project instructions. If the host still misses it, use `$rageship` in Codex or `/rageship` in Claude Code. The [entry point](../rageship/SKILL.md) loads the relevant references; there are no separate commands for research, design, security or handoff. Voice input is a host capability: use only explicitly submitted turns, not ambient audio, viewer chat or canceled recordings. Typed prompts use the same flow.
 
 ## 2. Coordinate when work crosses boundaries
 
@@ -52,7 +52,7 @@ flowchart TD
 
 Use the interaction the project and host already support: a playable scene, product preview, choice buttons, or labeled text and voice. Browsing or dismissing a preview is not acceptance. Keep the requested version intact when proposing an alternative; a mix creates a different revision. Mention a gotcha only when there is a concrete consequence the creator can judge. A checked design is not permission to publish.
 
-Tie feedback and verification to the exact candidate revision. Re-run the affected journey and meaningful failure paths; say what actually ran, what was mocked and what remains unchecked. Set performance budgets against comparable workloads, use independent defensive review where warranted, and require deployment and rollback evidence at release. The optional runner fingerprints source files and runs explicit checks. The record checkers compare scoped declarations and local artifact hashes. A trusted operator still needs to assess coverage and authenticity. See [creator advice](../rageship/references/creator-advice.md), [review controls](../rageship/references/review-gallery.md), [evidence](../rageship/references/preview-evidence.md) and [release](../rageship/references/quality-and-release.md).
+Use the project's tests and try the affected path on the version the creator will see. Include relevant failure cases. Say which checks ran, which failed and which parts are simulated. See [creator control](../rageship/references/creator-control.md), [advice](../rageship/references/creator-advice.md) and [release decisions](../rageship/references/quality-and-release.md).
 
 ## 4. The repository is the handoff
 
@@ -61,7 +61,6 @@ Tie feedback and verification to the exact candidate revision. Re-run the affect
 | `.rageship/brief.md` and `.rageship/now.md` | Confirmed intent, acceptance criteria, current candidate, last accepted revision and next step. |
 | `.rageship/domain.md` | Applicable rules, source and version, date checked, and open questions. |
 | `docs/adr/` | Material architecture decisions, alternatives, consequences and when to revisit them. |
-| `.rageship/evidence/` | Sanitized references to tests and metrics for the exact revision. |
 | `docs/HANDOFF.md` | Entry point for setup, CI, deployment, rollback, observability and ownership. |
 
 Use equivalent docs already in the project instead of adding duplicate files. A fresh reviewer should be able to set up the project, replay the main journey and make a small change without the original chat. Do not retain raw voice/chat, secret values or live customer data. A note or a saved decision cannot authorize a new release. See [project memory](../rageship/references/project-memory.md) and [team handoff](../rageship/references/team-handoff.md).
@@ -70,7 +69,7 @@ A private working note can be untracked. Before claiming a portable handoff, che
 
 ## Deployment and enforcement
 
-Use the [target-specific deployment instructions](../rageship/references/deploy.md) after the owner has approved the exact release. The [optional Claude plugin](claude-code.md) adds host hooks and a separate read-only reviewer. The [evaluation suite](../evals/README.md) measures local behavior. [Design sources](sources.md) live outside the installed skill.
+Use the [target-specific deployment instructions](../rageship/references/deploy.md) after the owner has approved the exact release. The [optional Claude plugin](claude-code.md) adds host hooks and a separate read-only reviewer. [Design sources](sources.md) live outside the installed skill.
 
 ## What the skill cannot guarantee
 

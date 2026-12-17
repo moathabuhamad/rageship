@@ -1,6 +1,6 @@
 # Security policy
 
-The current release is the supported line. RageShip includes local validators, an optional verification runner and an [optional Claude plugin](docs/claude-code.md). Its pattern scan misses many kinds of secrets. Use a dedicated scanner, protected release jobs and host-enforced isolation. Run only trusted, reviewed tests in a restricted environment. Dependency audits may transmit package metadata. A local report can be forged. Check original artifacts, approval and access independently.
+The current release is the supported line. The portable skill provides workflow guidance. The [optional Claude plugin](docs/claude-code.md) filters selected tool calls. Keep access controls, release permissions and secret handling in the host and project tools. Review the files and target before sharing or publishing.
 
 Use GitHub's **Security → Report a vulnerability** option if private vulnerability reporting is enabled. If it is unavailable, contact the repository owner privately through a method you already have. Do not file a public issue with sensitive details, secrets, or information that would expose another project.
 

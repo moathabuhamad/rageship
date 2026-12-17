@@ -1,6 +1,6 @@
 {
   "name": "rageship",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "Build private previews, verify user journeys and review release decisions.",
   "author": {"name": "RageShip contributors"},
   "repository": "https://github.com/moathabuhamad/rageship",
