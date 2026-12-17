@@ -1,32 +1,63 @@
 # RageShip
 
+![RageShip. Your idea. The right team behind it. A potter directs her booking page while three little robots research, design and check it.](docs/assets/rageship-studio.jpg)
+
 **Describe what you want to build. RageShip figures out what it takes, assembles the right expertise, researches the best way to build it, and manages delivery while you remain in creative control.**
 
-![RageShip garage illustration showing a robot with a salvaged wheel](docs/assets/rageship-hero.svg)
+RageShip is a single [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. It turns your agent into a product partner who learns how your work gets done. You can start with an empty folder or a half-built app, even if you’ve never written code.
 
-RageShip is one portable [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. You talk to one product lead who learns how your field works and adapts as your idea changes. You can start with an empty folder and a problem in your own words.
+[Get started](#get-started) · [One-page overview](docs/assets/rageship-overview.pdf) · [How it works](docs/how-rageship-works.md)
 
-## What it feels like
+## Start with the problem
 
-> “I teach pottery on Saturdays. I have six seats and keep getting too many bookings.”
+Imagine you run a pottery studio.
 
-RageShip works out how reservations should behave, builds a private page and checks what happens when two students try to book the last seat. You try the page and tell it what feels off.
+> **You** — I have six wheels. Last Saturday seven people turned up. Can you make me a booking page?
 
-> “Actually, I want to take a deposit.”
+> **RageShip** — Can students book all six wheels, or do you keep one for demonstrations?
 
-That brings payment and booking expertise into the work. RageShip checks the provider's rules and prepares a test checkout. You might hear **“If someone leaves before paying, how long should we hold their seat?”** You never have to pick a database, recruit a team or read a test log.
+> **You** — I use one for demos. The other five are for students.
 
-**Try** a version, **keep** the one you like, or ask for a change. Keeping a version leaves it private. When you want to **publish**, RageShip guides you through any account steps and confirms exactly what will go live and who can see it.
+That detail changes the whole page. RageShip builds a private version with five places and checks what happens when two students try to take the last one at the same time. You can try it from a student’s point of view.
 
-## Install
+> **You** — I’d also like to take a deposit.
 
-Open your project folder in your coding agent. You can ask it to set things up for you.
+Now the booking rules and the payment flow have to work together. RageShip checks the payment provider’s guidance and brings in the expertise to handle interrupted payments. One question might come back to you.
+
+> **RageShip** — While someone is paying, how long should we hold their wheel before another student can book it?
+
+That’s your call. RageShip handles the timer, the payment checks and the test for the last wheel. You can try it with pretend payments before anyone is charged.
+
+## The expertise follows the idea
+
+| What you want to build | What RageShip figures out behind the scenes |
+| --- | --- |
+| A repair shop app | How the customer approves a revised estimate and which version the mechanic sees. |
+| A multiplayer racing game | How steering, animation and sound work together, and what happens when a player reconnects mid-race. |
+| A restaurant ordering system | How a sold-out dish disappears from ordering while the kitchen keeps the orders it already accepted. |
+
+RageShip [researches your field](rageship/references/domain-research.md) and saves the useful practices in your project. When your idea changes, it revisits the affected decisions and [brings in new expertise](rageship/references/coordination.md). You keep talking to the same agent. If the host can’t run separate specialists, that agent covers the work in sequence.
+
+## You decide what ships
+
+- **Try it.** Open a private preview. Ask for a change, compare versions or undo an edit.
+- **Keep it.** Save the version you like. It stays private.
+- **Publish it.** Decide which version goes live, where and for whom. RageShip walks you through any personal account steps and checks the live result when it has access.
+
+RageShip handles setup, design, testing, security and performance checks. It tells you what worked, what’s simulated and what still needs attention. Your coding agent supplies the tools and permissions. If a decision needs expertise you don’t have, a private preview can help you show the question to someone who does. [High-risk operations](rageship/references/quality-and-release.md) require qualified human review before launch.
+
+<a id="install"></a>
+
+## Get started
+
+Open a project folder in your coding agent and ask it to set up RageShip.
 
 > Install the RageShip skill from moathabuhamad/rageship for this project. Check that you can find it and use it when I ask to build, change, review or ship this product. Preserve my other project instructions.
 
-Once installed, ask in your own words. If your agent misses the skill, type `$rageship` in Codex or `/rageship` in Claude Code.
+Then tell it what you want to make. If you need to call the skill directly, type `$rageship` in Codex or `/rageship` in Claude Code.
 
-### Manual setup
+<details>
+<summary>Manual installation and setup for multiple agents</summary>
 
 Run the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js in your project folder and choose your coding agent. For Claude Code, make sure the project has a `.claude/skills/` folder first.
 
@@ -41,15 +72,10 @@ mkdir -p .claude/skills
 npx skills add moathabuhamad/rageship --skill rageship --agent codex claude-code
 ```
 
-You can also copy the entire [`rageship/` folder](rageship/) into your agent's skills directory. Keep `SKILL.md`, `references/` and `assets/` together. The project paths are [`.agents/skills/rageship/` for Codex](https://learn.chatgpt.com/docs/build-skills) and [`.claude/skills/rageship/` for Claude Code](https://code.claude.com/docs/en/skills). Reopen the project if needed.
+You can also copy the entire [`rageship/` folder](rageship/) into your agent’s skills directory. Keep `SKILL.md`, `references/` and `assets/` together. The project paths are [`.agents/skills/rageship/` for Codex](https://learn.chatgpt.com/docs/build-skills) and [`.claude/skills/rageship/` for Claude Code](https://code.claude.com/docs/en/skills). Reopen the project if needed.
 
-## Behind the scenes
+</details>
 
-- The agent [researches your industry](rageship/references/domain-research.md) before deciding who and what the project needs. It saves relevant practices in your project so future contributors can use them.
-- [Specialists](rageship/references/coordination.md) work from those same decisions. The team changes when the work changes. If your host cannot delegate, one agent covers the responsibilities in sequence.
-- RageShip [sets up missing tools and tests](rageship/references/bootstrap.md), checks the combined result and explains what works, what is simulated and what remains uncertain. Small edits stay small.
-- You keep [creative control](rageship/references/creator-control.md). [Release guidance](rageship/references/quality-and-release.md) covers risk, recovery and when a qualified human needs to review a sensitive operation.
-
-Your coding host supplies research access, agents, previews and execution permissions. The skill itself needs no runtime. It cannot guarantee current advice, compliance or defect-free software. It tells you when a limitation affects what you can try or safely launch.
+## Explore the project
 
 [Skill](rageship/SKILL.md) · [Technical guide](docs/how-rageship-works.md) · [Sources](docs/sources.md) · [Brand kit](docs/brand.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)

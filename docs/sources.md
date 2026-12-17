@@ -1,6 +1,6 @@
 # Design and implementation sources
 
-These sources explain the design choices behind RageShip. Research the creator's specific field and check current primary guidance when applying the skill. Offline work can use local evidence and provisional assumptions.
+These sources explain the design choices behind [RageShip’s workflow](how-rageship-works.md). The agent researches the creator’s specific field and checks current primary guidance for each project. Offline work can use local evidence and provisional assumptions.
 
 ## Coordination
 
@@ -9,27 +9,28 @@ These sources explain the design choices behind RageShip. Research the creator's
 - [Scrum Guide](https://scrumguides.org/scrum-guide.html)
 - [Azure Architecture Center’s domain analysis](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis)
 
-## Creator advice
+## Product guidance and creative control
 
 - [Microsoft HAX guidance on interruption timing](https://www.microsoft.com/en-us/haxtoolkit/guideline/time-services-based-on-context/)
-- [human–AI interaction guidelines](https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/)
-
-## Creator control
-
 - [Shneiderman's direct manipulation](https://doi.org/10.1109/MC.1983.1654471)
 - [Horvitz's mixed-initiative principles](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/)
 - [Microsoft Research's human–AI interaction guidelines](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)
 
-## Creator experience
+## Designing the experience
 
 - [GOV.UK Service Manual: user needs](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs)
 - [Nielsen Norman Group usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)
 - [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+- [W3C's radio group pattern](https://www.w3.org/WAI/ARIA/apg/patterns/radio/)
 
-## Domain research
+## Examples of industry and platform research
 
+- [Collections Trust’s Spectrum 5.1 guidance on location and movement control](https://collectionstrust.org.uk/wp-content/uploads/2017/09/5-1-EN-03-Location-and-movement-control-print.pdf#page=2) informs the museum example in the technical guide.
 - [Roblox MicroProfiler](https://create.roblox.com/docs/performance-optimization/microprofiler)
-- [fulfillment guidance](https://docs.stripe.com/checkout/fulfillment)
+- [Stripe Checkout fulfillment guidance](https://docs.stripe.com/checkout/fulfillment)
+
+## Agent tools and project guidance
+
 - [Claude Code Agent Teams](https://code.claude.com/docs/en/agent-teams)
 - [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills)
 - [GitHub Spec Kit](https://github.com/github/spec-kit)
@@ -53,14 +54,6 @@ These sources explain the design choices behind RageShip. Research the creator's
 - [NIST SSDF](https://csrc.nist.gov/pubs/sp/800/218/final)
 - [Google's code review guide](https://google.github.io/eng-practices/review/reviewer/looking-for)
 - [Google SRE's monitoring guidance](https://sre.google/sre-book/monitoring-distributed-systems/)
-
-## Review gallery
-
-- [W3C's radio group pattern](https://www.w3.org/WAI/ARIA/apg/patterns/radio/)
-
-## Security review
-
-- [Codex Security's defensive review skill guidance](https://github.com/openai/codex-security/blob/main/plugins/codex-security/skills/check-skills/SKILL.md)
 
 ## Team handoff
 
