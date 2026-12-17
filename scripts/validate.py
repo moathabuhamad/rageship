@@ -1,9 +1,7 @@
-"""Check the skill package and optional Claude plugin."""
+"""Check the portable RageShip skill and its documentation."""
 import json
 from pathlib import Path
 import re
-import sys
-import unittest
 from urllib.parse import unquote, urlsplit
 
 import yaml
@@ -14,6 +12,10 @@ SKILL = ROOT / "rageship"
 
 
 def check_package():
+    entries = [p for p in ROOT.rglob("SKILL.md")
+               if not any(part.startswith(".") for part in p.relative_to(ROOT).parts)]
+    if entries != [SKILL / "SKILL.md"]:
+        raise ValueError("Expected one skill at rageship/SKILL.md")
     header, data, body = (SKILL / "SKILL.md").read_text(encoding="utf-8").split("---\n", 2)
     meta = yaml.safe_load(data)
     if header or not body.strip() or not isinstance(meta, dict) or meta.get("name") != SKILL.name:
@@ -22,14 +24,12 @@ def check_package():
     if not isinstance(description, str) or not 1 <= len(description.strip()) <= 1024:
         raise ValueError("Missing or invalid skill description")
 
-    plugin = json.loads((ROOT / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
     version = meta["metadata"]["version"]
-    if (plugin["skills"] != "./rageship" or plugin["version"] != version
-            or f"## {version}" not in (ROOT / "CHANGELOG.md").read_text(encoding="utf-8").splitlines()):
-        raise ValueError("Skill, plugin and changelog must agree")
+    if f"## {version}" not in (ROOT / "CHANGELOG.md").read_text(encoding="utf-8").splitlines():
+        raise ValueError("Skill and changelog must agree")
 
     for path in ROOT.rglob("*"):
-        if any(part.startswith(".") and part != ".claude-plugin" for part in path.relative_to(ROOT).parts):
+        if any(part.startswith(".") for part in path.relative_to(ROOT).parts):
             continue
         if path.suffix == ".json":
             json.loads(path.read_text(encoding="utf-8"))
@@ -47,5 +47,4 @@ def check_package():
 
 if __name__ == "__main__":
     check_package()
-    tests = unittest.defaultTestLoader.discover(str(ROOT / "tests"))
-    sys.exit(not unittest.TextTestRunner().run(tests).wasSuccessful())
+    print("RageShip skill and local links are valid.")

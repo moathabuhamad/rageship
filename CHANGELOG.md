@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.0
+
+Ship a single portable Agent Skill for Codex, Claude Code and other compatible hosts. Remove the separate Claude plugin, marketplace, hooks and bundled reviewer. Project recovery and review guidance live in the skill. The host supplies available agents and enforces permissions.
+
 ## 0.13.0
 
 - Start with the creator's industry and real workflow. Save applicable practices, sources and checks in the project before staffing or implementation.

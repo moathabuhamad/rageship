@@ -64,4 +64,4 @@ The [coordinator](../rageship/references/coordination.md) passes only the releva
 
 The host controls tool access, delegation, cost limits, isolation, credentials and deployments. An installed skill can guide a single session or coordinate available workers. In a single session it cannot supply independent review. Without current sources it can test provisional behavior locally and isolate the affected live operation.
 
-For a new project the [setup guide](../rageship/references/bootstrap.md) supplies adaptable starting files. The [release tiers](../rageship/references/quality-and-release.md) and [deployment guide](../rageship/references/deploy.md) cover first-time setup, live verification and recovery. The [optional Claude plugin](claude-code.md) adds a read-only reviewer and targeted hooks. [Sources](sources.md) explain the design.
+For a new project the [setup guide](../rageship/references/bootstrap.md) supplies adaptable starting files. The [release tiers](../rageship/references/quality-and-release.md) and [deployment guide](../rageship/references/deploy.md) cover first-time setup, live verification and recovery. [Sources](sources.md) explain the design.

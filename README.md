@@ -4,7 +4,7 @@
 
 ![RageShip garage illustration showing a robot with a salvaged wheel](docs/assets/rageship-hero.svg)
 
-RageShip is a skill for your coding agent. You talk to one product lead who learns how your field works and adapts as your idea changes. You can start with an empty folder and a problem in your own words.
+RageShip is one portable [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. You talk to one product lead who learns how your field works and adapts as your idea changes. You can start with an empty folder and a problem in your own words.
 
 ## What it feels like
 
@@ -22,26 +22,26 @@ That brings payment and booking expertise into the work. RageShip checks the pro
 
 Open your project folder in your coding agent. You can ask it to set things up for you.
 
-> Install the RageShip skill from moathabuhamad/rageship for this project and use it when I ask to build, change, review or ship this product. Preserve my other project instructions.
+> Install the RageShip skill from moathabuhamad/rageship for this project. Check that you can find it and use it when I ask to build, change, review or ship this product. Preserve my other project instructions.
 
-For manual setup, run the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js in your project folder and choose your coding agent.
+Once installed, ask in your own words. If your agent misses the skill, type `$rageship` in Codex or `/rageship` in Claude Code.
+
+### Manual setup
+
+Run the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js in your project folder and choose your coding agent. For Claude Code, make sure the project has a `.claude/skills/` folder first.
 
 ```sh
 npx skills add moathabuhamad/rageship --skill rageship
 ```
 
-Reopen your project. Ask in your own words. If your agent misses the skill, use `$rageship` in Codex or `/rageship` in Claude Code. A standing instruction in `AGENTS.md` or `CLAUDE.md` can make RageShip the default for this project.
+To set up both Codex and Claude Code in a fresh project, run these two commands.
 
-### Optional Claude Code plugin
-
-The [Claude Code plugin](docs/claude-code.md) includes the same skill, a read-only reviewer, project reminders and permission checks for common commands. Choose one installation method. The plugin hooks require Python 3.9+.
-
-```text
-/plugin marketplace add moathabuhamad/rageship
-/plugin install rageship@rageship-tools
+```sh
+mkdir -p .claude/skills
+npx skills add moathabuhamad/rageship --skill rageship --agent codex claude-code
 ```
 
-Invoke `/rageship:rageship` to start explicitly.
+You can also copy the entire [`rageship/` folder](rageship/) into your agent's skills directory. Keep `SKILL.md`, `references/` and `assets/` together. The project paths are [`.agents/skills/rageship/` for Codex](https://learn.chatgpt.com/docs/build-skills) and [`.claude/skills/rageship/` for Claude Code](https://code.claude.com/docs/en/skills). Reopen the project if needed.
 
 ## Behind the scenes
 
