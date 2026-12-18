@@ -1,0 +1,9 @@
+# Standing responsibilities · r2 · 2026-12-18
+Brief r2, rules r1. Local trial tier 1, solo. No shared identity, input, server, media or service. Reassess on sharing or persistence. One compact guide, current web references checked today.
+
+- SEC1 (D3,I2) Security. DOM XSS from URL input and unexpected outbound requests. Ignore URL data, use textContent, restrict network via CSP. Test inert URL text and offline load. [OWASP XSS prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
+- PERF1 (I1) Performance. Update six fixed elements synchronously without layout reads or network. Target under 50 ms for click handler in Chromium on this host, three warm runs via [performance.now](https://developer.mozilla.org/en-US/docs/Web/API/Performance/now). No prior build.
+- ARC1 (D3,I2) Architecture. Single HTML file runs locally, no host or installation. In-memory session only as [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) on file URLs is unreliable. Check reload and isolated tabs.
+- CODE1 (D1,D2,I1) Code design. Isolate index and history. Push on real moves, [pop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop) to undo even across skips. Test valid and denied moves and syntax with Node 22. No package tooling.
+- VER1 (I1,I2) Verification. [Playwright](https://playwright.dev/docs/best-practices) role-based browser checks and separate scenario pass. See verification/strategy.md.
+- UI1 (I1,P1,D1,D2) Interface. For B retain A’s dial and colors, replace scenery with dim desk lighting and compare controls against A. Stable native controls, distinct text states, high contrast, visible focus, live cue announcement. Inspect small and large widths and keyboard use against [WCAG 2.2](https://www.w3.org/TR/WCAG22/).

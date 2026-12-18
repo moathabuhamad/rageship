@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" role="img" aria-labelledby="hero-title hero-desc" font-family="'Arial Black', 'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif">
+  <title id="hero-title">RageShip. Born from rageprompting. Built for shipping.</title>
+  <desc id="hero-desc">A determined paper boat with a lightning bolt sail sits above the RageShip wordmark. Two shouted prompts, "Why are the cars slower?!" and "I said keep the drift", sit above three calm product windows: a racing game, a print shop and a project board. Three small robots work on them.</desc>
+  <defs>
+    <clipPath id="clip-game"><rect width="320" height="230" rx="16"/></clipPath>
+    <clipPath id="clip-shop"><rect width="300" height="240" rx="16"/></clipPath>
+    <clipPath id="clip-board"><rect width="420" height="220" rx="16"/></clipPath>
+    <g id="bot">
+      <line x1="0" y1="-44" x2="0" y2="-58" stroke="#24122C" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="0" cy="-63" r="7" fill="#F5B83D" stroke="#24122C" stroke-width="4"/>
+      <circle cx="-28" cy="-24" r="7" fill="#FF728E" stroke="#24122C" stroke-width="4"/>
+      <circle cx="28" cy="-24" r="7" fill="#FF728E" stroke="#24122C" stroke-width="4"/>
+      <rect x="-26" y="-44" width="52" height="40" rx="14" fill="#FFFDF7" stroke="#24122C" stroke-width="4"/>
+      <circle cx="-10" cy="-26" r="4.5" fill="#24122C"/>
+      <circle cx="10" cy="-26" r="4.5" fill="#24122C"/>
+      <path d="M-7 -15q7 6 14 0" fill="none" stroke="#24122C" stroke-width="3" stroke-linecap="round"/>
+      <rect x="-18" y="-4" width="36" height="34" rx="9" fill="#CDBBE8" stroke="#24122C" stroke-width="4"/>
+    </g>
+  </defs>
+
+  <rect width="1600" height="800" fill="#FFF1DB"/>
+
+  <!-- Left: mark, wordmark, tagline -->
+  <g transform="translate(86 44) scale(1.84)">
+    <path fill="#FF4769" d="M31.8 64.7 69.5 6.1Q71 3.8 70.5 6.7L63 42.2 81.1 35.8Q82.7 35.2 83.3 36.7L96.9 65.6 64 76.8 58.2 74.8 63.5 54.6 32.5 65.7Q30.6 66.4 31.8 64.7Z"/>
+    <path fill="#24122C" fill-rule="evenodd" d="M3 63.2Q1.5 59.9 5 61L64 81.5 123 61Q126.5 59.9 125 63.2L103.9 108.6Q103.2 110 101.6 110H26.4Q24.8 110 24.1 108.6Z M35.5 82.4 57.4 94.6C50.6 106.9 29.7 100.9 35.5 82.4Z M92.5 82.4 70.6 94.6C77.4 106.9 98.3 100.9 92.5 82.4Z"/>
+  </g>
+
+  <g transform="translate(83 289) scale(1.065)">
+    <g fill="#24122C" fill-rule="evenodd" transform="translate(18 0) skewX(-10)">
+      <path transform="translate(0)" d="M0 0H48C73 0 87 12 87 34 87 48 80 59 66 64L89 100H57L38 69H27V100H0ZM27 22V48H46C55 48 60 43 60 35S55 22 46 22Z"/>
+      <path transform="translate(90)" d="M0 62C0 38 14 22 34 22 44 22 51 26 56 33V24H82V100H56V91C51 98 44 102 34 102 14 102 0 86 0 62ZM26 62C26 73 32 80 41 80S57 73 57 62 50 44 41 44 26 51 26 62Z"/>
+      <path transform="translate(179)" d="M56 24H82V92C82 118 65 131 38 131 23 131 10 127 1 121L10 103Q23 111 37 111C50 111 56 106 56 95V89Q48 99 34 99C15 99 0 84 0 61S14 22 34 22Q48 22 56 33ZM26 61C26 71 32 78 41 78S57 71 57 61 50 44 41 44 26 51 26 61Z"/>
+      <path transform="translate(268)" d="M79 69H25C27 78 33 83 43 83Q55 83 64 74L77 88Q64 102 41 102C16 102 0 86 0 62 0 39 17 22 41 22 65 22 80 38 80 61Q80 66 79 69ZM25 54H55Q54 41 41 41 28 41 25 54Z"/>
+      <path transform="translate(351)" d="M0 85 15 67Q30 79 48 79C56 79 60 77 60 72S54 65 40 62C18 57 5 50 5 31 5 11 21-2 45-2Q70-2 87 12L73 31Q59 21 44 21C37 21 33 23 33 27 33 32 37 34 53 38 78 44 88 51 88 69 88 90 72 102 47 102Q19 102 0 85Z"/>
+      <path transform="translate(446)" d="M0-4H26V34Q35 22 50 22C67 22 77 33 77 52V100H51V59Q51 45 39 45C31 45 26 50 26 60V100H0Z"/>
+      <path transform="translate(532)" d="M0 24H26V100H0Z"/>
+      <path transform="translate(568)" d="M0 24H26V33C31 26 38 22 48 22 68 22 82 38 82 62S68 102 48 102C38 102 31 98 26 91V129H0ZM25 62C25 73 32 80 41 80S56 73 56 62 50 44 41 44 25 51 25 62Z"/>
+      <path fill="#FF4769" d="M532 15V-6H558V15Z"/>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" fill="#24122C">
+    <text x="88" y="528" font-size="50" font-weight="800" textLength="650" lengthAdjust="spacingAndGlyphs">Born from rageprompting.</text>
+    <text x="88" y="592" font-size="50" font-weight="800" textLength="515" lengthAdjust="spacingAndGlyphs">Built for shipping.</text>
+    <text x="88" y="692" font-size="25" font-weight="600" opacity=".78" textLength="690" lengthAdjust="spacingAndGlyphs">One Agent Skill for Codex, Claude Code and compatible agents</text>
+  </g>
+
+  <!-- Right: the rage -->
+  <g transform="rotate(-4 1110 120)">
+    <path d="M902 62H1328a22 22 0 0 1 22 22v60a22 22 0 0 1-22 22H1010l-72 50 20-50h-56a22 22 0 0 1-22-22V84a22 22 0 0 1 22-22Z" fill="#FF728E" stroke="#24122C" stroke-width="5" stroke-linejoin="round"/>
+    <text x="1115" y="126" font-size="30" font-weight="900" fill="#24122C" text-anchor="middle" textLength="410" lengthAdjust="spacingAndGlyphs">WHY ARE THE CARS SLOWER?!</text>
+  </g>
+  <g transform="rotate(3 1370 214)">
+    <path d="M1222 182H1512a18 18 0 0 1 18 18v36a18 18 0 0 1-18 18h-28l14 40-58-40H1222a18 18 0 0 1-18-18v-36a18 18 0 0 1 18-18Z" fill="#24122C" stroke="#24122C" stroke-width="5" stroke-linejoin="round"/>
+    <text x="1367" y="228" font-size="24" font-weight="900" fill="#FFF1DB" text-anchor="middle" textLength="280" lengthAdjust="spacingAndGlyphs">I SAID KEEP THE DRIFT</text>
+  </g>
+
+  <!-- Racing game -->
+  <g transform="translate(868 318) rotate(-3)">
+    <use href="#bot" x="236" y="-22"/>
+    <g clip-path="url(#clip-game)">
+      <rect width="320" height="230" fill="#FFE3C7"/>
+      <circle cx="238" cy="104" r="30" fill="#F5B83D" stroke="#24122C" stroke-width="4"/>
+      <rect y="104" width="320" height="126" fill="#E9DDF6"/>
+      <path d="M0 104H320" stroke="#24122C" stroke-width="4"/>
+      <path d="M52 230H268L184 104H136Z" fill="#24122C"/>
+      <path d="M160 222V112" stroke="#FFF1DB" stroke-width="5" stroke-dasharray="16 14"/>
+      <path d="M58 168H92M46 190H88M228 168H262M232 190H274" stroke="#24122C" stroke-width="4" stroke-linecap="round"/>
+      <rect x="112" y="190" width="20" height="22" rx="6" fill="#24122C" stroke="#FFF1DB" stroke-width="2"/>
+      <rect x="188" y="190" width="20" height="22" rx="6" fill="#24122C" stroke="#FFF1DB" stroke-width="2"/>
+      <rect x="134" y="134" width="52" height="30" rx="9" fill="#FFFDF7" stroke="#24122C" stroke-width="4"/>
+      <rect x="118" y="154" width="84" height="46" rx="13" fill="#FF728E" stroke="#24122C" stroke-width="4"/>
+      <rect x="126" y="170" width="16" height="9" rx="3" fill="#F5B83D" stroke="#24122C" stroke-width="2.5"/>
+      <rect x="178" y="170" width="16" height="9" rx="3" fill="#F5B83D" stroke="#24122C" stroke-width="2.5"/>
+      <rect width="320" height="36" fill="#CDBBE8"/>
+      <path d="M0 36H320" stroke="#24122C" stroke-width="4"/>
+      <circle cx="22" cy="18" r="5.5" fill="#24122C"/><circle cx="42" cy="18" r="5.5" fill="#24122C"/><circle cx="62" cy="18" r="5.5" fill="#24122C"/>
+    </g>
+    <rect width="320" height="230" rx="16" fill="none" stroke="#24122C" stroke-width="5"/>
+    <circle cx="214" cy="2" r="8" fill="#FFFDF7" stroke="#24122C" stroke-width="4"/>
+    <circle cx="258" cy="2" r="8" fill="#FFFDF7" stroke="#24122C" stroke-width="4"/>
+  </g>
+
+  <!-- Print shop -->
+  <g transform="translate(1236 322) rotate(4)">
+    <use href="#bot" x="78" y="-22"/>
+    <g clip-path="url(#clip-shop)">
+      <rect width="300" height="240" fill="#FFFDF7"/>
+      <g stroke="#24122C" stroke-width="4">
+        <rect x="22" y="54" width="118" height="68" rx="10" fill="#E9DDF6"/>
+        <rect x="160" y="54" width="118" height="68" rx="10" fill="#FFE3C7"/>
+        <rect x="22" y="136" width="118" height="56" rx="10" fill="#FFC9D4"/>
+        <rect x="160" y="136" width="118" height="56" rx="10" fill="#E9DDF6"/>
+      </g>
+      <path d="M40 110 66 80 84 98 98 86 122 110Z" fill="#24122C"/>
+      <circle cx="112" cy="72" r="8" fill="#F5B83D" stroke="#24122C" stroke-width="3"/>
+      <path d="M176 112C196 78 212 78 222 96 232 78 250 84 262 112Z" fill="#FF728E" stroke="#24122C" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="80" cy="164" r="16" fill="#FFFDF7" stroke="#24122C" stroke-width="3"/>
+      <path d="M176 180 204 152 226 172 244 158 262 180Z" fill="#24122C"/>
+      <g transform="rotate(-10 222 92)">
+        <rect x="196" y="80" width="60" height="24" rx="5" fill="#24122C"/>
+        <text x="226" y="98" font-size="15" font-weight="900" fill="#FFF1DB" text-anchor="middle" textLength="44" lengthAdjust="spacingAndGlyphs">SOLD</text>
+      </g>
+      <rect x="22" y="208" width="92" height="11" rx="5.5" fill="#24122C" opacity=".28"/>
+      <rect x="170" y="202" width="108" height="24" rx="12" fill="#FF728E" stroke="#24122C" stroke-width="3.5"/>
+      <rect width="300" height="36" fill="#FFC9D4"/>
+      <path d="M0 36H300" stroke="#24122C" stroke-width="4"/>
+      <circle cx="22" cy="18" r="5.5" fill="#24122C"/><circle cx="42" cy="18" r="5.5" fill="#24122C"/><circle cx="62" cy="18" r="5.5" fill="#24122C"/>
+    </g>
+    <rect width="300" height="240" rx="16" fill="none" stroke="#24122C" stroke-width="5"/>
+    <circle cx="56" cy="2" r="8" fill="#FFFDF7" stroke="#24122C" stroke-width="4"/>
+    <g transform="translate(118 -8) rotate(-20)">
+      <path d="M0 14V40" stroke="#24122C" stroke-width="6" stroke-linecap="round"/>
+      <circle r="15" fill="#FFF1DB" fill-opacity=".85" stroke="#24122C" stroke-width="5"/>
+    </g>
+  </g>
+
+  <!-- Project board -->
+  <g transform="translate(1012 548) rotate(-1.5)">
+    <g clip-path="url(#clip-board)">
+      <rect width="420" height="220" fill="#FFFDF7"/>
+      <g fill="#24122C" opacity=".3">
+        <rect x="22" y="52" width="64" height="10" rx="5"/>
+        <rect x="154" y="52" width="76" height="10" rx="5"/>
+        <rect x="286" y="52" width="56" height="10" rx="5"/>
+      </g>
+      <g stroke="#24122C" stroke-width="3.5">
+        <rect x="20" y="74" width="114" height="36" rx="9" fill="#FFE3C7"/>
+        <rect x="20" y="120" width="114" height="36" rx="9" fill="#E9DDF6"/>
+        <rect x="20" y="166" width="114" height="36" rx="9" fill="#FFE3C7"/>
+        <rect x="153" y="74" width="114" height="36" rx="9" fill="#E9DDF6"/>
+        <rect x="153" y="120" width="114" height="36" rx="9" fill="#FFE3C7"/>
+        <rect x="286" y="74" width="114" height="36" rx="9" fill="#FF728E"/>
+      </g>
+      <path d="M302 92l9 9 17-18" fill="none" stroke="#24122C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="340" y="87" width="46" height="9" rx="4.5" fill="#24122C"/>
+      <rect width="420" height="36" fill="#CDBBE8"/>
+      <path d="M0 36H420" stroke="#24122C" stroke-width="4"/>
+      <circle cx="22" cy="18" r="5.5" fill="#24122C"/><circle cx="42" cy="18" r="5.5" fill="#24122C"/><circle cx="62" cy="18" r="5.5" fill="#24122C"/>
+    </g>
+    <rect width="420" height="220" rx="16" fill="none" stroke="#24122C" stroke-width="5"/>
+  </g>
+  <!-- Robot with a pencil beside the board -->
+  <ellipse cx="948" cy="762" rx="46" ry="8" fill="#24122C" opacity=".14"/>
+  <g transform="translate(948 716) scale(1.4)">
+    <use href="#bot"/>
+    <g transform="translate(30 8) rotate(24)">
+      <rect x="-6" y="-40" width="12" height="42" fill="#F5B83D" stroke="#24122C" stroke-width="3.2" stroke-linejoin="round"/>
+      <path d="M-6 2h12l-6 12Z" fill="#FFFDF7" stroke="#24122C" stroke-width="3.2" stroke-linejoin="round"/>
+      <rect x="-6" y="-49" width="12" height="9" rx="3" fill="#FF728E" stroke="#24122C" stroke-width="3.2"/>
+    </g>
+    <circle cx="26" cy="10" r="6.5" fill="#FFFDF7" stroke="#24122C" stroke-width="3.2"/>
+    <circle cx="-24" cy="10" r="6.5" fill="#FFFDF7" stroke="#24122C" stroke-width="3.2"/>
+  </g>
+</svg>
