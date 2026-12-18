@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.19.0
+
+- Compare plausible meanings against a real example before choosing what to change. When only the creator can decide, explain the consequence and ask one focused question.
+- After two failed fixes, test the assumption they shared before trying again. Protect the last working version and keep a check for the original failure.
+- Use a small private trial to settle costly technical choices when the evidence is unclear. Let the creator judge the feel.
+- Repeat the highest-risk product check from its saved instructions in a clean environment. Distinguish missing setup, broken checks and product failures.
+
 ## 0.18.0
 
 - Compare delivery options against the intended experience, and keep preview limitations visible until the target is checked.
