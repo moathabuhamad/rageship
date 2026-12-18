@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.17.0
+
+- Interpret rough ideas, taste and corrections throughout delivery. Keep professional interpretations provisional until supported and preserve explicitly chosen constraints.
+- Record scoped preferences and outcomes in the product brief. Carry only the relevant IDs and revisions into research, assignments and checks. Reconcile stale work when direction changes.
+- Separate technical verification, scenario judgment and creative acceptance. Clarify solo review, release requirements and the small-edit path.
+- Update the creator guide, technical reference and diagrams. Include unedited Markdown records from a private cue board example.
+
+## 0.16.0
+
+- Make the skill neutral about stack, platform, host and product type. Remove the named framework, database, engine and hosting routes, with no fallback to replace them.
+- Derive technology and delivery from each product's constraints and from current primary sources. Record costly choices as decisions with the candidates compared.
+- Add an aspect map. Each consequential aspect gets a folder holding its contract, sourced practices with IDs, a source log and findings.
+- Make the project folder the mechanism. `.rageship/` now has a route, `product/`, `aspects/<aspect>/`, `decisions/`, `work/<unit>/` and `state/`. Each aspect and work folder has a `CONTEXT.md` contract with Inputs, Process and Outputs. An agent takes a role by being pointed at a folder, reads in layers and stops, and writes only where the contract says.
+- Add held-back scenarios. End-to-end stories are written before building, kept out of every builder's inputs and run against the candidate from outside. The creator hears how many are satisfied.
+- Add a status flow in which a builder stops at returned, `OPEN:` markers for unknowns that hold a release, blocked-by on work units, a resume routine that confirms the last kept version still works, and a workspace tidy after release.
+- Ship the folder shape as a workspace kit in `assets/workspace/`, replacing the flat templates. The kit is the standard record set: brief, rules, scenarios, aspect folders, decisions, work contracts, checks, risks, test strategy, contract register, environments, release steps, runbook, incident report, README and handoff index. Each is created only when the project reaches it.
+- Restructure the skill into three layers: a kernel in `SKILL.md`, phase playbooks in `references/`, and expert playbooks in `references/experts/` that double as worker briefs. Every playbook is linked from the kernel and none links to another.
+- Lead the skill description with what a non-technical person would ask for, and write a pointer block into the project's instructions so later sessions find the skill and its route.
+- Add verification as a standing expert that owns the test strategy, the definition of done, the checks and the scenarios. Add operations as an expert from the first launch decision and interface whenever people see the product.
+- Trace practice IDs to checks the same way as domain rules, with results in `state/checks.md`.
+- Replace per-stack defaults with fixed outcomes every build must reach, whatever the technology.
+- Put standing experts on every project: security, performance, architecture, low-level design and code quality. Each has a short baseline in the skill and builds its depth through research into a project guide. The security guide must name every attack class that applies to the chosen technology, with a mechanism and a test for each.
+- Add a baseline for low-level design and code quality.
+
 ## 0.15.0
 
 - Start with the creator’s real workflow. Check consequential assumptions against practitioner examples or applicable sources and preserve uncertainty when evidence is missing.

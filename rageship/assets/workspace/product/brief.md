@@ -1,0 +1,16 @@
+# Product brief
+
+- Revision, date, current audience and intended experience
+- Accepted preview and revision, or the baseline still in use
+- What must change, what must stay, explicit constraints and exclusions
+
+## Direction
+
+Use short entries only for consequential or reusable decisions. Keep personal details and transcripts out.
+
+- **I1 — Outcome.** Sanitized creator phrase and context, observable change, preservation target and basis. Distinguish the request from the proposed interpretation. Note competing readings, how to tell and any `OPEN:` decision with its owner.
+- **P1 — Preference.** Phrase and meaning here, where it applies, provisional or confirmed, evidence and revision seen. Record what would prompt a recheck.
+
+## Changes
+
+Date, affected ID and previous revision, superseded reading, new basis and replacement. Retain unaffected choices. Keep implementation options in the relevant guide or decision.
