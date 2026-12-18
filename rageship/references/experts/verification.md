@@ -12,6 +12,18 @@ Separate three judgments.
 2. Does the product work? Check observable outcomes, important failures, obligations and preserved behavior on the actual candidate.
 3. Does it feel right? Present a meaningful preview for the creator. Compare the same activity with only the disputed variable changed when practical. Record a preference only from clear evidence. Keep unresolved taste separate from technical results.
 
+## Challenge what the creator relies on
+
+Replay the defining moment through the intended distribution path, input and device where possible. Record what the available preview can establish and what remains untested on the target. An easy substitute cannot satisfy an incompatible delivery requirement.
+
+Write a realistic counterexample before seeing the implementation. A passing routine path alone leaves the promise unchecked. Prefer two genuinely independent actors for contention. If you have only one agent it can still open separate sessions on the same safe test data. Use the actual product surface and inspect the persisted result.
+
+- For saved work, start with recognizable content, restart the application and compare it. Open a second copy before editing the first. Try stale navigation and competing edits. Reopen to check which changes survived. Verify that pending work can be recovered after conflict, interruption or storage failure.
+- For replacement and history, make two changes, undo one, reject a damaged input and redo. Compare both content and settings. Try a successful restore in a fresh environment.
+- For other promises, derive the equivalent loss or harm and its recovery from the field. For a scheduled reminder, for example, change the time after queuing, reconnect twice and inspect exactly what arrived.
+
+Retain a runnable product check or precise replay with starting state, action and expected result. Demonstrate that it would catch the defect with a safe negative control. Keep the judging script out of builder inputs. Never add product-specific tooling to the installed skill.
+
 ## Verify the return
 
 Builders stop at returned. Prefer a verifier who did not build the change. In one session, switch explicitly from building to a separate verification pass. Use the criteria fixed before work and report self-review. This can satisfy tiers 1 and 2 where policy allows. Tier 3 live use still requires independent review and qualified human sign-off.

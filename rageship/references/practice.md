@@ -2,7 +2,7 @@
 
 Assume no stack, engine, framework, provider, host or product type. Nothing here is a default to fall back on. An existing project's choices stand unless they block a requirement. Every other choice is derived from the domain brief and from research, then written into the project so each session and specialist builds the same way.
 
-Work per aspect from the aspect map (aspects playbook). Scale the depth to exposure (release playbook). A local toy needs one line per decision. Anything other people rely on needs a guide for each aspect that touches their data, money, safety or availability.
+Work per aspect from the aspect map (aspects playbook). Scale the depth to exposure (release playbook). For private work, keep a short guide for the consequential aspect and use one line for minor decisions. Anything other people rely on needs a guide for each aspect that touches their data, money, safety or availability.
 
 ## 1. Turn the aspect into constraints
 
@@ -18,13 +18,15 @@ State what the aspect demands in terms someone could observe. Who uses it and on
 
 ## 3. Choose technology as a consequence
 
+When delivery is undecided, contrast viable routes against the same creator outcomes. Check what each supports on the actual target, how people get started, the interaction budget, deployment constraints and the cost of switching. Prefer a representative trial of the hardest uncertain interaction. If only a substitute is available, mark its limits and keep the target decision open. Revisit it when evidence changes.
+
 Choose per aspect, then reconcile the choices into the smallest set that satisfies all of them. Compare real candidates against the constraints. Weigh fit, safe behavior by default for this aspect, maintenance and documentation at the current version, how much the creator has to operate, cost at expected use, who owns the account and data, and how to leave. With equal candidates take fewer moving parts. Popularity, novelty and your own familiarity are not reasons. Never carry a choice over from another project.
 
 Record each choice that is costly to reverse as a numbered [decision](../assets/workspace/decisions/000-template.md) in `.rageship/decisions/` with constraints, candidates, sources, what was given up and the trigger to revisit. Tell the creator only what they will notice, such as cost, accounts and limits.
 
 ## 4. Write the practice into the project
 
-Create the aspect's folder at `.rageship/aspects/<aspect>/` from the [skeleton](../assets/workspace/aspects/_aspect/CONTEXT.md). Write its contract, then its `guide.md`. Give each practice a distinct ID such as `SYNC1` and identify its basis by outcome or rule ID. Record its reason, the concrete mechanism in the chosen technology and the check that proves it. Log what you read in `sources.md` with version and date. Add the folder to the aspect map. Trace practice IDs to tests the same way as domain rules (verification playbook).
+Create the aspect's folder at `.rageship/aspects/<aspect>/` from the [skeleton](../assets/workspace/aspects/_aspect/CONTEXT.md). Write its contract, then its `guide.md`. Give each practice a distinct ID such as `SYNC1` and identify its basis by outcome or rule ID. Record its reason, the concrete mechanism in the chosen technology and the check that proves it. Explain how the source changed the design or ruled out an alternative. Log what you read in `sources.md` with version and date. Add the folder to the aspect map. Trace practice IDs to tests the same way as domain rules (verification playbook).
 
 Point builders and reviewers to the relevant sections. Raise conflicting evidence with the coordinator. Refresh it when a version, constraint or source changes.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.18.0
+
+- Compare delivery options against the intended experience, and keep preview limitations visible until the target is checked.
+- Put research and failure checks in the entry point. Tie consequential promises to current primary guidance, design decisions and repeatable checks before presenting a working version.
+- Treat private saved work as valuable. Check competing changes, restart, failed writes and recovery. Preserve undo and redo when replacement fails.
+- Exercise focused keyboard controls and compare edits and insertions on small and large populated projects. Separate observed results from untested conditions.
+
 ## 0.17.0
 
 - Interpret rough ideas, taste and corrections throughout delivery. Keep professional interpretations provisional until supported and preserve explicitly chosen constraints.

@@ -14,6 +14,7 @@ Write the platform's interface conventions, the accessibility standard that appl
 - Use one readable family and a clear hierarchy. Take text sizes, line length and input targets from the platform's own interface guidance and the accessibility standard that applies, found through practice research. Adapt to the medium, locale and existing system.
 - Align related elements, use one consistent spacing scale, and leave more space between groups than inside one. Design narrow layouts intentionally.
 - Check normal text contrast of at least 4.5:1 and large text and necessary control boundaries at least 3:1. Keep visible keyboard focus, generous touch targets and signals beyond color. Respect reduced motion.
+- Let focused controls handle their normal keys before global shortcuts. Activate a focused button with both Space and Enter where applicable. Try text input, selection, range adjustment and keyboard-only recovery. Expose names, selected states and save failures to assistive technology.
 - Show what happens before, during and after an action. Cover first use, empty, loading, success, denied, error and retry when applicable. Preserve input on failure and prevent accidental repeats.
 - For games and interactive media, match feedback to input. Make the goal and controls discoverable, preserve readable silhouettes and give a reliable way to retry or reset.
 

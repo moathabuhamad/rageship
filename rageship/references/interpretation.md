@@ -12,6 +12,12 @@ Distinguish these in reasoning. Save only what affects future work.
 - **Evidence.** Identify existing constraints, applicable obligations and what is still assumed. A professional interpretation is a hypothesis about their meaning. Look for an observation that could disprove it.
 - **Means.** Ask what breaks without the proposed change. Require it only for an agreed outcome, a necessary engineering safeguard or a binding constraint. Compare feasible techniques within those limits. Leave unrelated enhancements out. Surface an open decision only if it affects the creator.
 
+## Check the experience before choosing a medium
+
+Infer the setting from existing decisions, examples and the creator's words. Separate the intended product from a convenient way to show progress. If two plausible readings change the deliverable, ask about use. “How do you picture people starting and playing it?” Accept a concrete answer without asking them to choose technology.
+
+Translate the defining moment into observable constraints and open questions for the relevant specialists. A game played on a sofa might need controller-first interaction and readable distance. Test that reading. A lighting term suggests a technique to investigate. Preserve an explicit requirement, but never infer a whole rendering system from a mood.
+
 ## Test your reading
 
 When plausible meanings lead to different experiences, compare them against the product. Research unfamiliar terms, real workflows, failure modes and relevant professional practice. Use the findings to refine the interpretation, revise the expertise needed and challenge your own first choice. Stop when you can make a safe, distinguishable trial or name the one missing answer. Research can explain a technique. Taste belongs to the creator.

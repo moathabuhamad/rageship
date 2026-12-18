@@ -9,7 +9,7 @@
 What are we deciding, and why now?
 
 ## Options and decision
-Candidates compared, sources and dates checked, what we chose, why, and what we gave up.
+Candidates compared against the same outcomes, sources and dates, selected approach and trade-offs. For delivery choices, name the target, what the preview can establish and the remaining check on that target.
 
 ## Consequences
 Benefits, costs, risks, and a trigger for revisiting this decision.

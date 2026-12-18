@@ -1,6 +1,7 @@
 # Product brief
 
 - Revision, date, current audience and intended experience
+- Where and how people will use it, defining moment, confirmed constraints and any gap between preview and intended product
 - Accepted preview and revision, or the baseline still in use
 - What must change, what must stay, explicit constraints and exclusions
 
