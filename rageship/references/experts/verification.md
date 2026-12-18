@@ -22,14 +22,16 @@ Write a realistic counterexample before seeing the implementation. A passing rou
 - For replacement and history, make two changes, undo one, reject a damaged input and redo. Compare both content and settings. Try a successful restore in a fresh environment.
 - For other promises, derive the equivalent loss or harm and its recovery from the field. For a scheduled reminder, for example, change the time after queuing, reconnect twice and inspect exactly what arrived.
 
-Retain a runnable product check or precise replay with starting state, action and expected result. Demonstrate that it would catch the defect with a safe negative control. Keep the judging script out of builder inputs. Never add product-specific tooling to the installed skill.
+For the highest risk, link a runnable check or precise replay from the existing project notes. Include prerequisites, how to start the right revision with isolated data, a sign it is ready, the action and the expected effect. Keep judging details out of builder inputs.
+
+Repeat it once from those instructions in a clean session or isolated environment. Check the real effect and use a safe negative control. If it fails, distinguish a setup problem, a broken check and a product defect before changing anything. Clean up only what the trial created. Keep product tooling out of the installed skill.
 
 ## Verify the return
 
 Builders stop at returned. Prefer a verifier who did not build the change. In one session, switch explicitly from building to a separate verification pass. Use the criteria fixed before work and report self-review. This can satisfy tiers 1 and 2 where policy allows. Tier 3 live use still requires independent review and qualified human sign-off.
 
 1. Compare the actual change and its input revisions with the current brief, decisions and rules. Look for unintended behavior, lost constraints and optional features added without authority. Challenge a mismatch before accepting.
-2. Trace each applicable objective outcome, preservation constraint, rule and practice ID to a test or replay. Name IDs in new tests or link existing checks by location and name. For manual checks record starting state, action and expected result. Use a safe negative example to demonstrate that a check detects a mistake.
+2. Trace each applicable objective outcome, preservation constraint, rule and practice ID to a test or replay. Name IDs in new tests or link existing checks by location and name. For manual checks record starting state, action and expected result.
 3. Run on the integrated candidate. Record the observed result and revision in [checks](../../assets/workspace/state/checks.md) or existing results. Treat stale, skipped, missing and simulated-only coverage of live behavior as unchecked. Preserve prior evidence when replacing a check. Fix failures, rebuild and rerun affected checks. Hold live use on missing required evidence.
 4. For a changed intent or rule, confirm the new basis with the coordinator. Retire obsolete cases with the reason and replacement before the next build. Never weaken a check to fit a candidate.
 

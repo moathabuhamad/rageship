@@ -29,6 +29,7 @@ These sources explain the design choices behind [RageShip’s workflow](how-rage
 
 ## Agent tools and project guidance
 
+- The [pstack playbooks](https://github.com/cursor/plugins/tree/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills) informed how RageShip tests competing interpretations, challenges assumptions after repeated failures and prepares checks another session can repeat. RageShip runs independently.
 - [Agent Skills specification](https://agentskills.io/specification) and [Anthropic's skill authoring guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices). These inform the short entry point and direct links to playbooks.
 - [Superpowers](https://github.com/obra/superpowers), [Spec Kit](https://github.com/github/spec-kit) and Vercel's [comparison of skills with project instructions](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals). These informed the workspace kit and optional project pointer.
 - [OpenAI's skill discovery and invocation guide](https://learn.chatgpt.com/docs/build-skills) and [Claude Code's skills guide](https://code.claude.com/docs/en/skills) describe how to find and invoke installed skills.

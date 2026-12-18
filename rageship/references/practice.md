@@ -18,7 +18,9 @@ State what the aspect demands in terms someone could observe. Who uses it and on
 
 ## 3. Choose technology as a consequence
 
-When delivery is undecided, contrast viable routes against the same creator outcomes. Check what each supports on the actual target, how people get started, the interaction budget, deployment constraints and the cost of switching. Prefer a representative trial of the hardest uncertain interaction. If only a substitute is available, mark its limits and keep the target decision open. Revisit it when evidence changes.
+Compare delivery routes against the same outcomes. Check how people get started on the target, interaction limits, deployment constraints and the cost of switching.
+
+Before a costly choice that evidence leaves open, name the result that would change your recommendation. Run the smallest safe trial that can show it in the intended setting. Record what you observed and its limits with the decision. If a substitute cannot settle the question, keep it open. Leave taste to the creator.
 
 Choose per aspect, then reconcile the choices into the smallest set that satisfies all of them. Compare real candidates against the constraints. Weigh fit, safe behavior by default for this aspect, maintenance and documentation at the current version, how much the creator has to operate, cost at expected use, who owns the account and data, and how to leave. With equal candidates take fewer moving parts. Popularity, novelty and your own familiarity are not reasons. Never carry a choice over from another project.
 

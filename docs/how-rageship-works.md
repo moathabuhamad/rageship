@@ -66,7 +66,13 @@ Imagine starting that game from an empty folder. “I want to walk through an is
 
 That answer changes [how the agent compares ways to deliver the game](technical-reference.md#how-technology-gets-chosen). It researches input, lighting and performance on the intended machine. A browser version can qualify if it meets those needs. Until someone tries the actual build there, the agent can show you the light and say which checks still need the TV setup.
 
-If a change goes wrong, the [repair procedure](../rageship/references/repair.md) starts with the version you saw. After two failed fixes, the agent goes back to a safe copy and tries a different approach. Your other edits stay intact.
+## When a fix keeps missing
+
+> **You** — You've changed the pen twice. My cartoon still freezes when I add a page. Leave the pen alone.
+>
+> **RageShip** — I tried adding a blank page without drawing. It still paused. The app was redrawing every little picture along the bottom. I'll keep the pen as it is and try updating just the new picture.
+
+In this example, both fixes assumed drawing was slow. The [repair procedure](../rageship/references/repair.md) asks the agent to test that assumption on a safe copy. It can repeat the change on a long cartoon, check the old drawings and reopen the saved result. Your edits and the last working version stay safe.
 
 ## When the conversation changes direction
 
@@ -77,7 +83,7 @@ The product lead should bring a useful next step to the conversation. These are 
 | “So they send the quote from the van… actually, just draft it there. Send it back at the office. Leave my contacts alone.” | Separate the submitted instructions from discarded ideas. Resolve a contradiction only if it changes the work. | “You want staff to draft a quote on site and send it later. I'll keep the customer list as it is.” |
 | “People get lost in the dashboard.” | Find the first task customers struggle with. Compare the same account and data before moving controls. | “I'll make overdue jobs easier to spot and keep your saved filters.” |
 | “Checkout feels sketchy.” | Check the point where totals change, who handles payment and what customers see after a retry. | “I'll show the final cost before people pay and check that trying again can't charge them twice.” |
-| “The team loses signal out on jobs.” | Revisit local data access, retries and conflicting edits. Verify with two devices reconnecting in different orders. | “Two people might edit the same job while offline. I'll show you how we can keep both changes for review.” |
+| “The van and the office both book jobs, even when the van loses signal.” | Distinguish saving a request from guaranteeing a time. Test what happens when two people claim the same slot. | “The office could fill the same slot. I’d pencil in the van’s bookings until it reconnects. Do they need to promise a time on the spot?” |
 | “Move that label a little to the left.” | Check alignment, clipping and nearby controls in the current preview. | “It's lined up with the field now. Try the narrow view too.” |
 
 ## What “finish it tomorrow” means

@@ -1,6 +1,6 @@
 # Technical reference
 
-RageShip 0.18.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
+RageShip 0.19.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
 
 For the reasoning behind the design, read [How RageShip works](how-rageship-works.md). For the instructions themselves, read [`SKILL.md`](../rageship/SKILL.md).
 
@@ -99,6 +99,10 @@ Take “I want to finish this tomorrow.” A successful save indication is only 
 
 [Architecture](../rageship/references/experts/architecture.md) covers write coordination and recovery. [Verification](../rageship/references/experts/verification.md) asks for a repeatable product check and a separate pass through the actual entry point. The product keeps its own checks. No runner ships with the skill.
 
+For the highest risk, link the exact prerequisites, startup, ready state, action, observable effect and cleanup from the [verification strategy](../rageship/assets/workspace/aspects/verification/strategy.md) or existing notes. Repeat the check in isolation using just those instructions. A missing dependency blocks setup. A check that reads yesterday's file measures the wrong thing. A correctly reopened document missing today's drawing indicates a product failure. Keep the affected outcome unchecked until the right revision passes. Keep private judging cases out of builder inputs.
+
+When [two fixes fail](../rageship/references/repair.md), look across sessions in the existing [finding](../rageship/assets/workspace/aspects/_aspect/findings.md). Preserve the failed attempts and compare with a known working copy in isolation. Record any common assumption and the result of a check that could disprove it before trying a different explanation. For a recurring bug, prevent the invalid state where possible and keep the original reproduction.
+
 ## How a request is routed
 
 ```mermaid
@@ -133,6 +137,10 @@ The coordinator revisits only affected steps. A correction can arrive during any
 See the [Night Shift example](../examples/README.md) for unedited project records from a two-turn build with a change of creative direction.
 
 Interpretation is a recurring product responsibility. [The playbook](../rageship/references/interpretation.md) handles consequential ambiguity. The same records carry the original outcome through a single session or several workers.
+
+Start with what a practitioner could inspect. For “it floats in turns,” replay the same steering input on the accepted and current versions. Compare the car's heading with the direction of the view as the steering returns to center. If the car behaves identically while the view keeps turning, isolate the camera first. If the car itself keeps turning, investigate steering response. Neither observation establishes what the creator prefers. Show one controlled change.
+
+If a business decision remains, keep the conversation on that choice. For example, an offline job request can be saved on a phone, but the office might already have booked the slot. Find out whether the crew must guarantee the time before choosing a reservation policy. Continue independent work while the affected design stays open.
 
 | Example | Where it goes | How it affects the work |
 | --- | --- | --- |
@@ -394,7 +402,7 @@ The choice is recorded as a decision with the options rejected. The agent guides
 3. **Choice.** Choose per aspect, then reconcile to the smallest set that satisfies all of them. Criteria: fit, safe behavior by default, maintenance and documentation at the current version, operating burden on the creator, cost, ownership, exit. Popularity and the agent's familiarity are excluded as reasons.
 4. **Record.** Write the guide and the [decision](../rageship/assets/workspace/decisions/000-template.md) into the project. State which constraints ruled out alternatives and what the preview can demonstrate. Carry any remaining target checks into verification.
 
-For example, a [walk at sunset](how-rageship-works.md#where-will-you-play-it) might use a quick visual study to compare lighting. To judge delivery, run a cold launch offline on the target machine, navigate using the intended controller, reconnect it mid-walk and measure frame timing through the densest trees. A lighting preference can stand even if that delivery route fails.
+For a costly unresolved choice, identify the observation that would change the recommendation before running a trial. A [walk at sunset](how-rageship-works.md#where-will-you-play-it) might use a quick visual study to compare lighting. If offline play matters, try a cold launch on the target machine without a connection first. A route that cannot start offline needs a remedy or a different delivery choice. Then check controller navigation, reconnect mid-walk and measure frame timing through the densest trees. A lighting preference can stand even if that delivery route fails.
 
 Without research access the agent works from what it knows, marks each practice as provisional recall and lists what to verify later.
 

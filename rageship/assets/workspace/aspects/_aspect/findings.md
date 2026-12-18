@@ -1,6 +1,6 @@
 # Findings: aspect name
 
-Everything found wrong in this aspect, by a reviewer, a tool or a failed check. Rows are closed, never deleted.
+Keep closed findings. For repeated failures, include the shared assumption and what the check revealed alongside the attempts.
 
 | ID | Found by and date | Severity | Location | Outcome, rule or practice | Status | Regression check and failed attempts |
 | --- | --- | --- | --- | --- | --- | --- |

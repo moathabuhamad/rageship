@@ -77,7 +77,7 @@ Rageprompting is what happens on the third try. You asked for one change, the ag
 >
 > **RageShip** — The car still leans and the camera stays level. Try the hairpin again. Yesterday's version is still saved.
 
-RageShip asks the agent to [compare both versions on the same lap](rageship/references/aspects.md) and check what you wanted to keep. After two failed fixes it [returns to a working copy](rageship/references/repair.md) and tries a different approach.
+RageShip asks the agent to [replay the same lap](docs/technical-reference.md#how-intent-travels) and check what you wanted to keep. If the car stops turning but the view keeps swinging, the camera is the first thing to try. After two failed fixes it [checks what both attempts assumed](docs/how-rageship-works.md#when-a-fix-keeps-missing) before changing anything else.
 
 ## The expertise follows the product
 

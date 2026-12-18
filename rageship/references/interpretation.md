@@ -14,15 +14,17 @@ Distinguish these in reasoning. Save only what affects future work.
 
 ## Check the experience before choosing a medium
 
-Infer the setting from existing decisions, examples and the creator's words. Separate the intended product from a convenient way to show progress. If two plausible readings change the deliverable, ask about use. “How do you picture people starting and playing it?” Accept a concrete answer without asking them to choose technology.
+Infer the setting from existing decisions, examples and the creator's words. Separate the intended product from a convenient way to show progress. Ask about use only if the missing detail would change the deliverable. “How do you picture people starting and playing it?” Accept a concrete answer without asking them to choose technology.
 
 Translate the defining moment into observable constraints and open questions for the relevant specialists. A game played on a sofa might need controller-first interaction and readable distance. Test that reading. A lighting term suggests a technique to investigate. Preserve an explicit requirement, but never infer a whole rendering system from a mood.
 
 ## Test your reading
 
-When plausible meanings lead to different experiences, compare them against the product. Research unfamiliar terms, real workflows, failure modes and relevant professional practice. Use the findings to refine the interpretation, revise the expertise needed and challenge your own first choice. Stop when you can make a safe, distinguishable trial or name the one missing answer. Research can explain a technique. Taste belongs to the creator.
+When the choice matters, compare your first reading with its strongest alternative privately. What would you expect to see under each? Look for the difference in the original example, a real workflow or the last accepted version.
 
-“Make walking feel cinematic” could mean richer lighting or camera motion. Compare the same walk with lighting changed and controls untouched. Check frame timing and input response on the intended device. A whole-world simulation needs its own justification.
+Ask what a practitioner would inspect firsthand and which missed exception could change the result. Research the relevant terms and practices. Revise the interpretation and expertise as evidence changes. Stop once you can act safely, show a comparison that varies one thing or name the decision only the creator can make.
+
+“The dashboard is overwhelming” could mean too many competing signals or no obvious next step. Watch someone find an overdue job and act on it. If they spot it immediately but cannot tell what to do, try a clearer action before hiding information.
 
 Translate findings back into a choice or action. “The richer lighting made turns stutter on the older phone. I'll try a lighter version with the same warm look.” Describe predictions as possibilities until observed.
 

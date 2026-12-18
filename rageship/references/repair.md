@@ -1,10 +1,10 @@
 # Repair a recurring problem
 
-1. Identify the specific mismatch and what the creator still likes. Reproduce the reported steps on the version the creator saw. Use existing data only when safe. If necessary ask what they saw at the exact step you cannot reproduce.
-2. Add a failing regression test or reproducible scene. Trace the first mismatch to its cause. Check whether the goal was misread. Revisit domain assumptions or missing expertise before patching. Record it in the aspect's `findings.md`.
-3. Make one isolated fix. Rerun the failing case, the whole path and what should stay unchanged.
-4. After two failed fixes to the same issue, stop patching. Count attempts across resumes in the finding. Restore the last kept preview in isolation or use the last known working baseline. Preserve user changes and failed attempts separately. Never reset a shared tree or live service.
-5. Change approach using new evidence, a specialist or a smaller reproduction. Retry only with a distinct hypothesis. If still blocked, keep the working version available and say exactly what remains broken.
+1. Reproduce the mismatch on the version the creator saw using safe data. Identify what they still like. Count prior attempts from their feedback and the aspect's `findings.md`, including earlier sessions.
+2. After two failed fixes, pause edits. Work from an isolated copy of the last kept or known working version. Preserve user changes and failed attempts separately. Never reset a shared tree or live service.
+3. If the failed fixes shared an assumption, run the smallest check that could disprove it before another patch. Record the assumption and observation in the finding. If the goal was misread, revisit the interpretation and affected work. Retry only with a distinct explanation supported by evidence.
+4. Capture the failure in a test or reproducible scene. Trace the first mismatch to its cause. For a recurring defect, prefer a change that prevents the invalid state and keep a regression check that catches the original failure. Record taste as a scoped preference.
+5. Make one isolated fix. Rerun the failing case, the whole path and what must stay unchanged. Update the finding. If blocked, keep the working version available and explain the remaining problem.
 
 ## When it broke for real users
 
