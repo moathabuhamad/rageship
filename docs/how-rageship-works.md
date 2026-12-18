@@ -56,6 +56,16 @@ The [interpretation guidance](../rageship/references/interpretation.md) treats t
 
 The correction teaches the agent what “cinematic” means **while playing this game**. A trailer can have its own direction. An engineer can measure how quickly the controls respond. Only you can say whether the walk feels right.
 
+### Where will you play it?
+
+Imagine starting that game from an empty folder. “I want to walk through an island at sunset and see the shadows move in the wind.” A short scene in a browser could help you judge the light. Before building the whole game, RageShip needs to know how you picture playing it.
+
+> **You** — On the computer by my TV. I want to pick up my controller and play even when the internet’s out.
+>
+> **RageShip** — I’ll try one path through the trees. I’ll check that you can start offline, get through the menus with just the controller and turn without the view wobbling. You can tell me if the sunset feels real.
+
+That answer changes [how the agent compares ways to deliver the game](technical-reference.md#how-technology-gets-chosen). It researches input, lighting and performance on the intended machine. A browser version can qualify if it meets those needs. Until someone tries the actual build there, the agent can show you the light and say which checks still need the TV setup.
+
 If a change goes wrong, the [repair procedure](../rageship/references/repair.md) starts with the version you saw. After two failed fixes, the agent goes back to a safe copy and tries a different approach. Your other edits stay intact.
 
 ## When the conversation changes direction
@@ -69,6 +79,12 @@ The product lead should bring a useful next step to the conversation. These are 
 | “Checkout feels sketchy.” | Check the point where totals change, who handles payment and what customers see after a retry. | “I'll show the final cost before people pay and check that trying again can't charge them twice.” |
 | “The team loses signal out on jobs.” | Revisit local data access, retries and conflicting edits. Verify with two devices reconnecting in different orders. | “Two people might edit the same job while offline. I'll show you how we can keep both changes for review.” |
 | “Move that label a little to the left.” | Check alignment, clipping and nearby controls in the current preview. | “It's lined up with the field now. Try the narrow view too.” |
+
+## What “finish it tomorrow” means
+
+Imagine drawing a cartoon and closing your laptop. When you return, you expect the same drawings to open so you can keep working. You also expect a window you left open yesterday to leave today's changes alone.
+
+RageShip asks the agent to [try the ways that promise can break](technical-reference.md#from-a-promise-to-a-failure-test). It should close and reopen the product, edit from two windows, and check what survives a failed save. If recovery depends on a backup, it should show you how to get your work back.
 
 ## From field knowledge to working software
 

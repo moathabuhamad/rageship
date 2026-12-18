@@ -1,6 +1,6 @@
 # Technical reference
 
-RageShip 0.17.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
+RageShip 0.18.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
 
 For the reasoning behind the design, read [How RageShip works](how-rageship-works.md). For the instructions themselves, read [`SKILL.md`](../rageship/SKILL.md).
 
@@ -81,7 +81,23 @@ The host loads [`SKILL.md`](../rageship/SKILL.md) when it activates RageShip. Th
 | The same bug came back, or something broke for users | `repair.md` |
 | Transfer to a team | `handoff.md` |
 
-A change to who can buy the last print calls for fresh domain work. A color change to the buy button usually needs only a visual check and a checkout replay.
+A change to who can buy the last print calls for fresh domain work. A color change to the buy button usually needs only a visual check and a checkout replay. Data loss, access changes and workflow changes always deserve the relevant deeper checks, even on a private laptop.
+
+### From a promise to a failure test
+
+The entry point puts the most important safeguards before the routing table. On a new build, the agent should read the relevant procedures and check actual primary material before choosing the design. Capture one applicable domain rule, its basis and exception in the project. Give the most consequential risk a short guide explaining the chosen mechanism and how it could fail. A current, applicable project source can be reused. If access is missing, record what is provisional.
+
+Take “I want to finish this tomorrow.” A successful save indication is only the first observation.
+
+| Challenge | Evidence to seek |
+| --- | --- |
+| Close and reopen the product | The actual content returns and remains editable. |
+| Open an older copy and edit both | A stale writer cannot silently replace new work. The creator can recover a conflicting edit. |
+| Interrupt a write or run out of space | The product signals unsaved work and preserves the last good copy. |
+| Undo, try a damaged import, then redo | Rejected content leaves both the document and its history intact. |
+| Grow the document | Compare both editing and inserting an item in small and large populated samples. Measure through confirmed save and inspect which items were recreated. |
+
+[Architecture](../rageship/references/experts/architecture.md) covers write coordination and recovery. [Verification](../rageship/references/experts/verification.md) asks for a repeatable product check and a separate pass through the actual entry point. The product keeps its own checks. No runner ships with the skill.
 
 ## How a request is routed
 
@@ -173,7 +189,7 @@ When permitted, the coordinator adds one pointer block to the applicable project
 
 ### Standard records
 
-Use the paths below as each record becomes useful. A small edit creates no new records. A local toy can keep short inline sections, with separate judging cases and a contract for any dedicated aspect or work folder. Shared products use the full structure as each trigger arises.
+Use the paths below as each record becomes useful. A small edit creates no new records. A local toy can keep minor concerns inline, with separate judging cases and a brief sourced guide for the main risk. Give each dedicated aspect or work folder a contract. Shared products use the full structure as each trigger arises.
 
 | A team would call it | Record | Created | Kept by |
 | --- | --- | --- | --- |
@@ -264,10 +280,10 @@ The first five concerns apply on every project. They can be sequential passes by
 | --- | --- | --- | --- |
 | Security | Always | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
 | Performance | Always | Measure before and after, under the same conditions | Targets from the constraints, the platform's own measurement tools, its known costly patterns |
-| Architecture | Always | Trace the journey, simplest design that holds, interfaces before parallel work | How products with these constraints are structured and how those structures fail. The contract register when there is more than one part |
+| Architecture | Always | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register when there is more than one part |
 | Low-level design and code quality | Always | One reason to change per unit, each rule in one place, explicit interfaces, clean tools | The language's and framework's style guide, formatter, linter, idioms and layout |
 | Verification | Always | Predefined criteria, separate verification, real failure detection and creator judgment of taste | How this technology is tested, written as the test strategy and the definition of done |
-| Interface | When people see or touch the product | Hierarchy, contrast, states before and after an action | The platform's interface conventions and the accessibility standard that applies |
+| Interface | When people see or touch the product | Hierarchy, contrast, focused controls, failure and retry | The platform's interface conventions and the accessibility standard that applies |
 | Operations | From the first launch decision | Seven requirements any route must meet | The chosen route, then the environment map, release steps and runbook written from what has worked |
 
 The skill contains no technology-specific check such as a named web vulnerability. Those names are the security expert's first job: the skill states that a security guide with no named attack classes is unfinished.
@@ -376,7 +392,9 @@ The choice is recorded as a decision with the options rejected. The agent guides
 1. **Constraints.** State what the aspect demands in observable terms: devices, shared state, what survives a restart, simultaneous actions, response time and load, private data, money and rights, distribution rules, running cost, who maintains it.
 2. **Research.** Read the official documentation of candidate platforms, engines, frameworks and providers, the applicable standard or security guidance, and the channel's rules. Record version and date. Research the seams where aspects meet. Stop when the accepted approach, the main alternative, the costliest mistake and the way to observe it can all be stated.
 3. **Choice.** Choose per aspect, then reconcile to the smallest set that satisfies all of them. Criteria: fit, safe behavior by default, maintenance and documentation at the current version, operating burden on the creator, cost, ownership, exit. Popularity and the agent's familiarity are excluded as reasons.
-4. **Record.** Write the guide and the decision into the project.
+4. **Record.** Write the guide and the [decision](../rageship/assets/workspace/decisions/000-template.md) into the project. State which constraints ruled out alternatives and what the preview can demonstrate. Carry any remaining target checks into verification.
+
+For example, a [walk at sunset](how-rageship-works.md#where-will-you-play-it) might use a quick visual study to compare lighting. To judge delivery, run a cold launch offline on the target machine, navigate using the intended controller, reconnect it mid-walk and measure frame timing through the densest trees. A lighting preference can stand even if that delivery route fails.
 
 Without research access the agent works from what it knows, marks each practice as provisional recall and lists what to verify later.
 

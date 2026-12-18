@@ -34,7 +34,7 @@ Some concerns apply to every product, so they are on every map. Each has a playb
 | Interface | interface playbook | `interface/` | When people see or touch the product |
 | Operations | operations playbook | `operations/` | From the first launch decision |
 
-Scale depth to exposure (release playbook). On a local toy, use brief rows for standing responsibilities. Create a contract and folder only when there is distinct work to route there.
+Scale depth to exposure (release playbook). On a local toy, use brief rows for standing responsibilities. Give a consequential risk its own contract and guide even when the product runs locally. Reuse a single guide for closely related risks.
 
 Route tool output, scanner results and reviewer findings to the `findings.md` of the aspect they concern. A finding that reveals a missing practice updates the guide as well as the code, so the next change is checked against it.
 

@@ -11,7 +11,7 @@ Keep raw messages, recordings, credentials, private records and unsanitized outp
 ## Scale the records
 
 - An obvious small edit needs no new records. If it changes a durable fact, update that fact and affected checks.
-- For a local toy, keep outcomes, rules, responsibilities and checks compact. Use inline sections in the brief or route where sufficient. Keep judging cases separate. Create a contract before assigning any work or opening a dedicated aspect.
+- For a local toy, keep outcomes, rules, responsibilities and checks compact. Use inline sections for minor concerns. Keep judging cases separate and a sourced guide for the highest risk. Private work can still lose irreplaceable data. Create a contract before assigning any work or opening a dedicated aspect.
 - For a shared product, use the standard paths below and a folder per active aspect. Add specific records only at their trigger.
 
 ## Work through folders

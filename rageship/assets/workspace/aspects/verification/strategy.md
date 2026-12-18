@@ -6,6 +6,8 @@ Kept by the verification expert. Created before the first build. What is checked
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 
+- Most damaging ordinary failure for each consequential promise, how to provoke it and the recovery the user should see
+- Location of the repeatable regression check and how it detects a wrong result
 - How data is kept apart between runs
 - How time, concurrency and outside services are controlled in a check
 - What is checked by hand, and why

@@ -8,6 +8,15 @@ Research how products with these constraints are structured and how those struct
 
 When the product has more than one part, or anything outside depends on it, keep the [contract register](../../assets/workspace/aspects/architecture/contracts.md) as `contracts.md`: each interface, its version, provider, consumers and the check that both sides still agree.
 
+## Protect work across interruptions
+
+For a promise to save, resume or sync, choose the authoritative copy and identify every possible writer, including a second window, device or background task. Research actual durability, retention and coordination guarantees for the target. Where those fall short, supply an independently recoverable copy and explain what can be lost.
+
+- Tie changes to the revision read. Atomically reject stale writes or serialize the comparison and commit. Avoid saving stale contents on navigation. A notification alone cannot prevent a race.
+- Confirm successful storage before acknowledging. On failure retain edits, show the unsaved state, protect the last good version and offer recovery. Avoid silently falling back to weaker guarantees.
+- Parse and validate replacements separately, including size, structure and version. Commit data and history together only after success. Cancellation or bad input leaves all prior work and history usable.
+- If the format changes, reopen a prior version with real content. Preserve recoverability during migration.
+
 ## Baseline
 
 Use the domain brief to decide what has to be true in the preview and in live use. Preserve the requested scope. Split the work into testable parts without shrinking what the creator gets to try.

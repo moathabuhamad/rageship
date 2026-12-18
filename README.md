@@ -93,6 +93,8 @@ The agent starts with [how people work today](rageship/references/discovery.md),
 
 You talk to one agent. It can split the work among other agents when your tools allow it. Otherwise it handles each part in turn and tells you when it reviewed its own work.
 
+If you say “I want to finish it tomorrow,” the agent should [check that your work survives](docs/how-rageship-works.md#what-finish-it-tomorrow-means) a restart, a failed save and an edit in another window.
+
 ## You decide what ships
 
 - **Try.** Open a private preview. Ask for changes, compare versions or undo an edit.
