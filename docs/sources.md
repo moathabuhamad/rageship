@@ -1,6 +1,6 @@
 # Design and implementation sources
 
-These sources explain the design choices behind [RageShip’s workflow](how-rageship-works.md). The agent researches the creator’s specific field and checks current primary guidance for each project. Offline work can use local evidence and provisional assumptions. The skill names no framework, provider or host, so vendor documentation is read per project and cited in that project's own guides.
+These sources informed [RageShip’s workflow](how-rageship-works.md). For each project, the agent researches the creator’s field and checks current primary sources. The skill leaves the framework, provider and host open, so the project guides cite the relevant vendor documentation. Offline, the agent works from local evidence and flags assumptions it still needs to check.
 
 ## Coordination
 
@@ -44,7 +44,7 @@ These sources explain the design choices behind [RageShip’s workflow](how-rage
 
 ## Project memory
 
-- [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) and its [paper](https://arxiv.org/abs/2603.16021) by Jake Van Clief and David McDermott. The project workspace borrows folder structure as the coordination mechanism, a contract of inputs, process and outputs in each folder, layered loading and one home for each fact. RageShip does not use numbered pipeline stages, because its work loops.
+- [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) and its [paper](https://arxiv.org/abs/2603.16021) by Jake Van Clief and David McDermott inspired the workspace layout. Each folder defines what to read, what to do and where to write the result. The agent opens files as needed and keeps each fact in one place. RageShip revisits earlier work when the creator changes direction, so it leaves out numbered pipeline stages.
 - [OpenWiki](https://github.com/langchain-ai/openwiki)
 - [Cline Memory Bank](https://github.com/cline/cline/blob/main/docs/best-practices/memory-bank.mdx)
 - [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)

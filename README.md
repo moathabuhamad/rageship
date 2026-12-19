@@ -2,13 +2,13 @@
 
 ![RageShip. Born from rageprompting. Built for shipping. A fierce paper boat with a lightning bolt sail faces three calm robots working on a racing game, a print shop and a project board.](docs/assets/rageship-hero.svg)
 
-**Describe what you want to build. RageShip figures out what it takes, assembles the right expertise, researches the best way to build it, and manages delivery while you remain in creative control.**
+**RageShip helps you build software with a coding agent, even if you've never written code.**
 
-**You don't need to know what it's called. You just need to know what you want.** An example, a rough feeling or a correction is enough to start.
+Say you're making a racing game. You like the way the car drifts, but the camera tips every time you turn. You can tell your agent exactly that. It can steady the camera, replay the turn and check that the car still drifts the way you like.
 
-RageShip is one [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. It is for people with a product in their head and no engineering background. You can start from an empty folder.
+RageShip is one [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. It guides your agent as it researches how people will use your software, figures out what expertise the job calls for and builds a private version you can try. You can start with an empty folder or bring an existing project. You decide what goes live.
 
-[Install](#install) · [Try it](#try-it-in-an-empty-folder) · [How it works](docs/how-rageship-works.md) · [Technical reference](docs/technical-reference.md) · [One-page overview](docs/assets/rageship-overview.pdf)
+[Install](#install) · [Try it](#try-it-in-an-empty-folder) · [How it works](docs/how-rageship-works.md) · [Technical reference](docs/technical-reference.md)
 
 <a id="get-started"></a>
 
@@ -55,11 +55,11 @@ and set two aside for my gallery. Use sample photos and pretend payments.
 
 Open a photo in the preview. It should show **23 copies for sale**. Buy one with a pretend payment and refresh the page. You should see 22.
 
-Now tell your agent, **“I also sell at art fairs.”** Do those sales come out of the same 23? That's a decision for you. If they do, RageShip should make sure the shop and the person at the fair can't both sell the last print. [See how that decision changes the build](docs/how-rageship-works.md#check-the-rule-and-the-software-separately).
+Now tell your agent, **“I also sell at art fairs.”** Do those sales come out of the same 23? If so, try selling the last print at the fair while someone buys it online. Only one sale should go through. [See how that decision changes the build](docs/how-rageship-works.md#check-the-rule-and-the-software-separately).
 
 ## Where the name comes from
 
-Rageprompting is what happens on the third try. You asked for one change, the agent changed four things, and now you are typing in capitals.
+Rageprompting is what happens on the third try. You asked for one change, the agent changed four things, and now you're typing in capitals.
 
 > Make the cars feel heavier.
 >
@@ -67,7 +67,7 @@ Rageprompting is what happens on the third try. You asked for one change, the ag
 >
 > NOW THE DRIFTING IS BROKEN. I TOLD YOU TO KEEP THE OLD HANDLING!
 
-“Heavier” could mean the way the car leans, brakes or sounds. Here's how the conversation could go.
+“Heavier” could mean the way the car leans, brakes or sounds. Here's one way to try out the lean.
 
 > **You** — Make the cars feel heavier. Keep the speed and the drift.
 >
@@ -77,21 +77,25 @@ Rageprompting is what happens on the third try. You asked for one change, the ag
 >
 > **RageShip** — The car still leans and the camera stays level. Try the hairpin again. Yesterday's version is still saved.
 
-RageShip asks the agent to [replay the same lap](docs/technical-reference.md#how-intent-travels) and check what you wanted to keep. If the car stops turning but the view keeps swinging, the camera is the first thing to try. After two failed fixes it [checks what both attempts assumed](docs/how-rageship-works.md#when-a-fix-keeps-missing) before changing anything else.
+When the agent [replays the same lap](docs/technical-reference.md#how-intent-travels), it can see whether the camera keeps swinging after the car straightens out. If two fixes miss, it [checks what both attempts assumed](docs/how-rageship-works.md#when-a-fix-keeps-missing) before trying a third.
 
-## The expertise follows the product
+Suppose the camera code changes how much the car skids. The agent can give the camera just the lean angle it needs to draw the view. Then it can [save a test for the next change](docs/technical-reference.md#how-a-correction-survives-the-next-change). That test should catch the lost drift on the old version and pass on the repair.
 
-You never pick the specialists. The agent works out what each product needs from how its users behave, and that changes from one idea to the next.
+<a id="the-expertise-follows-the-product"></a>
+
+## What your agent needs to figure out
+
+You can describe a game, a shop or a tool for your team without knowing which specialists you'd need to build it.
 
 | You say | What RageShip has to work out |
 | --- | --- |
-| "A racing game where my friends and I build cars and race each other." | How steering, animation and sound add up to a car that feels right. What happens to a race when one player drops and reconnects. How to settle the result fairly when players disagree. |
-| "A site where photographers sell limited-edition prints." | What happens when two buyers pay for the last print in an edition at the same moment. How long a print is held while someone checks out. Who gets told when an edition sells out. |
-| "A feedback tracker for small creative agencies." | Which version of a file the client approved, and who is allowed to approve it. What a client sees compared with what the team sees. How a round of feedback closes. |
+| "A racing game where my friends and I build cars and race each other." | How do steering, animation and sound affect the feel of a turn? What happens when a player reconnects? How do you settle a disputed finish? |
+| "A site where photographers sell limited-edition prints." | How long should checkout hold a print? What if two people pay at once? Who needs to hear when an edition sells out? |
+| "A feedback tracker for small creative agencies." | Which version did the client approve? Who can sign off, which comments stay private and what closes a round of feedback? |
 
-The agent starts with [how people work today](rageship/references/discovery.md), checks current sources where it can and [chooses tools that fit](rageship/references/practice.md). It saves the rules, sources and decisions [in your project](docs/technical-reference.md#records-written-in-the-creators-project). Next time, you can pick up where you left off. When the idea changes, the agent [revisits the expertise it needs](rageship/references/aspects.md).
+Your agent looks at [how people work today](rageship/references/discovery.md), checks current sources where it can and [chooses tools that fit](rageship/references/practice.md). It saves the rules, sources and decisions [in your project](docs/technical-reference.md#records-written-in-the-creators-project) so you can pick up where you left off. When you add something like sales at fairs, it [works out what else needs attention](rageship/references/aspects.md).
 
-You talk to one agent. It can split the work among other agents when your tools allow it. Otherwise it handles each part in turn and tells you when it reviewed its own work.
+You can stay in one conversation. If your tools support other agents, the one you're talking to can split up the work. Otherwise it handles each part in turn and tells you when it reviewed its own work.
 
 If you say “I want to finish it tomorrow,” the agent should [check that your work survives](docs/how-rageship-works.md#what-finish-it-tomorrow-means) a restart, a failed save and an edit in another window.
 
@@ -110,15 +114,14 @@ RageShip [matches launch checks to risk](rageship/references/release.md). A simp
 
 ### What depends on your coding agent
 
-- RageShip is guidance your agent follows. It cannot block a tool call or enforce a permission. Your agent host and your project's own settings do that.
-- The agent can only research what it can reach. Without web access it works from what you tell it and marks its assumptions as provisional.
-- If the product depends on professional knowledge that neither you nor a reliable source can supply, RageShip names the kind of expert to ask and prepares the question. It does not invent the answer.
+- Your agent's settings and your project's permissions control which tools the agent can use. RageShip gives the agent instructions but can't block a tool call.
+- Without web access, the agent relies on what you tell it and what it can find in your project. It flags assumptions it still needs to check.
+- If neither you nor a reliable source can settle a question that needs professional judgment, the agent tells you who to ask and helps you phrase the question.
 
 ## For technical readers
 
 | If you want | Read |
 | --- | --- |
-| Inspect a real session with a scripted change of direction | [Radio cue board example](examples/README.md) |
 | Follow a request from idea to release | [How RageShip works](docs/how-rageship-works.md) |
 | Inspect how the agent chooses expertise and shares decisions | [Intent and corrections](docs/technical-reference.md#how-intent-travels) · [Routing](docs/technical-reference.md#how-a-request-is-routed) · [Project files](docs/technical-reference.md#records-written-in-the-creators-project) · [Technology choices](docs/technical-reference.md#how-technology-gets-chosen) |
 | Check the last-print example or prepare a release | [Rule to test](docs/technical-reference.md#tracing-a-rule-to-a-check) · [Release tiers](docs/technical-reference.md#tiers) · [Host controls](docs/technical-reference.md#controls-to-add-around-it) |

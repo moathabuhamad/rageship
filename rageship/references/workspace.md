@@ -14,6 +14,8 @@ Keep raw messages, recordings, credentials, private records and unsanitized outp
 - For a local toy, keep outcomes, rules, responsibilities and checks compact. Use inline sections for minor concerns. Keep judging cases separate and a sourced guide for the highest risk. Private work can still lose irreplaceable data. Create a contract before assigning any work or opening a dedicated aspect.
 - For a shared product, use the standard paths below and a folder per active aspect. Add specific records only at their trigger.
 
+For a maintained product, the coordinator keeps a compact feature map in the [brief](../assets/workspace/product/brief.md) or links the equivalent project index. Start with the affected journeys. Connect a short phrase the creator uses to the actual starting point, action, visible effect, outcome or rule ID and reusable check. Confirm the route on the candidate. Refresh changed entries when the behavior, wording, route or check moves. Skip cataloguing untouched features. A cosmetic edit that leaves the route and behavior intact needs no map update.
+
 ## Work through folders
 
 Write state and the contract before work starts. One unit per agent. A builder stops at returned. Review and verify before integration. Hold dependent work on failed required checks. Record status changes as they happen. Mark unknowns `OPEN:` with the question and who can answer it. Count unresolved markers in the route.

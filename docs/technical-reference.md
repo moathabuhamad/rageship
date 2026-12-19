@@ -1,18 +1,18 @@
 # Technical reference
 
-RageShip 0.19.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
+RageShip 0.20.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
 
 For the reasoning behind the design, read [How RageShip works](how-rageship-works.md). For the instructions themselves, read [`SKILL.md`](../rageship/SKILL.md).
 
 ## What RageShip is
 
-RageShip is one portable [Agent Skill](https://agentskills.io/specification). A compatible host can load it by name or select it for a request. It contains instructions and fill-in templates. It contains no code, hooks, MCP servers, scripts or binaries, and `scripts/validate.py` fails the build if a non-Markdown file appears in the skill folder.
+RageShip is a portable [Agent Skill](https://agentskills.io/specification). A compatible host can load it by name or select it for a request. The package contains Markdown instructions and templates. It ships without code, hooks, MCP servers, scripts or binaries. In CI, `scripts/validate.py` rejects any non-Markdown file in the skill folder.
 
-Everything RageShip does is something the agent does because the text told it to. It has no way to intercept a tool call. Treat every "never" and "requires approval" in the skill as an instruction to the model, and put hard limits in the host and the project. [Controls to add around it](#controls-to-add-around-it) lists the ones worth having.
+The agent decides how to follow the instructions. RageShip can't intercept a tool call. Treat every "never" and "requires approval" as guidance for the model. Enforce hard limits in the host and the project using [these controls](#controls-to-add-around-it).
 
 ## Package layout
 
-The skill has three layers. Each loads at a different moment, so no file carries everything.
+The agent starts with the entry point, opens the playbooks it needs and copies templates as the project grows.
 
 | Layer | Where | Loaded | Holds |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ rageship/
 │   ├── practice.md           research an aspect, choose technology, the fixed outcomes
 │   ├── delegation.md         work contracts for separate workers
 │   ├── release.md            exposure tiers and the release sequence
-│   ├── repair.md             recurring problems and incidents
+│   ├── repair.md             recurring or consequential defects and incidents
 │   ├── handoff.md            pass the project to a team
 │   └── experts/              expert playbooks, which double as worker briefs
 │       ├── security.md
@@ -50,7 +50,7 @@ rageship/
 
 Only the kernel links to playbooks. They can link to the corresponding kit files. The coordinator can give a worker an expert playbook and a scoped project contract. Each is part of the same installed skill.
 
-The skill names no framework, database, engine, provider or host. That is deliberate. Technology is an output of each project's research, recorded in that project. The kit fixes the shape of each record and leaves the content to that research, which is how records stay standard across a game, a store and an internal tool.
+RageShip leaves the choice of framework, database, engine, provider and host to each project. The agent records its research and choices in the project guides. A game, a store and an internal tool use the same record formats.
 
 ### Why one skill
 
@@ -60,7 +60,7 @@ Discovery varies. [Codex CLI](https://learn.chatgpt.com/docs/build-skills) omits
 
 ## What loads when
 
-The host loads [`SKILL.md`](../rageship/SKILL.md) when it activates RageShip. The table describes when the instructions call for each [playbook](../rageship/references/). Actual file reads depend on the agent and host.
+When the host activates RageShip, it loads [`SKILL.md`](../rageship/SKILL.md). The agent uses these triggers to choose a [playbook](../rageship/references/). Which files it actually reads depends on the agent and host.
 
 | Situation | Reads |
 | --- | --- |
@@ -78,16 +78,16 @@ The host loads [`SKILL.md`](../rageship/SKILL.md) when it activates RageShip. Th
 | Planning checks or judging a candidate | `experts/verification.md` and affected aspect guides |
 | Launch, hosting or a live product | `experts/operations.md` |
 | Classifying exposure or considering release | `release.md` |
-| The same bug came back, or something broke for users | `repair.md` |
+| Recurring or consequential defect, two failed fixes or breakage for users | `repair.md` |
 | Transfer to a team | `handoff.md` |
 
 A change to who can buy the last print calls for fresh domain work. A color change to the buy button usually needs only a visual check and a checkout replay. Data loss, access changes and workflow changes always deserve the relevant deeper checks, even on a private laptop.
 
 ### From a promise to a failure test
 
-The entry point puts the most important safeguards before the routing table. On a new build, the agent should read the relevant procedures and check actual primary material before choosing the design. Capture one applicable domain rule, its basis and exception in the project. Give the most consequential risk a short guide explaining the chosen mechanism and how it could fail. A current, applicable project source can be reused. If access is missing, record what is provisional.
+Before designing a new build, the agent should check the relevant playbooks and primary sources. Record a rule that matters to the product, where it came from and any exception. For the biggest risk, write a short guide to the chosen approach and how it could fail. Reuse up-to-date project sources when they apply. If the agent can't access a source, flag the assumption for review.
 
-Take “I want to finish this tomorrow.” A successful save indication is only the first observation.
+“I want to finish this tomorrow.” To check that promise, start with a drawing you can recognize after a restart.
 
 | Challenge | Evidence to seek |
 | --- | --- |
@@ -99,9 +99,21 @@ Take “I want to finish this tomorrow.” A successful save indication is only 
 
 [Architecture](../rageship/references/experts/architecture.md) covers write coordination and recovery. [Verification](../rageship/references/experts/verification.md) asks for a repeatable product check and a separate pass through the actual entry point. The product keeps its own checks. No runner ships with the skill.
 
-For the highest risk, link the exact prerequisites, startup, ready state, action, observable effect and cleanup from the [verification strategy](../rageship/assets/workspace/aspects/verification/strategy.md) or existing notes. Repeat the check in isolation using just those instructions. A missing dependency blocks setup. A check that reads yesterday's file measures the wrong thing. A correctly reopened document missing today's drawing indicates a product failure. Keep the affected outcome unchecked until the right revision passes. Keep private judging cases out of builder inputs.
+For the highest risk, link the replay instructions from the [verification strategy](../rageship/assets/workspace/aspects/verification/strategy.md) or existing notes. Include prerequisites, startup, how to tell the app is ready, the action to try, what should happen and how to clean up. Repeat the check in isolation using just those instructions.
 
-When [two fixes fail](../rageship/references/repair.md), look across sessions in the existing [finding](../rageship/assets/workspace/aspects/_aspect/findings.md). Preserve the failed attempts and compare with a known working copy in isolation. Record any common assumption and the result of a check that could disprove it before trying a different explanation. For a recurring bug, prevent the invalid state where possible and keep the original reproduction.
+Find out what failed before editing the product. A missing dependency blocks setup. A check that reads yesterday's file measures the wrong thing. If the check reopened the right file and today's drawing is gone, investigate the product. Leave that outcome unchecked until the right version passes. Keep private judging cases out of builder inputs.
+
+### How a correction survives the next change
+
+Separate a preference from a misunderstood goal and a defect. If the creator changes direction, update the scoped preference. If the agent misunderstood, revise the affected expectation. When the agreed behavior broke, keep the expectation and [investigate the defect](../rageship/references/repair.md). After two failed fixes, preserve the attempts and test their shared assumption against an isolated copy before another edit.
+
+For recurring or consequential defects, find each path that permits the mistake. Fix affected uses within scope. For instance, passing only lean to the camera removes its ability to change vehicle handling. When a bypass remains, prefer a narrow type, dependency or lint check that points to the supported operation. Test an allowed use as well. Keep the safeguard and location in the existing [finding](../rageship/assets/workspace/aspects/_aspect/findings.md).
+
+Run the same behavioral check on a safe broken copy and the repair. Confirm it failed for the intended reason. Link both observations by revision in [checks](../rageship/assets/workspace/state/checks.md). Count only the current candidate. If only a manual replay is practical, explain why and keep the steps. Mark missing evidence unchecked.
+
+If the order of actions matters, [verification](../rageship/references/experts/verification.md) can generate sequences and check each step against an independent expectation. Save the shortest sequence that reproduces the failure. For a costly risk that tests leave open, a bounded model or proof may help. Record its assumptions and try any counterexamples on the product.
+
+For an interaction people repeat often, the [performance guide](../rageship/references/experts/performance.md) calls for a baseline on a known revision. Measure a typical workload several times and use the variation and the user's needs to set a budget. Automate the comparison on stable hardware. Otherwise, save the steps so a reviewer can repeat it.
 
 ## How a request is routed
 
@@ -134,11 +146,9 @@ The coordinator revisits only affected steps. A correction can arrive during any
 
 ### How intent travels
 
-See the [Night Shift example](../examples/README.md) for unedited project records from a two-turn build with a change of creative direction.
+Revisit the [interpretation](../rageship/references/interpretation.md) whenever the creator corrects a detail that could change the product. The same records carry that decision across sessions and workers.
 
-Interpretation is a recurring product responsibility. [The playbook](../rageship/references/interpretation.md) handles consequential ambiguity. The same records carry the original outcome through a single session or several workers.
-
-Start with what a practitioner could inspect. For “it floats in turns,” replay the same steering input on the accepted and current versions. Compare the car's heading with the direction of the view as the steering returns to center. If the car behaves identically while the view keeps turning, isolate the camera first. If the car itself keeps turning, investigate steering response. Neither observation establishes what the creator prefers. Show one controlled change.
+For “it floats in turns,” replay the same steering input on the accepted and current versions. As the wheel returns to center, watch the car and the camera separately. If the car straightens out but the view keeps turning, try changing the camera first. If the car keeps turning, investigate the steering. Show one change at a time so the creator can judge the feel.
 
 If a business decision remains, keep the conversation on that choice. For example, an offline job request can be saved on a phone, but the office might already have booked the slot. Find out whether the crew must guarantee the time before choosing a reservation policy. Continue independent work while the affected design stays open.
 
@@ -157,13 +167,13 @@ Follow the changed IDs through guides, decisions, assignments, judging cases and
 
 ## Records written in the creator's project
 
-The installed folder contains reusable instructions. The project's `.rageship/` directory holds its own research, decisions and work records. Each task folder specifies the inputs, procedure and outputs for the agent taking that role.
+The installed folder holds the reusable instructions. Each project keeps its research, decisions and work records in `.rageship/`. A task folder tells the agent which files to read, what to do and where to write the result.
 
 ```text
 .rageship/
 ├── CONTEXT.md             route: what this is, where things are, what to read for which job
 ├── product/
-│   ├── brief.md           what is being made, for whom, what must change and what must stay
+│   ├── brief.md           audience, intent, preservation and the feature map for maintained products
 │   └── domain.md          how the work is really done, as rules D1, D2...
 ├── scenarios/
 │   ├── CONTEXT.md         the validator's contract
@@ -197,7 +207,7 @@ When permitted, the coordinator adds one pointer block to the applicable project
 
 ### Standard records
 
-Use the paths below as each record becomes useful. A small edit creates no new records. A local toy can keep minor concerns inline, with separate judging cases and a brief sourced guide for the main risk. Give each dedicated aspect or work folder a contract. Shared products use the full structure as each trigger arises.
+Create each record when there's something to put in it. A small edit needs no new records. A small local project can keep minor concerns in the same file, with separate judging cases and a brief sourced guide for the main risk. Give each dedicated aspect or work folder a contract. Shared products use the full structure as the need arises.
 
 | A team would call it | Record | Created | Kept by |
 | --- | --- | --- | --- |
@@ -225,7 +235,18 @@ Use the paths below as each record becomes useful. A small edit creates no new r
 | README and setup guide | `README.md` in the project root | First kept version | Coordinator |
 | Handoff index | `HANDOFF.md` in the project root | On transfer | Coordinator |
 
-Two things a team would keep are deliberately absent. There is no onboarding checklist, because resuming from the route and the handoff index covers it. There is no separate record of process deviations, because anything the skill asked for that could not be done is written where it applies as unchecked, simulated or an open risk.
+To pick up a project, start with the route and handoff index. If a check couldn't run or a preview used simulated data, record that limitation next to the result or list it as an open risk. There's no separate onboarding checklist or log of process deviations.
+
+### Finding a feature again
+
+On maintained projects the coordinator adds each journey it changes to the [brief's feature map](../rageship/assets/workspace/product/brief.md#feature-map), or links to an existing index. In the next session, look up the creator's phrase and try the route in the current product. Update any steps that changed. Existing projects can start with one row. A color tweak usually leaves the map alone.
+
+| Creator's words | Where to start and what to do | Expected effect and ID | Check or replay location |
+| --- | --- | --- | --- |
+| “The picture I copied” | Open a frame, duplicate it and draw on the copy | Original stays unchanged (I2) | Project test `I2_draw_on_copy` |
+| “The last print” | Record a sale at the fair, then reopen the shop | Availability reflects both channels (D1) | Shop guide, shared edition replay |
+
+Reuse project automation. If setup is expensive to repeat, keep a small driver with the product. The map can link ordinary actions and tests. Keep held-back stories and judging notes out of the brief. The [scenario contract](../rageship/assets/workspace/scenarios/CONTEXT.md) still governs independent judging.
 
 ### Contracts
 
@@ -247,7 +268,7 @@ Every aspect folder and work folder has a `CONTEXT.md` with the same three parts
 | 3 | `product/`, an aspect's `guide.md`, `decisions/` | What rules apply | Only what the contract's Inputs name |
 | 4 | `work/*/output/`, `state/`, the product itself | What am I working with | Only what the contract's Inputs name |
 
-The routing rule calls for reading only the named inputs. A validator judging a candidate uses the scenario contract, safe sample data and the entry point. The builder should receive only the observable failure and relevant criteria.
+Read only the inputs the contract names. A reviewer judging the product from outside uses the scenario contract, safe sample data and the entry point. Give the builder the observed failure and the criteria it violated. Keep the judging cases private.
 
 ### Rules of the folder
 
@@ -257,7 +278,7 @@ The routing rule calls for reading only the named inputs. A validator judging a 
 | One home for each fact | A rule, practice or decision lives in one file and is cited elsewhere by path and ID. |
 | Record dependencies | Work references decisions and aspect guides. Both trace to scoped product outcomes and rules. |
 | Files stay small | A `CONTEXT.md` stays under 80 lines, any other record under 200. Larger files are split by topic. |
-| Every file is an edit surface | A person or another agent may change any file. The agent reads from disk before relying on it. |
+| Read the current file | A person or another agent may have changed it since the last session. |
 | Handoff through folders | One unit's `output/report.md` is the next unit's input and the reviewer's evidence. Findings go to the aspect's `findings.md`. |
 | Builders stop at returned | A work unit's status runs planned, ready, in progress, returned, checked, integrated. The builder stops at returned. Verification moves the unit forward. |
 | Scenarios are held back | `scenarios/` never appears in a builder's Inputs. Verification judges the running candidate. Actual isolation depends on the host. |
@@ -271,18 +292,18 @@ Exclude credentials, customer data, raw chat and unsanitized output. A past appr
 
 ### How the coordinator chooses expertise
 
-There is no fixed team beyond the standing experts. The aspect map decides which expertise a product needs.
+Start with the standing responsibilities. Use the aspect map to identify any others the product needs.
 
 1. Derive responsibilities from outcomes and exceptions. Consider perception, motion, sound, trust, money, identity, shared state, devices, access, regulation and recovery where relevant. Add a specialty when it changes a decision or covers a distinct risk.
-2. For each consequential aspect it creates the folder, researches current practice in primary sources, logs them in `sources.md` and writes `guide.md`.
+2. For each consequential aspect, create a folder, research current practice in primary sources, log those sources in `sources.md` and write `guide.md`.
 3. The coordinator assigns a role by pointing an agent at the relevant guide. Each worker's contract names the aspect folders it needs. Without workers, one agent covers the roles in sequence. A role assignment alone supplies no independent expertise.
 4. A reviewer opens the same aspect folder plus the work unit's report, traces each ID to its enforcement and its check, and writes to `findings.md`.
 
-The same structure serves a game, a store or an internal tool, because nothing in it names a product type.
+For instance, a game may need a specialist in motion and a store may need one in shared inventory. Both use the same folder structure.
 
 ### Standing experts
 
-The first five concerns apply on every project. They can be sequential passes by one agent. Each has a playbook in the skill holding a short baseline, the research it must do and how it reviews. Its depth comes from that research, written into its project folder.
+Every project covers the first five areas. One agent can work through them in turn. Each playbook sets a baseline, specifies the research to do and describes how to review the result. The project folder holds the findings for that product.
 
 | Expert | On the map | Baseline in its playbook | What research adds to its folder |
 | --- | --- | --- | --- |
@@ -294,7 +315,7 @@ The first five concerns apply on every project. They can be sequential passes by
 | Interface | When people see or touch the product | Hierarchy, contrast, focused controls, failure and retry | The platform's interface conventions and the accessibility standard that applies |
 | Operations | From the first launch decision | Seven requirements any route must meet | The chosen route, then the environment map, release steps and runbook written from what has worked |
 
-The skill contains no technology-specific check such as a named web vulnerability. Those names are the security expert's first job: the skill states that a security guide with no named attack classes is unfinished.
+The security reviewer identifies which attacks apply to the chosen technology. A security guide that names none is unfinished.
 
 ## What it borrows from software factories
 
@@ -310,7 +331,7 @@ The [design sources](sources.md#quality-and-release) informed these choices. Mar
 
 ## Domain rules
 
-A domain rule is one behavior the product must have because of how the work is done. A practice in an aspect guide has the same shape and is traced the same way. Each rule in `domain.md` records:
+A domain rule describes something the product must do because of how people work. Record each rule in `domain.md`. Use the same fields and trace the same evidence for practices in an aspect guide.
 
 | Field | Content |
 | --- | --- |
@@ -324,17 +345,17 @@ A domain rule is one behavior the product must have because of how the work is d
 | Trace | Test name and location, or a reproducible replay, with any coverage gap |
 | Recheck | What would trigger a fresh look, and what depends on the rule |
 
-Two properties matter more than the format.
+Who can confirm a rule depends on where it came from.
 
-The basis decides who can confirm a rule. A practitioner can explain local practice, the creator can choose product policy, a standard or provider can set a constraint within its scope, and a common pattern is only a recommendation. The skill says outright that another agent's agreement, a generated test and the creator's silence do not establish a fact. A rule the agent wrote without such a basis stays a provisional assumption.
+A practitioner can explain local practice. The creator sets product policy. A standard or provider can impose a constraint within its scope. A common pattern alone is a recommendation. Treat an unsupported rule as provisional, even if a second agent agrees, a generated test passes or the creator says nothing.
 
-The rule and the software are checked separately. A passing assertion provides evidence for the cases it exercises. Establishing that the rule applies needs independent evidence.
+Check the rule separately from the software. A test can tell you whether the shop stops at 23 sales. You still need the photographer to tell you why the limit is 23.
 
 ### Tracing a rule to a check
 
 1. New tests carry the rule or practice ID in their name. Existing tests are linked from the rule by exact name and location. A manual check records starting state, action and expected result.
 2. The agent confirms the assertion would catch the mistake the rule exists to prevent.
-3. Before release, each active objective outcome, preservation constraint, rule and practice that applies to the build is paired with the candidate revision, the check and the observed outcome: passed, failed or unchecked.
+3. Before release, pair each active objective outcome, behavior to preserve, rule and practice with the revision tested, the check and its result (passed, failed or unchecked).
 4. Skipped, stale and absent results are unchecked. Simulated results leave the corresponding live behavior unchecked. A green build with a matching ID does not count as a pass.
 5. A failed or unchecked required check holds the release. A smaller candidate can proceed only after isolating the affected operation, verifying the remaining build and explaining its limits before approval.
 
@@ -355,7 +376,7 @@ If the photographer instead takes a separate allocation to each fair, revise D1 
 
 ### Tiers
 
-The agent classifies the actual behavior, users and data, and applies the highest tier that fits the affected operation.
+Choose the highest tier that applies to the operation, taking account of what it does, who uses it and which data it handles.
 
 | Tier | Applies to | Bar before live use | Who can finish |
 | --- | --- | --- | --- |
@@ -375,11 +396,11 @@ The tiers are engineering defaults. The skill says they are not legal determinat
 | Stop | Halts dispatch, cancels outstanding work where possible, reports anything still running | No |
 | Publish | Deploys through the approved path | Yes |
 
-Publish needs explicit approval from the owner for the exact build, destination and audience, and the agent must ask again if any of the three changes. Separately, the agent is told to verify authority before spending, external transfers, tracking, access changes and destructive actions. Reviews, plans and questions are read-only.
+The owner must approve the exact build, destination and audience. Ask again if any of the three changes. Check authority separately before spending money, transferring data externally, enabling tracking, changing access or taking destructive actions. Keep reviews, plans and questions read-only.
 
 ### Launch routes
 
-The [operations playbook](../rageship/references/experts/operations.md) leaves the host, store and channel open. The agent derives what delivery must provide from the brief and guides, researches current candidates in their own documentation, pricing and terms, and checks seven requirements before choosing.
+The [operations playbook](../rageship/references/experts/operations.md) lets the project determine where to launch. The agent uses the brief and guides to work out what the creator needs, then checks each host, store or channel against seven requirements using current documentation, pricing and terms.
 
 | The route must give the creator | Why |
 | --- | --- |
@@ -391,15 +412,15 @@ The [operations playbook](../rageship/references/experts/operations.md) leaves t
 | A known cost before sign-up and a spending limit or alert | Spending needs the owner's authority |
 | A private or limited-audience stage before public | Publish is a separate decision from Try |
 
-The choice is recorded as a decision with the options rejected. The agent guides the creator through personal steps such as sign-up, identity checks, terms, billing and MFA. The skill forbids asking for secrets in chat. Once a release and a recovery have worked, their actual steps go into `aspects/operations/release.md`.
+Record the decision and the options you ruled out. Guide the creator through sign-up, identity checks, terms, billing and MFA. Never ask for secrets in chat. Once you've tested both release and recovery, save the steps that worked in `aspects/operations/release.md`.
 
 ## How technology gets chosen
 
-[`practice.md`](../rageship/references/practice.md) contains no default stack and no fallback. It gives the agent a four-step procedure per aspect.
+The agent follows [`practice.md`](../rageship/references/practice.md) for each aspect. It starts without a default or fallback stack.
 
-1. **Constraints.** State what the aspect demands in observable terms: devices, shared state, what survives a restart, simultaneous actions, response time and load, private data, money and rights, distribution rules, running cost, who maintains it.
-2. **Research.** Read the official documentation of candidate platforms, engines, frameworks and providers, the applicable standard or security guidance, and the channel's rules. Record version and date. Research the seams where aspects meet. Stop when the accepted approach, the main alternative, the costliest mistake and the way to observe it can all be stated.
-3. **Choice.** Choose per aspect, then reconcile to the smallest set that satisfies all of them. Criteria: fit, safe behavior by default, maintenance and documentation at the current version, operating burden on the creator, cost, ownership, exit. Popularity and the agent's familiarity are excluded as reasons.
+1. **Constraints.** Describe the devices, expected load and response time. Identify what people share, what must survive a restart and what happens when two people act at once. Account for private data, money, rights, distribution rules, running costs and who will maintain the product.
+2. **Research.** Check official documentation for the platforms, engines, frameworks and providers under consideration. Read applicable standards, security guidance and distribution rules. Record versions and dates. Look closely at where components interact. Continue until you can explain the preferred approach, its main alternative, the costliest mistake and how to detect it.
+3. **Choice.** Compare fit, safe defaults, maintenance, current documentation, cost and the work the creator will have to do. Check who owns the data and how to leave. Pick the smallest set of tools that meets all the needs. Exclude popularity and the agent's familiarity from the decision.
 4. **Record.** Write the guide and the [decision](../rageship/assets/workspace/decisions/000-template.md) into the project. State which constraints ruled out alternatives and what the preview can demonstrate. Carry any remaining target checks into verification.
 
 For a costly unresolved choice, identify the observation that would change the recommendation before running a trial. A [walk at sunset](how-rageship-works.md#where-will-you-play-it) might use a quick visual study to compare lighting. If offline play matters, try a cold launch on the target machine without a connection first. A route that cannot start offline needs a remedy or a different delivery choice. Then check controller navigation, reconnect mid-walk and measure frame timing through the densest trees. A lighting preference can stand even if that delivery route fails.
@@ -422,7 +443,7 @@ Apply the nine outcomes wherever the relevant boundary exists. Record the reason
 | Supply chain | Dependencies pinned, audited and few. |
 | Reproducibility | A clean machine can build, test and start the product from recorded steps. |
 
-Two consequences of this design are worth knowing. Two runs of the same idea can arrive at different technology, and the decision record is where to see why. Research quality carries more weight than it would with a built-in stack, so offline work distinguishes existing evidence from provisional recall.
+Two agents can choose different tools for the same idea. Check the decision records to see why. Without a built-in stack, research quality matters. Offline records distinguish what the project already establishes from what the agent recalls.
 
 ## What depends on the host
 
@@ -438,7 +459,7 @@ On first use the agent checks which tools it has. At the next writable checkpoin
 | Filesystem writes | Keep the same context in memory for the session. |
 | Monitoring service | Record the gap and prepare a repeatable manual check. Never claim ongoing coverage. |
 
-Model quality is the other variable. The skill supplies the order of work, the interaction rules, the record formats and the release bar. Research judgment, code quality and design quality come from the model running it.
+RageShip sets the order of work, interaction rules, record formats and release criteria. The model still has to judge the research, design the product and write the code.
 
 ## Controls to add around it
 
@@ -452,9 +473,7 @@ Use project and host controls to enforce policy. [The foundations playbook](../r
 
 ## What this repository checks
 
-[`scripts/validate.py`](../scripts/validate.py) runs in CI on every push and pull request. It checks the single skill entry point, its name and description, the matching changelog version, the Markdown-only package and local Markdown link paths. It skips external URLs and does not check heading fragments.
-
-The validator checks package structure. The [example run](../examples/README.md#provenance-and-limits) illustrates the behavior of one agent and includes its limitations. The repository contains no automated measurement of agent behavior.
+CI runs [`scripts/validate.py`](../scripts/validate.py) on every push and pull request. It checks the single entry point, metadata, matching changelog version, Markdown-only package and local inline Markdown links. The entry point must be under 500 lines including frontmatter. Every playbook under `references/` needs a direct link from the entry point. Other installed files cannot route to playbooks. External URLs and heading fragments are outside these checks.
 
 ## Install, update and remove
 

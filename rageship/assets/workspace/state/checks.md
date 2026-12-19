@@ -5,6 +5,7 @@ Verification owns these results. Link applicable objective outcomes, preservatio
 - Candidate revision, date and independent or solo review
 - Active scenarios satisfied out of total, including required failures and gaps
 - Creative choices still awaiting feedback, with preview revision and preference ID
+- For the highest risk and consequential regressions, link the same check's rejection of the fault on an isolated copy and success on the candidate. Keep control observations outside candidate totals.
 
 | ID and input revision | Check and location | Expected and observed | Result | Run on revision | Status |
 | --- | --- | --- | --- | --- | --- |

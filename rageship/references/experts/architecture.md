@@ -30,3 +30,5 @@ Use the domain brief to decide what has to be true in the preview and in live us
 ## Review a candidate
 
 Act before parallel work and whenever an aspect, constraint or seam changes. Compare the build with the shape in the guide. A difference is either a finding or a reason to update the guide.
+
+When a rule has competing writers, move enforcement to the owner and check every path into it. For shared stock, both the shop and the fair must claim a copy through the same atomic operation. A shared availability display still allows competing sales. Check that callers cannot commit a sale around the limit.

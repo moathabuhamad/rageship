@@ -8,6 +8,7 @@ Read this first. It routes and stores nothing else. Keep it under 80 lines.
 | To do this | Open | Then read |
 | --- | --- | --- |
 | Understand the product or a rule | `product/` | `brief.md`, then the rules you need in `domain.md` |
+| Find a familiar feature and its check | `product/` | Feature map in `brief.md` or the index it points to |
 | Build or review one aspect | `aspects/<aspect>/` | its `CONTEXT.md`, then only what its Inputs name |
 | See why something was chosen | `decisions/` | the decision the aspect map points to |
 | Pick up, check or integrate a piece of work | `work/<unit>/` | its `CONTEXT.md` and `output/report.md` |

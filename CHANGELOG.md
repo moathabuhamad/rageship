@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.20.0
+
+- Distinguish a change of taste from a misunderstanding or a bug. For serious or recurring bugs, fix the cause and show that the same check fails on the broken version and passes on the repair.
+- In maintained projects, link the creator's words to the feature and a check the next session can run. Reuse existing controls and test helpers.
+- When the order of actions matters, generate different sequences and check what should stay true after each step. Save a short way to reproduce failures. Measure important interactions against a saved performance budget.
+- CI now checks entry point length and playbook routing.
+
 ## 0.19.0
 
 - Compare plausible meanings against a real example before choosing what to change. When only the creator can decide, explain the consequence and ask one focused question.

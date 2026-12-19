@@ -12,6 +12,14 @@ Use short entries only for consequential or reusable decisions. Keep personal de
 - **I1 — Outcome.** Sanitized creator phrase and context, observable change, preservation target and basis. Distinguish the request from the proposed interpretation. Note competing readings, how to tell and any `OPEN:` decision with its owner.
 - **P1 — Preference.** Phrase and meaning here, where it applies, provisional or confirmed, evidence and revision seen. Record what would prompt a recheck.
 
+## Feature map
+
+For maintained products, add rows for features as they are built or changed. Reuse an existing index when available. Link public checks or ordinary replays only. Keep judging cases and results separate.
+
+| Creator's words | Where to start and what to do | Expected effect and ID | Check or replay location |
+| --- | --- | --- | --- |
+| | | | |
+
 ## Changes
 
 Date, affected ID and previous revision, superseded reading, new basis and replacement. Retain unaffected choices. Keep implementation options in the relevant guide or decision.

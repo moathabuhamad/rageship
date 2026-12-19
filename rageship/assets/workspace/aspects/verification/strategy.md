@@ -8,6 +8,8 @@ Kept by the verification expert. Created before the first build. What is checked
 
 - Most damaging ordinary failure for each consequential promise, how to provoke it and the recovery the user should see
 - Where to find the highest-risk check, its setup and cleanup instructions, and how to tell it catches a wrong result
+- Where order matters, properties across actions, independent expectation, coverage limits and how to replay a failing sequence
+- Existing helpers and measurements to reuse, affected performance budgets and any manual steps
 - How data is kept apart between runs
 - How time, concurrency and outside services are controlled in a check
 - What is checked by hand, and why

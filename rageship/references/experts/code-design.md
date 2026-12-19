@@ -33,3 +33,5 @@ This holds in every language.
 Act before a unit is written and on each diff.
 
 Read the diff as the next maintainer would. Find where each affected rule is enforced with one search. Look for a rule implemented twice, a name that hides what a thing is, a failure path nobody tested and an assertion that would pass on wrong behavior. Record findings with location and the rule or practice affected. Fix, rerun and update the guide when a finding shows a missing convention.
+
+When a mistake can spread, check whether a caller can still bypass the intended operation. Prefer a smaller interface or a type that rules out the mistake. For a remaining structural hazard, use an existing dependency or lint check scoped to the affected boundary. Make its failure point to the allowed operation. Test both a violation and a legitimate use. Keep behavioral checks for failures that depend on runtime state. Link one corrected example from the practice guide when useful.

@@ -2,41 +2,41 @@
 
 ![RageShip. Born from rageprompting. Built for shipping. A fierce paper boat with a lightning bolt sail faces three calm robots working on a racing game, a print shop and a project board.](assets/rageship-hero.svg)
 
-[Logo](#the-mark) · [Avatar](assets/rageship-avatar.png) · [Banner](assets/rageship-hero.svg) · [Social card](assets/rageship-social.png) · [One-page overview](assets/rageship-overview.pdf)
+[Logo](#the-mark) · [Avatar](assets/rageship-avatar.png) · [Banner](assets/rageship-hero.svg) · [Social card](assets/rageship-social.png)
 
 ## Where the name comes from
 
-Rageprompting is typing at your coding agent in capitals because it broke the thing you told it to keep. RageShip started with a question. What should the agent have done on the first try? Understand what you meant, protect what worked, show you a version you can try and wait for your say before it ships.
+You asked for a heavier car. Now it's slower, the drift is gone and you're typing in capitals. That's rageprompting. The question that started RageShip was simple. How could the agent have figured out what you liked about the car before changing it?
 
 **Born from rageprompting. Built for shipping.**
 
-The name holds both halves. The creator is allowed to be loud, vague and to change their mind. The engineering underneath stays calm and disciplined. Every piece of copy and artwork should show both.
+The creator gets to be loud, vague or both. The agent stays calm, figures out what they want to keep and shows them a version they can try. Give both sides of that exchange room in the copy and the artwork.
 
 ## The promise
 
 **Your idea. The right team behind it.**
 
-Describe what you want to build. RageShip figures out what it takes, assembles the right expertise, researches the best way to build it, and manages delivery while you remain in creative control.
+Tell your coding agent what you're making and what you want to keep. RageShip guides the agent as it learns how people will use your software, works out what expertise it needs and builds a private version you can try. You decide what ships.
 
 **You don't need to know what it's called. You just need to know what you want.**
 
-Use this supporting line alongside an example. A creator can describe how a corner should feel or point out what changed between previews. Show how that observation shapes the next version.
+Pair this line with a choice the creator can make. Show two cars taking the same corner and ask which feels heavier.
 
 ### Who we're talking to
 
-People with a software product in their head and no engineering background: a first-time founder, a designer with a game idea, an agency owner who wants to sell the tool they wish they had. They know the people the product is for, often because they are one of them. They can tell when a car handles wrong or a checkout feels untrustworthy. They cannot name the engineering specialties that fix it, and they shouldn't have to.
+Write for someone who knows their customers or players and has little or no engineering experience. A photographer knows which prints she owes her gallery. A designer knows when a car handles wrong. An agency owner may already have a stack of emails showing exactly where client approvals go astray.
 
-Write for someone who has already tried a coding agent and hit the wall. They don't need convincing that AI can write code. They need to believe the third prompt will go better than it did last time.
+Many have already tried a coding agent. Show them what happens on the third prompt, when they ask to keep one part of yesterday's version and change another.
 
 ### What "team" means
 
-One conversation with a product partner. Behind it, the coding agent researches the field, decides which expertise the product needs, coordinates whatever workers the host provides and checks the combined result. On a host with no separate workers, one agent covers those responsibilities in sequence. Review by someone who didn't write the code needs a separate reviewer, and the agent says which kind of review it did.
+The creator talks to one agent. It researches the field, works out which specialties matter and checks how the pieces fit together. If the host supports other agents, it can give them parts of the work. Otherwise it handles each part in turn. It tells the creator when it checked its own work. An independent review takes a separate reviewer.
 
-Never describe the team as people, and never imply a fixed roster.
+Don't imply that the team consists of people or that every project gets the same set of specialists.
 
 ## How to sound
 
-The creator's lines can be messy. RageShip's lines are short, specific and unbothered. It never matches the creator's volume, never apologizes at length and never explains its own process unless asked.
+Let the creator sound like someone typing in the middle of a frustrating afternoon. Keep RageShip's replies short and specific. Skip the long apology and save the process explanation for someone who asks.
 
 | Moment | Creator | RageShip |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ The creator's lines can be messy. RageShip's lines are short, specific and unbot
 | Something broke in testing | | "Two clients could approve different versions of the same file. I'm fixing that and checking both screens." |
 | Asking to go live | "Ship it." | "Publish this version to your studio's site? Anyone with the link will be able to buy." |
 
-Rules for all copy:
+A few details keep the voices distinct.
 
 - Use the creator's words for their product. "Drift", "edition", "round of feedback". Keep engineering terms for the technical docs.
 - State what was checked and what wasn't. "Tested with pretend payments" is a selling point.
@@ -55,7 +55,7 @@ Rules for all copy:
 
 ## Claims
 
-Say what the skill does: it guides a coding agent. The agent, the model behind it and the host's tools do the work.
+RageShip guides a coding agent. What the agent can actually do depends on its model, tools and permissions.
 
 | Say | Don't say |
 | --- | --- |
@@ -67,9 +67,9 @@ Say what the skill does: it guides a coding agent. The agent, the model behind i
 
 ### Choosing examples
 
-Lead with products the skill can take all the way to launch under its own [release tiers](../rageship/references/release.md): a game, a store with hosted checkout, a subscription tool with ordinary sign-in. Show ambition in how good one slice feels. A bigger category proves nothing.
+Choose a product the agent can help launch under the [release tiers](../rageship/references/release.md). A game, a store with hosted checkout or a subscription tool with ordinary sign-in can all work. Show enough of one task for someone to judge it for themselves.
 
-Avoid headline examples the skill itself would hold back from live use or could only start: banking, health records, products for children, an ERP, an open-world game the size of a studio release. A reader who tries the headline example first should get the experience the page promised.
+Leave banking, health records and products for children out of the headline. They need additional review before live use. An ERP or a studio-sized open-world game is also a poor first example. Pick something a reader can try after following the page.
 
 Present stories as examples. Keep customer quotes for real customers who agreed to be quoted.
 
@@ -77,7 +77,7 @@ Present stories as examples. Keep customer quotes for real customers who agreed 
 
 ### GitHub About
 
-One Agent Skill for Codex and Claude Code that helps non-technical creators build and ship software. Describe your idea, try a private version and decide what goes live.
+RageShip helps you build software in Codex or Claude Code without an engineering background. Describe your idea in your own words, try it privately and decide what ships.
 
 Suggested [repository topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) include `agent-skills`, `codex`, `claude-code`, `ai-agents` and `product-development`.
 
@@ -85,9 +85,9 @@ Use the [social card](assets/rageship-social.png) in GitHub's [Social preview se
 
 ### GitHub releases
 
-Open with a change a creator can try. Give one prompt, what to look for, and any upgrade step for an existing project. Link the [changelog](../CHANGELOG.md) for implementation details. In the published release, use full GitHub links to the tagged version of each file. Label examples and use real sessions for recordings.
+Start with something a creator can try. Give them one prompt and tell them what to look for. Include any upgrade steps for existing projects. Link the [changelog](../CHANGELOG.md) for implementation details and use full GitHub links to the tagged files in the release. Label examples and record real sessions.
 
-For example, a release about adapting to new requirements could open with the print shop.
+A release about a change of plans could open with the print shop.
 
 > Tell your agent, “I also sell at art fairs.” If online and in-person sales share the same prints, ask to try selling the last copy from both places. You should see one sale and one sold-out message. Use pretend payments.
 >
@@ -99,21 +99,21 @@ For example, a release about adapting to new requirements could open with the pr
 >
 > "WHY DID YOU MAKE THEM SLOWER?"
 >
-> If you've typed the second line, RageShip is for you. It's one skill for your coding agent. Try the same corner twice, with the original car and a version that leans more. Decide which feels better. You choose what goes live.
+> With RageShip, you can try the same corner in a car that leans a little more. Your coding agent checks that speed and drift still match. You pick the version to ship.
 >
 > [Install it in your coding agent](https://github.com/moathabuhamad/rageship#install)
 
 ### Product introduction
 
-> You have the product in your head. RageShip helps your coding agent learn how your users work, find the expertise the product needs, check the risky parts and show you a version you can try. Change your mind as often as you like. You decide what ships. RageShip works as one skill in Codex, Claude Code and other compatible coding agents.
+> You tell your coding agent you want a shop for your prints. Halfway through, you remember the art fair next Saturday. Can someone buy the last copy online while you're selling it at your table? RageShip helps your agent spot questions like that, research how to handle them and build a private version you can try. You decide what goes live. It's one skill for Codex, Claude Code and other compatible coding agents.
 
 ### A short demo
 
-1. **Start with the rage.** Show the three prompts from the README on screen, ending in capitals.
-2. **Same request, with RageShip.** "Make the cars feel heavier." Two versions on the same lap. Drive both.
-3. **Mix and keep.** "Keep B’s lean and A’s steady camera." Drive the result. Show that yesterday's version is still there.
-4. **Change the product.** Switch to the print shop. Two browser windows race for the last print in an edition. One wins, the other sees "sold out".
-5. **Return control.** "Keep this version. I'll publish next week." Nothing goes live.
+1. Show the three prompts from the README, ending in capitals.
+2. Ask again with RageShip. "Make the cars feel heavier." Drive both versions on the same lap.
+3. "Keep B’s lean and A’s steady camera." Drive the result, then show that yesterday's version is still there.
+4. Switch to the print shop. Race two browser windows for the last print. One buyer gets it and the other sees "sold out".
+5. End with "Keep this version. I'll publish next week." The preview stays private.
 
 Record a real session for a public demo. Label simulated payments on screen.
 
@@ -121,14 +121,14 @@ Record a real session for a public demo. Label simulated payments on screen.
 
 ### The banner
 
-The banner shows the brand's two halves in one frame. Top right, the creator's prompts as speech bubbles, tilted, in capitals. Below them, three product windows that are tidy and working: a racing game, a print shop with one item sold, a project board with one card approved. Three small robots work on the windows and none of them looks worried.
+The creator's prompts tilt across the top right in capitals. Below them, three small robots work on a racing game, a print shop with one item sold and a project board with one card approved. None of the robots looks worried.
 
-Keep these when making new artwork:
+When drawing a new banner, keep the same contrast.
 
 - The creator's energy is always present, as a person or as their words. The products are always calm.
 - Show software products on screens. No physical trades, storefronts or workshops as the subject.
 - More than one product in view, so the reader sees that the expertise changes with the idea.
-- Robots are helpers and stay smaller than the creator's presence. Give each one a tool that hints at its job: a magnifier for checking, a pencil for design.
+- Keep the robots smaller than the creator or their words. A magnifier suggests checking the work, a pencil suggests design.
 - Thick Ink outlines, flat fills, slight tilts. Nothing glossy, no gradients, no circuit-board patterns.
 
 ### Brief for an illustrated version
@@ -142,7 +142,7 @@ Draw an animated creator pointing at a floating screen. Around them, three or fo
   <img src="assets/rageship-logo.svg" alt="RageShip" width="480">
 </picture>
 
-The little paper boat carries both halves of the name. Its narrowed eyes catch the frustration behind a rageprompt. The folded hull and lightning bolt sail turn that energy into a ship. The dot on the “i” picks up the sail's coral.
+The paper boat scowls. Its folded hull carries a lightning bolt for a sail. The dot on the “i” picks up the sail's coral.
 
 | Artwork | Light background | Dark background |
 | --- | --- | --- |
@@ -171,7 +171,6 @@ Ink on Paper and Paper on Ink both pass 4.5:1 for body text. Punch on Paper does
 | --- | --- |
 | `assets/rageship-hero.svg` | README and docs banner, 2:1. Scales to any width. |
 | `assets/rageship-social.png` | 1280 × 640 social preview for the repository and link cards. |
-| `assets/rageship-overview.pdf` | One-page overview for sharing outside GitHub. |
 | `assets/rageship-avatar.png` | 1024 × 1024 profile picture. |
 
 Suggested banner alt text

@@ -8,6 +8,8 @@ Write targets, the platform's own measurement tools and its known costly pattern
 
 Start with the slow moment the creator or a user would notice. Choose a representative device, workload, route and a few metrics with units. Reuse an existing target or label a proposed target as provisional. Work within time and spending limits.
 
+For an important repeated interaction, save a baseline on a known revision and a regression budget in the guide. Specify the metric, sample conditions, acceptable limit or change and its basis in user needs and measured variation. If no good baseline exists, start with the first measured candidate and label the gap. Reuse a benchmark in the normal checks where the environment is stable. Else keep a reproducible measurement for review. Investigate repeatable overruns before accepting a new baseline. Preserve the old reading and reason for a change.
+
 ## Review a candidate
 
 Act when targets are set and on each candidate that changes a measured path.

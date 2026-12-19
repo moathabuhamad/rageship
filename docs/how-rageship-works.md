@@ -1,10 +1,10 @@
 # How RageShip works
 
-**The goal is for someone with a product idea and no engineering background to build and ship software without managing a software team.** They describe what they want, try a working version and change direction in the same conversation.
+You can tell your coding agent you want to sell prints online, try the shop in private and change your mind about how checkout works. You don't need an engineering background or a team to manage.
 
-RageShip gives the coding agent two responsibilities. As **product lead**, it learns how the product's users work, spots missing decisions and explains the consequences in plain language. As **coordinator**, it finds the expertise to build and check the product, handles dependencies and brings back one result. Both change as the conversation reveals more.
+RageShip gives the agent two jobs. As product lead, it learns how you work and asks about choices only you can make. As coordinator, it figures out which skills the job calls for, puts the work in order and checks that the pieces work together.
 
-This page explains the model. For file layout, load order, record formats and release tiers, use the [technical reference](technical-reference.md).
+See the [technical reference](technical-reference.md) for the file layout, load order, record formats and release tiers.
 
 [Install](../README.md#install) · [Technical reference](technical-reference.md) · [Read the skill](../rageship/SKILL.md)
 
@@ -17,7 +17,7 @@ This page explains the model. For file layout, load order, record formats and re
 | What to try, keep, combine or undo | Private previews, recoverable versions and checks for unintended changes |
 | Spending, access, audience and the decision to launch | Preparing the release, guiding personal account steps and checking what went live |
 
-For example, a photographer selling limited-edition prints decides whether a print is held while a buyer checks out. The agent works out how to release that hold when a payment never completes. It asks about the policy only when the answer matters and the project hasn't already settled it.
+Do you set a print aside while someone checks out? That's your call. If you do, the agent needs a way to put the print back on sale when someone abandons checkout. If you've already settled the policy, the agent can get on with it.
 
 ## How a project takes shape
 
@@ -52,9 +52,9 @@ The [entry point](../rageship/SKILL.md) also handles questions, reviews and exis
 >
 > **RageShip** — I'll keep that light and steady the camera while you walk. Try the same stairs again and see how the turn feels.
 
-The [interpretation guidance](../rageship/references/interpretation.md) treats the first idea as a possibility. Lighting, movement and sound could each matter. The agent can test a promising change without signing you up for every other idea.
+The agent's [first guess](../rageship/references/interpretation.md) was lighting. Movement and sound might matter too. Trying one change on the same walk makes it easier to tell what you liked.
 
-The correction teaches the agent what “cinematic” means **while playing this game**. A trailer can have its own direction. An engineer can measure how quickly the controls respond. Only you can say whether the walk feels right.
+Now the agent knows what “cinematic” means to you when you're playing. The trailer can still have sweeping camera moves. The agent can measure how quickly the controls respond, but only you can say whether the walk feels right.
 
 ### Where will you play it?
 
@@ -64,7 +64,7 @@ Imagine starting that game from an empty folder. “I want to walk through an is
 >
 > **RageShip** — I’ll try one path through the trees. I’ll check that you can start offline, get through the menus with just the controller and turn without the view wobbling. You can tell me if the sunset feels real.
 
-That answer changes [how the agent compares ways to deliver the game](technical-reference.md#how-technology-gets-chosen). It researches input, lighting and performance on the intended machine. A browser version can qualify if it meets those needs. Until someone tries the actual build there, the agent can show you the light and say which checks still need the TV setup.
+That changes [how the agent compares ways to deliver the game](technical-reference.md#how-technology-gets-chosen). It needs to check how the controls, lighting and performance hold up on the computer by your TV. A browser version might work. Until someone tries it there, the preview can help you choose the light, but offline play and controller support on that machine remain open questions.
 
 ## When a fix keeps missing
 
@@ -72,11 +72,23 @@ That answer changes [how the agent compares ways to deliver the game](technical-
 >
 > **RageShip** — I tried adding a blank page without drawing. It still paused. The app was redrawing every little picture along the bottom. I'll keep the pen as it is and try updating just the new picture.
 
-In this example, both fixes assumed drawing was slow. The [repair procedure](../rageship/references/repair.md) asks the agent to test that assumption on a safe copy. It can repeat the change on a long cartoon, check the old drawings and reopen the saved result. Your edits and the last working version stay safe.
+Both fixes assumed the pen was slow. Following the [repair procedure](../rageship/references/repair.md), the agent tests that idea on a separate copy. It can add a page to a long cartoon, check the old drawings and reopen the saved result without risking your edits or the last working version.
+
+> **You** — It feels quick now. How will we know if it slows down again?
+>
+> **RageShip** — I’ll save a sample book with as many drawings as yours. I’ll time how long a new page takes to appear and finish saving. When we change the editor, I can repeat that check on the same laptop and compare it with today’s version.
+
+### When a bug comes back
+
+> **You** — I drew a star on the copy, and now the first picture has a star too.
+
+Suppose the two frames share one list of marks. Removing the extra star would leave the next drawing at risk. The agent can give each copy its own marks, then try copying, drawing, deleting and undoing in different orders. The simplest check is just two actions. Copy a blank frame and draw one dot. Only the copy should have a dot.
+
+The agent can [file that check](technical-reference.md#finding-a-feature-again) under your words, “the picture I copied.” If you change how copying works a month later, the next session can find the test and run it again.
 
 ## When the conversation changes direction
 
-The product lead should bring a useful next step to the conversation. These are illustrative replies.
+These examples show how a correction can change what the agent does next.
 
 | What you say | What the agent considers | What you hear |
 | --- | --- | --- |
@@ -88,23 +100,23 @@ The product lead should bring a useful next step to the conversation. These are 
 
 ## What “finish it tomorrow” means
 
-Imagine drawing a cartoon and closing your laptop. When you return, you expect the same drawings to open so you can keep working. You also expect a window you left open yesterday to leave today's changes alone.
+Suppose you add a few drawings to your cartoon tonight. Tomorrow you open the book and there they are. Then you find an older copy still open in another window. What happens if you hit Save there?
 
 RageShip asks the agent to [try the ways that promise can break](technical-reference.md#from-a-promise-to-a-failure-test). It should close and reopen the product, edit from two windows, and check what survives a failed save. If recovery depends on a backup, it should show you how to get your work back.
 
 ## From field knowledge to working software
 
-Before selecting a team or an architecture, the agent [learns how the job is done](../rageship/references/discovery.md). It starts with the creator's own account, then checks consequential points against primary sources where it has access. It records which decisions come from published guidance, which are the creator's own policy and which are still assumptions. A finding earns a place in the project when it changes the advice, the product or a check.
+Before choosing tools or dividing up the work, the agent [learns how you do the job](../rageship/references/discovery.md). It starts with your account and checks important details against primary sources when it can. When a finding changes the advice, the product or a test, the agent records where it came from. That lets you tell a published requirement from your own policy or a guess that still needs checking.
 
 ### Check the rule and the software separately
 
-A photographer sells a print in an edition of 25. A test could prove the shop sells exactly 25 and still be wrong, because she holds numbers 1 and 2 for the gallery that represents her. Only 23 are for sale online. The size of the edition could never have told the agent that.
+A photographer prints an edition of 25. Her shop passes a test that sells all 25 copies, but she's promised numbers 1 and 2 to her gallery. Only 23 are for sale online.
 
-Her account of how her editions work establishes the rule. Call it D1. Start with 22 sold, let two buyers race for the last one and confirm that exactly one succeeds. Reload the page and verify 23 sales and a closed edition. In the preview, she can check whether this matches how her last release went.
+The photographer's agreement with the gallery gives us a rule we can test. Call it D1. Start with 22 sold and let two buyers race for the last copy. Exactly one should succeed. Reload the page and check for 23 sales and a closed edition. The photographer can compare the preview with her last release.
 
 The agent puts D1 in the test name or links the rule to an existing check. At release, it accounts for each active rule on the actual build. A skipped check stays unchecked. If she changes the policy, the agent updates the rule and reruns the affected checks. [Follow D1 through the project files and test](technical-reference.md#worked-example-from-the-print-shop).
 
-Where the creator doesn't know the practice, a rule written by the agent stays an assumption until there is a reliable basis for it: an existing procedure, a worked example from a practitioner or an applicable standard. A second agent can challenge the reasoning. It cannot supply missing professional judgment.
+If the creator is unsure, the agent needs evidence before it treats a guess as a rule. An existing procedure, a practitioner's example or an applicable standard may settle the question. A second agent can challenge the reasoning, but professional judgment still has to come from someone qualified to give it.
 
 | New information | Product lead's response | What the team checks |
 | --- | --- | --- |
@@ -113,11 +125,11 @@ Where the creator doesn't know the practice, a rule written by the agent stays a
 | "I also sell at fairs." | Find out who records a sale made in person and whether it draws on the same edition. | Staff access, and one shared limit across online and in-person sales. |
 | "Make the buy button a warmer color." | Apply the edit to the current preview. | Appearance, contrast and unchanged checkout behavior. |
 
-In this example, the checkout question brings payment expertise into the team. The product lead also changes how it talks about availability. A print can now be held, sold or released after a hold expires. The page, the payment handling and the tests all have to agree on those three states.
+Once the photographer decides to hold prints at checkout, the agent needs to check how the payment service handles abandoned orders. The shop page, the payment service and the tests must agree on when a print is on hold, sold or available again.
 
 ### A practice drawn from an industry standard
 
-Take a museum asking for "a way to find our objects." For a team using [Collections Trust's Spectrum 5.1 guidance on location and movement control](https://collectionstrust.org.uk/wp-content/uploads/2017/09/5-1-EN-03-Location-and-movement-control-print.pdf#page=2), the history of moves matters alongside the current location. Here is how that finding could travel through one project.
+A museum asks for "a way to find our objects." If the team follows [Collections Trust's Spectrum 5.1 guidance on location and movement control](https://collectionstrust.org.uk/wp-content/uploads/2017/09/5-1-EN-03-Location-and-movement-control-print.pdf#page=2), it needs the history of each object's moves as well as its current location.
 
 - **Product conversation.** "When an object goes to the photography room for the afternoon, who records the move?" This uncovers the museum's actual policy.
 - **Project rule D1.** Give each location a stable identifier and retain the date of each recorded move. Cite the applicable standard, check date and local policy. Treat the choice of interface as a design decision.
@@ -126,17 +138,17 @@ Take a museum asking for "a way to find our objects." For a team using [Collecti
 
 ## No assumed stack
 
-RageShip does not know in advance what a product should be built with or where it should run. A racing game, a print shop and a feedback tracker need different engines, data stores and delivery channels, and the right answer for each changes over time.
+A racing game and a print shop have different reasons to care about timing. The game has to respond the moment a player steers. The shop has to settle two orders for the same print. Those differences shape which tools the agent chooses and where the software runs.
 
 The agent breaks the product into areas that need particular expertise, such as payments, shared inventory or real-time play. For each one it looks for current primary sources, records practices and checks, then chooses technology that fits. The guides stay in the project so another agent can see which decisions came from the creator, which came from research and which still need confirmation.
 
 Every project gets attention to security, performance, architecture, code quality and verification. The depth depends on the risks. For instance, the security review identifies threats specific to the chosen technology, records a defense and a test for each, and checks the candidate against that list.
 
-What stays fixed across every product is a short list of outcomes: access enforced where the user cannot alter it, one authoritative source for shared state, recoverable data, and so on. The [technical reference](technical-reference.md#how-technology-gets-chosen) has the full list.
+Some requirements hold across projects. Users shouldn't be able to grant themselves access. Two sellers need one reliable stock count. Saved work needs a way to recover it. The [technical reference](technical-reference.md#how-technology-gets-chosen) lists the checks.
 
 ## What agents share
 
-The project folder is how RageShip works. The agent saves useful, sanitized decisions in `.rageship/` in the creator's project, and where a file sits decides who reads it and when.
+When you come back to a project, the agent can look up what you decided in `.rageship/`. It keeps private details out of the notes and uses the folder layout to find just the files it needs.
 
 | Folder in `.rageship/` | Holds |
 | --- | --- |
@@ -150,9 +162,9 @@ The project folder is how RageShip works. The agent saves useful, sanitized deci
 
 Each aspect and work folder says what to read, what to do and where to report back. For example, a worker assigned to `work/004-checkout-hold/` can find the photographer's policy, the relevant payment guidance and the checks for expired holds. A reviewer can trace that work back to the same decision. A developer taking over later can follow the same links.
 
-The creator can judge the running product. The agent tries the scenarios written before the build and reports how many worked. When one agent does both jobs, it identifies the result as a self-check. For a small local product the notes can be just a few sections. A straightforward tweak needs no new paperwork. [The project workspace](../rageship/references/workspace.md) has the rules, and the [technical reference](technical-reference.md#records-written-in-the-creators-project) shows the full tree.
+You can try the running product yourself. The agent also reports how many of the scenarios it wrote before the build actually worked. If it built and tested the product alone, it tells you. A small project may need only a few sections of notes. A simple tweak needs no new paperwork. See [the workspace rules](../rageship/references/workspace.md) and [full folder layout](technical-reference.md#records-written-in-the-creators-project).
 
-The [coordinator](../rageship/references/aspects.md) identifies missing expertise even in a solo session. Only when delegating does it use the [assignment guidance](../rageship/references/delegation.md). A specialist can challenge a rule with a source. The coordinator resolves conflicts, updates the one file that holds the fact, reissues affected work and checks the integrated result. The same folders inform [review](../rageship/references/experts/security.md) and [handoff](../rageship/references/handoff.md).
+The [coordinator](../rageship/references/aspects.md) works out which expertise is missing even when it works alone. It uses the [assignment guidance](../rageship/references/delegation.md) when handing work to another agent. If a specialist finds evidence that contradicts a rule, the coordinator resolves the conflict, updates the rule at its source and reopens the work that depends on it. The same records support [review](../rageship/references/experts/security.md) and [handoff](../rageship/references/handoff.md).
 
 ## From an empty folder to a live product
 
@@ -163,7 +175,7 @@ The [coordinator](../rageship/references/aspects.md) identifies missing expertis
 
 ## What the host provides
 
-RageShip is one portable skill. The host controls tool access, delegation, cost limits, isolation, credentials and deployments. When separate workers are unavailable, the agent covers the responsibilities in sequence and identifies its own review as self-review. When research access is limited, it flags provisional guidance and keeps dependent live operations isolated.
+Your coding environment controls tool access, delegation, spending limits, isolation, credentials and deployments. An agent working alone covers each job in turn and reports its own review as a self-check. If it can't verify an assumption, it flags the gap and keeps any live operation that depends on it switched off.
 
 Release checks cover the moment of launch. Ongoing monitoring, alerts and scheduled backups depend on services configured for the project. Installing RageShip starts no background service.
 

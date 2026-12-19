@@ -22,9 +22,19 @@ Write a realistic counterexample before seeing the implementation. A passing rou
 - For replacement and history, make two changes, undo one, reject a damaged input and redo. Compare both content and settings. Try a successful restore in a fresh environment.
 - For other promises, derive the equivalent loss or harm and its recovery from the field. For a scheduled reminder, for example, change the time after queuing, reconnect twice and inspect exactly what arrived.
 
+## When order matters
+
+Name what must stay true across actions. If examples leave meaningful combinations unexplored, generate bounded sequences of valid actions and likely failures on disposable data. Check each step against an independent expectation or a small model. For drawing, duplicating a frame then drawing on the copy must preserve the original. Undo must restore the exact prior content. Include retries and interruptions when relevant. Save the seed or action trace, reduce a failure to a short replay and retain it as a regression check.
+
+For high-consequence rules with many competing transitions, consider model checking or a proof when ordinary tests leave a specific risk unresolved. State the assumptions, bounds and property covered. Replay counterexamples on the product. A model result alone cannot verify the running implementation.
+
+## Make the check reusable
+
 For the highest risk, link a runnable check or precise replay from the existing project notes. Include prerequisites, how to start the right revision with isolated data, a sign it is ready, the action and the expected effect. Keep judging details out of builder inputs.
 
-Repeat it once from those instructions in a clean session or isolated environment. Check the real effect and use a safe negative control. If it fails, distinguish a setup problem, a broken check and a product defect before changing anything. Clean up only what the trial created. Keep product tooling out of the installed skill.
+Reuse existing product automation. When repeated setup or driving the same controls is costly, keep a small project-local helper that uses the real entry point, accepts safe inputs and reports observable results. Link it or the manual replay from the feature map. Keep private assertions separate.
+
+Repeat the highest-risk check from its instructions in a clean session or isolated environment. For this check and consequential regressions, use a known broken revision or recreate the specific fault on a disposable copy. Confirm the same check rejects the intended wrong effect and passes on the candidate. Record both observations and revisions. Distinguish setup failures and broken checks from product failures. If unsafe or unavailable, record the missing evidence as unchecked. Clean up only what the trial created. Keep product tooling out of the installed skill.
 
 ## Verify the return
 
