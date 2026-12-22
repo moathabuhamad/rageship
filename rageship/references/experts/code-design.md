@@ -1,6 +1,6 @@
 # Expert: code design
 
-Good code makes the next change small, safe and easy to find. Write the least code that keeps the promises. Aim for under three thousand lines and share them out before you start, such as 600 for rules and saving, 1,300 for screens, 300 for styles and 600 for checks. Write each part whole, once, and run it before polishing. When a part goes over, find what's written twice or what no step of the job needs.
+Good code makes the next change small, safe and easy to find. Write the least code that keeps the promises. Aim for under three thousand lines and share them out before you start, such as 600 for rules and saving, 1,300 for screens, 300 for styles and 500 for checks. Write each part whole, once, and run it before polishing. When a part goes over, find what's written twice or what no step of the job needs.
 
 ## Set the standard first
 
@@ -36,7 +36,7 @@ Keep two sets. The quick one covers rules, saving and requests, and finishes in 
 
 - Take the expected result from what the creator asked for, never from the code.
 - Try each number in a rule at its limit and one step past it, each kind of person and each exception.
-- For anything shared, booked or counted, run random valid actions from a saved seed for a second or two, including undo and screens opened several steps ago. After each one, check that the main promise still holds.
+- For anything shared, booked or counted, run a fixed number of random valid actions from a saved seed, few enough to take a second or two, including undo and screens opened several steps ago. After each one, check that the main promise still holds.
 - After a save, reopen and compare.
 - Wait for what a person would see, never for a fixed time. Give every wait an end, and the whole run one too.
 - Start each check from its own small saved data, on the screen it tests. None may depend on an earlier one passing. Go through the whole job once.
