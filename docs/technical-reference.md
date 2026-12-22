@@ -127,6 +127,10 @@ Made-up examples show whether the idea works. The creator's own list, saved on t
 
 The agent says plainly what that takes, such as a password on the computer and a weekly copy. The decision stays with the creator.
 
+Some jobs don't fit on one computer. A florist takes orders on a phone and makes them up beside a laptop. For someone who uses two devices, or a few people who each need the product in their hands, the agent also prepares the same product for an account the creator probably owns already. That account keeps the one record, decides who gets in and can send a reminder. The creator gets a page with each step and decides whether to move.
+
+The agent can only try this against a stand-in, because it doesn't have the creator's account. The reply says so. Moving other people's details there still needs the security checks.
+
 ### Settling each action
 
 The [edge-case playbook](../rageship/references/edge-cases.md) starts from what people can do in the product. Each action that changes something gets one row in a table at the top of a test file, including quiet ones such as undo and settings. The test then runs every row through the same bad day.
