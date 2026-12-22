@@ -26,6 +26,7 @@ Delegated builders stop at returned. Verify in a separate pass. Check live requi
 | Every unit | Each observable change and preserved behavior in the contract can be seen working on the candidate | Verification |
 | Every unit | Each rule and practice ID it touches has a check that fails on wrong behavior and passes on the candidate | Verification |
 | Every unit | Applicable formatting, lint, build and project checks are clean | The unit's report |
+| Versions of several files | The code was reviewed as a whole, by someone who didn't write it where possible. Deliberate faults were caught | Reviewer, or disclosed self-review |
 | Every unit | No secret, private record or unused dependency was added | Security |
 | Exposure 2 | Independent review when available, otherwise disclosed self-review where policy permits | Coordinator |
 | Exposure 3 live use | Independent review and qualified human sign-off for the affected boundary | Reviewer and qualified human |

@@ -10,6 +10,7 @@ Keep only routes that exist. Use exact relative paths. Keep current status in it
 | Understand the product or a rule | `product/` | `brief.md`, then the rules you need in `domain.md` |
 | Find a familiar feature and its check | `product/` | Feature map in `brief.md` or the index it points to |
 | Build or review one aspect | `aspects/<aspect>/` | its `CONTEXT.md`, then only what its Inputs name |
+| Change the code or see how it fits together | `aspects/architecture/` | `overview.md` |
 | See why something was chosen | `decisions/` | the decision the aspect map points to |
 | Pick up or integrate an assignment | `work/<unit>/` | its `CONTEXT.md`, then the report if returned |
 | Judge a candidate as a user would (verification only) | `scenarios/` | its `CONTEXT.md`, then `scenarios.md` |

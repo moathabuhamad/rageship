@@ -103,6 +103,10 @@ Say so. Your agent can [show you choices](rageship/references/choices.md) and le
 
 For something other people will rely on, your agent also [thinks through the whole situation](rageship/references/experts/solution.md). Who joins and leaves? What happens to the spreadsheet you use now? Who can show what was approved six months later?
 
+While you're deciding, you can switch between sample people to see what each one sees. Real sign-in comes at launch.
+
+The code matters too, even if you never open it. Your agent looks up good practice for the tools it picks and writes down how the product is built. Then it [reviews the code](rageship/references/experts/code-review.md) by trying a likely next change and breaking things on purpose. In [three blind comparisons](evals/results/0.23.0.md), the reviewer preferred the code built with RageShip each time. It took longer, and it still had bugs.
+
 You can point at things too. Send a rough drawing, a photo of the form you use today or a recording of how it should move.
 
 ## You decide what ships

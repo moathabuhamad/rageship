@@ -16,6 +16,12 @@ Check the applicable platform conventions and accessibility standards. Carry reu
 - Show what happens before, during and after an action. Cover first use, empty, loading, success, denied, error and retry when applicable. Preserve input on failure and prevent accidental repeats.
 - Try pointer and touch input where supported. Keep editing aids out of final output. For games and interactive media, match feedback to input. Make the goal and controls discoverable, preserve readable silhouettes and give a reliable way to retry or reset.
 
+## Show every state
+
+A screen has more than its best moment. For a new screen or a changed flow, make its states easy to open in the private preview. Cover the ones that apply, such as first use, empty, loading, full, refused, failed and done. Use one page or a small control outside the product's own interface. Draw them with the real components and data shapes, and label anything not built yet.
+
+Let the creator click through when a state affects how the product feels or what someone does next. “Here's what a branch sees before anyone has asked for anything.” Otherwise check them yourself. Keep the accepted states as the comparison for the finished build. Leave the control out of the live product. A small edit or personal toy rarely needs a separate page.
+
 ## Review a candidate
 
 Inspect the rendered result at intended sizes. Trace each visible label to the control it appears to operate, especially after reflow. Try long labels, zoom, keyboard navigation and a failure state. For games replay an actual scene on the intended controls. Fix clipping, confusing hierarchy and missed feedback. For unresolved taste, compare the same task or scene while varying only the disputed detail. Report usability and performance observations separately from the creator's reaction.

@@ -4,15 +4,18 @@
 
 Research how products with these constraints are structured and how those structures fail. Identify what each part owns, how data moves and where each rule is enforced. Keep consequential decisions in the project.
 
+Once a product has several parts, or saved data someone will rely on, keep a one-page [overview](../../assets/workspace/aspects/architecture/overview.md) as `overview.md`. Show the parts, what each owns, which way they depend on each other and one real action traced through the files. Someone new should be able to place a change from it without reading all the code. Check it against the code before Keep. A small single-file product needs only a short note in its decision.
+
 For independently changing parts or outside consumers, keep the [contract register](../../assets/workspace/aspects/architecture/contracts.md) as `contracts.md`: each interface, its version, provider, consumers and the check that both sides still agree.
 
 ## Protect work across interruptions
 
 For a promise to save, resume or sync, choose the authoritative copy and identify every possible writer, including a second window, device or background task. Research actual durability, retention and coordination guarantees for the target. Where those fall short, supply an independently recoverable copy and explain what can be lost.
 
-- Tie changes to the revision read. Atomically reject stale writes or serialize the comparison and commit. Avoid saving stale contents on navigation. A notification alone cannot prevent a race.
+- Tie changes to the revision read, and move that revision on for every change to the thing, whichever screen made it. Save only what the person changed. Renaming an item mustn't restore yesterday's stock count. Atomically reject stale writes or serialize the comparison and commit. Avoid saving stale contents on navigation. A notification alone cannot prevent a race.
 - Confirm successful storage before acknowledging. On failure retain edits, show the unsaved state, protect the last good version and offer recovery. Avoid silently falling back to weaker guarantees.
 - Parse and validate replacements separately, including size, structure and version. Commit data and history together only after success. Cancellation or bad input leaves all prior work and history usable.
+- Mark saved data with its format version from the first kept release. Recognize a newer format and say so, and never treat it as empty.
 - If the format changes, reopen a prior version with real content. Preserve recoverability during migration.
 
 ## Baseline

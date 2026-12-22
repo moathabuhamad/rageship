@@ -13,11 +13,20 @@ Keep the evidence distinct.
 3. Does it feel right? Present a meaningful preview for the creator. Compare the same activity with only the disputed variable changed when practical. Record a preference only from clear evidence. Skip alternatives for a clear direction.
 4. Does it help? When a practical outcome matters, compare the real task with the prior workflow. A successful demonstration alone cannot prove lasting improvement.
 
+## Before changing an existing product
+
+1. Run its existing checks on an untouched copy. Record the revision and what passes, fails or can't run. If there are none, replay the main journey and what the creator wants kept.
+2. Trace what the change could reach, including callers, saved data, other screens, exports, scheduled work and connected systems. Name what must stay the same.
+3. Confirm a way back before the first edit, for data as well as code.
+4. Make the change, then repeat the same checks. A new failure belongs to the change until shown otherwise. Report failures that were already there without hiding or quietly fixing them.
+
+Tell the creator only what matters to them. “Two old checks were already failing, both about printing. Nothing else changed.” For a small edit, one check before and after is enough.
+
 ## Challenge what the creator relies on
 
 Check the delivered artifact. Open it in the required host or install and launch a private build as intended. Replay the defining moment with the expected input on the target device. Distinguish source checks, editor previews and tested builds. Report missing evidence at each relevant step. A substitute cannot pass a target check.
 
-Choose a realistic counterexample before implementation. A passing routine path alone leaves the promise unchecked. Prefer two genuinely independent actors for contention. If you have only one agent it can still open separate sessions on the same safe test data. Use the actual product surface and inspect the persisted result.
+Choose a realistic counterexample before implementation. For substantial work start from the edge-case sweep. A passing routine path alone leaves the promise unchecked. Prefer two genuinely independent actors for contention. If you have only one agent it can still open separate sessions on the same safe test data. Use the actual product surface and inspect the persisted result.
 
 - For saved work, start with recognizable content, restart the application and compare it. Open a second copy before editing the first. Try stale navigation and competing edits. Reopen to check which changes survived. Verify that pending work can be recovered after conflict, interruption or storage failure.
 - For replacement and history, make two changes, undo one, reject a damaged input and redo. Compare both content and settings. Try a successful restore in a fresh environment.

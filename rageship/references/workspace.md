@@ -30,6 +30,19 @@ Keep scenario scripts, expected case details and judging notes out of builder in
 3. Follow affected IDs through the map, guides, decisions, contracts, scenarios and checks. Check implicit dependencies such as a shared interaction or data boundary. Mark affected work blocked or retired, its results stale and any needed replacement. Preserve unrelated work and historical evidence.
 4. Revisit only the changed expertise. Reissue affected inputs at the new revision. Verification replaces cases only for a justified change of intent or rule, before rebuilding. Check incoming reports against the current scope and base. Recheck the integrated result and what must stay. Show a changed candidate again.
 
+## Remember how they like to work
+
+A correction about how to work, such as “always show me on my phone first” or “stop explaining”, may apply next time. A one-off fix or a taste choice for this product doesn't.
+
+Follow it now. Then ask once, in passing. “Want me to keep that for next time?” If they already said “always” or “from now on”, keep it without asking and say so briefly.
+
+- Write one short line in their words with the date. For this project, put it in the brief or the project instructions.
+- For every project, use the host's own memory or personal instructions, only if they agree and the host offers it. Never edit global files yourself without that yes. If the host has nowhere to keep it, say so.
+- Keep out personal details, credentials and anything that loosens a safeguard. A habit never approves spending, access or publishing.
+- The latest instruction wins. Remove a habit when they ask.
+
+Taste stays with the product it was given for.
+
 ## Resume and Keep
 
 For continuing work, add the [pointer block](../assets/project/POINTER.md) once to the applicable project instructions. Preserve existing instructions. If out of scope, use an existing documentation index when allowed. Host discovery varies. Avoid global edits.
@@ -54,6 +67,7 @@ Use these paths for separate records. Read each trigger in light of the project 
 | Contract, guide and sources | `aspects/<aspect>/` | Dedicated work or consequential risk | That aspect's expert |
 | Findings | `aspects/<aspect>/findings.md` | First finding | That aspect's expert |
 | Test strategy and definition of done | `aspects/verification/strategy.md` | Before shared or consequential work | Verification |
+| How it is built | `aspects/architecture/overview.md` | Several parts, or saved data someone will rely on | Architecture |
 | Interface contracts | `aspects/architecture/contracts.md` | Independently changing parts or an outside consumer | Architecture |
 | Environments | `aspects/operations/environments.md` | First launch decision | Operations |
 | Release steps | `aspects/operations/release.md` | First proven release procedure | Operations |

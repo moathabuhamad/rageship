@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.23.0
+
+- Sweep each part of a product for conditions nobody mentions, such as an exact limit, two people at once or an edit after approval. Settle each one, assume it with a reason or leave it out on purpose. A small toy gets a few checks.
+- Before changing an existing product, run its checks, trace what the change could reach and confirm a way back. Repeat the same checks afterwards.
+- When two wishes can't both be true, show the conflict on one example and let the creator choose.
+- Let the creator click through a screen's empty, failed and finished states where they matter. Compare the finished build with what they accepted.
+- Ask once whether to remember a correction about how the creator likes to work. Taste stays with the product.
+- During the conversation, previews let the creator switch between sample people. Real sign-in and account management come at launch, and the switch must be gone before then.
+- Keep a one-page overview of how the product is built, for the next developer or agent. Set up a formatter and linter when a project of several files has none.
+- Review the code before offering a version of several files. Start from a clean copy, read it as the next developer, rehearse a likely change, plant faults and send bad input. Use a reviewer who didn't write it when helpers are available and other people will rely on the product.
+- Save only what a person changed, so an edit from an old screen can't undo someone else's. Mark saved data with its format version.
+- Add three-round trials, builds in two more industries and [blind code reviews](evals/results/0.23.0.md), including where RageShip did worse.
+- Write down the project's code conventions once, so every agent follows the same ones.
+
 ## 0.22.0
 
 - Show choices when the creator doesn't know what they want. A choice board puts looks, features they may not have thought of and undecided business rules side by side, each with an everyday example. Suggested features stay unbuilt until picked.

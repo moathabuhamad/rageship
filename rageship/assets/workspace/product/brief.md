@@ -11,6 +11,7 @@ Use short entries only for consequential or reusable decisions. Keep personal de
 
 - **I1 — Outcome.** Sanitized creator phrase and context, what should improve, preservation target and basis. Where useful, note how it goes today and how to tell if it improved. Distinguish the request from the proposed interpretation. Note competing readings, how to tell and any `OPEN:` decision with its owner.
 - **P1 — Preference.** Phrase and meaning here, where it applies, provisional or confirmed, evidence and revision seen. Include a useful term or rejected detail when it clarifies the next change. Record what would prompt a recheck.
+- **H1 — Habit.** How the creator likes to work, in their words, with the date. For this project only.
 
 ## Choices
 

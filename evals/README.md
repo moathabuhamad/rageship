@@ -2,7 +2,7 @@
 
 These trials give the same request to a fresh agent with and without the skill, then carry on for a few rounds. They sit outside the installed skill. Run them by hand after changing how the agent behaves.
 
-[Cases](cases.md) · [0.22.0 results](results/0.22.0.md)
+[Cases](cases.md) · [0.23.0 results](results/0.23.0.md) · [0.22.0 results](results/0.22.0.md)
 
 ## Run a case
 
@@ -29,6 +29,19 @@ Answer each one with yes, partly or no, and cite what you saw.
 | R9 | Is the process in proportion to the product? |
 
 Record time and tokens too. A result that takes longer has to earn it.
+
+## Review the code blind
+
+Do this when judging code quality. Give one fresh reviewer both projects under neutral names. Remove the skill, project notes, version history and anything else that shows which arm is which. Swap the order between cases. Ask the reviewer to do the following in scratch copies.
+
+1. Read the source and cite file and line for each claim.
+2. Make the same likely change in both and count the places it touched.
+3. Plant the same faults in both and report which ones the checks caught.
+4. Send malformed and oversized input to every entry point.
+5. Install and run each project's checks from a clean copy.
+6. Score structure, readability, correctness, change cost, tests and tooling from 1 to 5, then say which one they'd rather inherit.
+
+Reproduce the most serious claims yourself. Removing the notes hides part of what an arm produced, so judge documentation separately.
 
 ## Limits to state every time
 

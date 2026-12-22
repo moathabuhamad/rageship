@@ -36,7 +36,7 @@ Answer each one for the actual product. Treat them as questions, since many prod
 - **Obligations.** Which retention, privacy, accessibility, contract or industry rules apply, and who is qualified to confirm them?
 - **Growth.** What must stay separate if another team, place or customer joins?
 
-A first preview can simulate some of these. Label what is simulated and what must exist before real use. Never leave a gap only in the notes.
+During the conversation, previews stand in for most of these. Offer a few sample people to switch between and enforce what each may see and do. Leave real sign-in, account management and live messages for launch, since they slow the creator down and teach nothing about the idea. Keep the rules separate from how someone is identified so real sign-in can replace the switch. Say once what is simulated and what launch will add. Never leave a gap only in the notes.
 
 ## Hand it to the build
 

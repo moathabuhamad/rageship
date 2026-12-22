@@ -165,6 +165,22 @@ For anything a team, customers or another business relies on, the agent takes on
 
 The questions stay the same for a clinic, a warehouse or a studio. The answers come from research into that field and from you. What a promise needs gets built. Anything else worth having goes on the choice board. A cartoon maker for one person can skip most of this.
 
+### Would another developer want to inherit it?
+
+You can try the screens yourself. The code behind them is harder to judge, so the agent has to show it holds up.
+
+It looks up the conventions of the tools it chose, writes down the ones that matter and lets automatic checks enforce them. Then it [reviews the code](../rageship/references/experts/code-review.md), with a second agent when your coding tool allows one. The reviewer tries out a change you're likely to ask for next. It breaks things on purpose to see whether the checks notice. A one-page [overview](../rageship/assets/workspace/aspects/architecture/overview.md) stays with the project for whoever works on it next.
+
+You hear only what it means for you. “I had the code checked separately. That turned up a way to order more than was approved, and it's fixed.”
+
+### When two wishes collide
+
+> **You** — It has to work when the van has no signal. And everyone should see bookings the second they're made.
+>
+> **RageShip** — In the van it can do one of those. I'd let the crew pencil a booking in and confirm it once they're back online. Or they can only book with a signal, and every booking is final. Which would your customers mind less?
+
+Both wishes are reasonable, and each hides a cost for the other. The agent looks for a design that honors both first. When there isn't one, it shows you the [difference on a real case](../rageship/references/interpretation.md).
+
 ### Did it help?
 
 Suppose a theatre director wants fewer messages about rehearsal changes. Try moving a scene with two actors who also appear in other scenes. Can the director find everyone affected without checking three group chats? Can the actors tell where to go? Compare it with the last time a rehearsal moved.
@@ -206,6 +222,7 @@ The [coordinator](../rageship/references/aspects.md) works out which expertise i
 - **Start locally.** [Check what the environment supports](../rageship/references/foundations.md) and set up version history, builds and tests that fit the product. RageShip ships only Markdown and names no technology. The agent [researches current practice for each aspect](../rageship/references/practice.md), chooses the technology from the product's constraints and records why. A private trial can use sample data before the creator has a hosting account.
 - **Check the experience.** Try the complete task, including failures and retries. Check access, data handling and [performance](../rageship/references/experts/performance.md) where they apply.
 - **Launch deliberately.** Apply the [release criteria](../rageship/references/release.md) for the actual risk. Explain any unresolved limits, guide the creator through personal sign-in or billing steps and obtain specific approval. Follow the [deployment guide](../rageship/references/experts/operations.md) to check the live version, audience and recovery path.
+- **Change what already works.** Before editing an existing product, the agent [runs its checks and traces what the change could reach](../rageship/references/experts/verification.md). It repeats the same checks afterwards, so a new problem stands out from an old one.
 - **Pick up where work stopped.** Use the project's resume pointer to find current decisions, verify assumptions against the actual files and refresh changed tool access. On deployed products, [check operational health](../rageship/references/experts/operations.md), advisories, alerts and backups as they come due.
 
 ## What the host provides

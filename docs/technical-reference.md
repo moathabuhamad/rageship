@@ -1,6 +1,6 @@
 # Technical reference
 
-RageShip 0.22.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
+RageShip 0.23.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
 
 For the reasoning behind the design, read [How RageShip works](how-rageship-works.md). For the instructions themselves, read [`SKILL.md`](../rageship/SKILL.md).
 
@@ -24,7 +24,8 @@ The agent starts with the entry point, opens the playbooks it needs and copies t
 rageship/
 ├── SKILL.md                  kernel
 ├── references/               phase playbooks
-│   ├── interpretation.md     infer intent, test readings and learn scoped vocabulary
+│   ├── interpretation.md     infer intent, test readings, resolve conflicting wishes
+│   ├── edge-cases.md         sweep each part for conditions nobody mentions
 │   ├── choices.md            show looks, features and undecided rules side by side
 │   ├── creator.md            advise, ask, undo, spoken and shown input, rageprompt phrases
 │   ├── foundations.md        check the environment, set up an empty project, root README
@@ -41,7 +42,8 @@ rageship/
 │       ├── security.md
 │       ├── performance.md
 │       ├── architecture.md   software architecture and saved work
-│       ├── code-design.md
+│       ├── code-design.md    conventions, structure and the tools that enforce them
+│       ├── code-review.md    read, rehearse a change and break it on purpose
 │       ├── verification.md   test strategy, tracing rules to checks, judging from outside
 │       ├── interface.md      when people see or touch the product
 │       └── operations.md     hosting, launch and the live product
@@ -70,20 +72,22 @@ When the host activates RageShip, it loads [`SKILL.md`](../rageship/SKILL.md). T
 | Clear, reversible edit within known rules | Direct change and focused check. No full discovery or review cycle |
 | Ambiguity, creative direction, new feedback or conflicting evidence | `interpretation.md` |
 | First use in a project, or the environment changed | `foundations.md` |
-| Continuing or maintained work, reconciliation, resume or Keep | `workspace.md` with the project route, current state and relevant contracts |
+| Continuing or maintained work, reconciliation, resume, Keep or a habit to remember | `workspace.md` with the project route, current state and relevant contracts |
 | Open taste, “I don't know”, features worth offering or business rules to settle | `choices.md` |
 | Comparing or undoing versions, spoken or shown input, rageprompt phrases | `creator.md` |
 | New product, substantial feature, changed workflow, audience or automation | `discovery.md` |
 | Anything a team, customers or another business will rely on, or work that joins existing systems | `experts/solution.md` |
+| Substantial features, shared or saved data, imports, money, dates or outside connections | `edge-cases.md` |
 | Before starting a product, choosing technology, changing platform or making a consequential engineering decision | `practice.md` |
 | Multiple specialties or a change in exposure | `aspects.md` |
 | Work handed to separate workers, “swarm it” or “zerg it” | `delegation.md`. Each worker reads one expert playbook and one project folder |
 | Saved work, imports, shared state or boundaries between components | `experts/architecture.md` |
 | Substantial implementation or safeguards in code | `experts/code-design.md` |
+| Before offering or keeping a version of several files, or reviewing someone's code | `experts/code-review.md` |
 | Designing or reviewing interactions and presentation | `experts/interface.md` |
 | Trust, access, data or abuse | `experts/security.md` |
 | Timing, growing collections, capacity or cost | `experts/performance.md` |
-| Substantial work, saved data, order-sensitive actions or candidate review | `experts/verification.md` and affected aspect guides |
+| Changing an existing product, substantial work, saved data, order-sensitive actions or candidate review | `experts/verification.md` and affected aspect guides |
 | Launch, hosting or a live product | `experts/operations.md` |
 | Classifying exposure or considering release | `release.md` |
 | Recurring or consequential defect, two failed fixes or breakage for users | `repair.md` |
@@ -110,6 +114,39 @@ The [solution playbook](../rageship/references/experts/solution.md) derives what
 | Set aside | Left out, with a reason if the risk matters | Tax filing |
 
 The [brief](../rageship/assets/workspace/product/brief.md#choices) records what the creator saw and what they decided. [Current state](../rageship/assets/workspace/state/now.md) records whether each open decision has been raised. The list is derived again for each product, so the skill holds questions and no industry feature lists.
+
+### What stays out of the preview
+
+Previews exist for the conversation between the creator and the agent. A creator can switch between a few sample people and see what each one may do. Building real sign-in and account management at that point slows them down without teaching anyone about the idea.
+
+Access rules are still enforced in the preview, separately from how a person is identified, so real sign-in can replace the switch at launch. The [release sequence](../rageship/references/release.md) starts by removing the switch and other stand-ins, then repeats the access checks.
+
+### Sweeping for edge cases
+
+The [edge-case playbook](../rageship/references/edge-cases.md) lists conditions that apply to any product. The agent matches them to the parts already in scope and settles each match.
+
+| Part | Condition | How it could be settled |
+| --- | --- | --- |
+| A second approval above $1,000 | Exactly $1,000 | Assume one approval is enough, say so and test both sides of the limit |
+| An approved request | Edited afterwards | Handle it. The approval no longer counts |
+| A cartoon saved on one laptop | Two people editing at once | Skip it. Only one person uses it. Two windows still count |
+
+The creator sees only what changes their experience or depends on facts about their world.
+
+### How the code gets reviewed
+
+Passing tests show that the tested things work. They don't show that the next change will be safe. The [code review playbook](../rageship/references/experts/code-review.md) adds six steps before a version of several files is offered.
+
+1. Install, build and check a clean copy using only what the project wrote down.
+2. Read every changed file as the person inheriting it.
+3. Rehearse a likely next change and count the places it touches.
+4. Plant faults, such as a missing permission or a limit off by one. The checks should notice.
+5. Send malformed, oversized and repeated input. One bad request must not stop the service.
+6. Follow each rule past the moment it is first applied.
+
+A worker who built none of it does this when the host and limits allow. Otherwise the agent makes a separate pass and says it reviewed its own work. Formatting, lint and a complexity limit run in the project's own check command, because written advice alone drifts.
+
+These steps came from an [independent review of two trial builds](../evals/results/0.23.0.md). Both had passing tests, and both had faults the tests missed.
 
 ### From a promise to a failure test
 
@@ -246,7 +283,7 @@ A reversible solo experiment can stay in session. A clear edit needs only update
 | Acceptance scenarios | `scenarios/` | Before shared or consequential work or separate judging | Verification |
 | Aspect map | `aspects/CONTEXT.md` | Coordinated or shared work | Coordinator |
 | Aspect contract, guide and source log | `aspects/<aspect>/` | Dedicated work or consequential risk | That aspect's expert |
-| Architecture overview | `aspects/architecture/guide.md` | Consequential design boundary | Architecture |
+| How it is built | `aspects/architecture/overview.md` | Several parts, or saved data someone will rely on | Architecture |
 | Interface contract register | `aspects/architecture/contracts.md` | Independently changing parts or an outside consumer | Architecture |
 | Coding and contribution rules | `aspects/code-design/guide.md` | Dedicated work on project conventions | Code design |
 | Security requirements and threat list | `aspects/security/guide.md` | Technology chosen for a trust boundary | Security |
@@ -344,7 +381,7 @@ Every project covers the first five areas. One agent can handle them together. L
 | Security | Always | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
 | Performance | Always | Measure before and after, under the same conditions | Targets from the constraints, the platform's own measurement tools, its known costly patterns |
 | Software architecture | Always | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register for independently changing parts or external consumers |
-| Low-level design and code quality | Always | One reason to change per unit, each rule in one place, explicit interfaces, clean tools | The language's and framework's style guide, formatter, linter, idioms and layout |
+| Low-level design and code quality | Always | One reason to change per unit, each rule in one place, explicit interfaces, enforced tools and a separate review | The language's and framework's style guide, formatter, linter, idioms and layout |
 | Verification | Always | Predefined criteria, separate verification, real failure detection and creator judgment of taste | How this technology is tested, written as the test strategy and the definition of done |
 | Interface | When people see or touch the product | Hierarchy, contrast, focused controls, failure and retry | The platform's interface conventions and the accessibility standard that applies |
 | Operations | From the first launch decision | Seven requirements any route must meet | The chosen route, then the environment map, release steps and runbook written from what has worked |
