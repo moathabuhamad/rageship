@@ -49,7 +49,7 @@ Keep the plan to a few lines. Name the screens, the forms behind them, every act
 
 Settle each question once and move on. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole. When the creator wants several people to use it and each does something different, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
 
-Never sit waiting for a check. Give anything slower than ten seconds a time limit and its own background command, and write the next piece while it runs. Speed up the clock instead of living through a real ten minutes. Where that's impossible, try each kind of step once on the shortest example. After a failure, rerun only what failed. Run everything once after the last edit and read the results before you reply.
+Never sit waiting for a check. Give anything slower than ten seconds a time limit and its own background command, and write the next piece while it runs. Speed up the clock instead of living through a real ten minutes. Where that's impossible, try each kind of step once on the shortest example. When this machine can't show something, such as real sound or a real phone, list it as unchecked instead of building a way to test it. After a failure, rerun only what failed. Run everything once after the last edit and read the results before you reply.
 
 ### 4. Use it, then try to break it
 
