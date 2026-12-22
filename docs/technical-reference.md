@@ -380,7 +380,7 @@ One agent can handle these together. Load the relevant playbook at its trigger. 
 
 | Expert | When | Baseline in its playbook | What research adds to its folder |
 | --- | --- | --- | --- |
-| Solution architecture | When a team, customers or another business relies on the product | Ten questions to settle, from joining and authority to continuity and growth | What established products in this field share, sorted into essential, worth offering and set aside |
+| Solution architecture | When a team, customers or another business relies on the product | Eight questions to settle, from authority to obligations | What established products in this field share, sorted into essential, worth offering and set aside |
 | Security | Real sign-in, or real information a second device can reach | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
 | Performance | Something feels slow, or a list will reach thousands | Measure before and after, under the same conditions | Targets from the constraints, the platform's own measurement tools, its known costly patterns |
 | Software architecture | It saves work or is shared | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register for independently changing parts or external consumers |
@@ -516,7 +516,7 @@ Distinguish product automation from repeatable engineering checks. A small test 
 
 ### Fixed outcomes
 
-Apply the ten outcomes wherever the relevant boundary exists. Record the reason when setting aside a significant risk.
+Apply the eight outcomes wherever the relevant boundary exists. Record the reason when setting aside a significant risk.
 
 | Outcome | What must be true |
 | --- | --- |
@@ -526,10 +526,8 @@ Apply the ten outcomes wherever the relevant boundary exists. Record the reason 
 | Accountability | Where a decision could be questioned later, the product records who did what, when and on which version. The record can't be altered through the product. |
 | Shared state | One authoritative source. A scarce thing is claimed atomically, tested by racing two actors. |
 | Outside effects | Anything that moves money, sends a message or calls a provider is verified at its source and safe to repeat. |
-| Bounded work | Caps on what one request, participant or job can consume. |
 | Recovery | Backup, rehearsed restore, stated tolerance for loss and downtime. |
-| Supply chain | Dependencies pinned, audited and few. |
-| Reproducibility | A clean machine can build, test and start the product from recorded steps. |
+| Reproducibility | A clean machine can build, test and start the product from recorded steps, with dependencies pinned and few. |
 
 Two agents can choose different tools for the same idea. Check the decision records to see why. Without a built-in stack, research quality matters. Offline records distinguish what the project already establishes from what the agent recalls.
 

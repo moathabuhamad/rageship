@@ -6,7 +6,7 @@ Start with what people will receive, how they open it and what they must be able
 
 Compare the simplest delivery that could keep the most important promise with the strongest alternative. Consider the device, input, offline use, who shares the data, quality and what the creator can open without setup. Rule out anything that breaks a requirement before weighing convenience. A browser needs a product reason, just like an installed app.
 
-A double-click or a link should be enough to open it. A message telling them to install something is a failed start. If you don't know their computer, pick something that opens on any. If it truly needs another program, bring that along.
+A double-click or a link should be enough to open it. A message telling them to install something is a failed start. If you don't know their computer, pick something that opens on any. Something for a phone has to work in the hand, where they'll use it. Prefer the kind that needs no store, unless they named one or it needs something only an installed app can do. If it truly needs another program, bring that along.
 
 ## Build one version
 
@@ -15,8 +15,9 @@ Take the first row that fits. When you can't tell, take the earlier one, say wha
 | Situation | First version |
 | --- | --- |
 | One person, or people sharing one computer | The whole job, saved on that computer |
-| People in several places, and the creator can already receive what they send | The creator's part, in the examples and in their own space. They record what reaches them by email, phone or paper, marked as recorded by them. Add another person's part to the examples, with sample people to switch between, when the creator said that person would use it. Everyone else joins at launch |
+| People in several places, and the creator can already receive what they send | The creator's part, in the examples and in their own space. They record what reaches them by email, phone or paper, marked as recorded by them. Add another person's part to the examples, with sample people to switch between, when the creator said that person would use it. Everyone else joins at launch. If everyone does the same thing, build that one part and put other people's entries in the examples |
 | The idea can't be judged unless several people act on the same thing at once | One shared version, tried in two windows. It's also the one the creator opens |
+| People only read or look at it, such as a public page | Every page, opened on the creator's computer. Use only facts they gave or you confirmed, and mark each missing one where it belongs. Keep what changes often, such as opening hours, in one place and show them how to change it |
 
 Wire one real action through that way in before building anything else. Never build a second version, store or service beside it for developers or for launch. Leave one place where launch can swap in shared records or sign-in, and write down what changes there.
 
@@ -28,7 +29,7 @@ The second one needs all of these.
 
 - **A short start.** Ask for what every later entry needs, such as prices. Show the rules you guessed as filled-in answers they can change. That same page is the settings afterwards. Then point to the first thing to add. No passwords. When it matters who did what, ask for a name as they save and remember it. Say that's on trust. Keep a list of people only when different people do different steps.
 - **It stays.** Everything is there after closing, reopening, a sudden stop and starting it twice.
-- **A copy.** One button saves a copy to keep elsewhere. Another brings it back. Remind them when the last one is old.
+- **A copy.** One button saves a copy to keep elsewhere. Another brings it back, after showing its date and saving what's there now. Remind them when the last one is old.
 - **Mistakes.** They can correct an entry and erase a person for good.
 - **Only here.** No other device can open it. Say what goes wrong if two computers each keep their own.
 

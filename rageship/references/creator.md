@@ -23,7 +23,7 @@ When the creator is upset, name the specific mismatch, protect the last good ver
 
 - Open the actual private flow. Give them a task they recognize and room to try it. If they get stuck, find where their expectation and the product parted ways. Use short, stable labels for comparable options. Keep the same data, viewport, lighting or route. Match audio levels. Provide keyboard and text alternatives. Keep originals available.
 - A bare “B” answers the active question. If unclear, preview only. Dismissing a comparison keeps the existing choice. For “B with A's wheels”, create a new revision. Verify the changed detail and everything they asked to preserve.
-- Match selection to the exact revision. If it changed, show it again. On Keep, save a recoverable checkpoint. For “undo that”, reverse only the intended edit. Quiet pauses narration. Stop halts work. Preview undo never rolls back a live service.
+- Match selection to the exact revision. If it changed, show it again. On Keep, save a recoverable checkpoint. For “undo that”, reverse only the intended edit. Quiet pauses narration. Stop halts work. Undoing a version never rolls back a live service or the creator's real entries.
 - Report progress at meaningful moments in their terms. “Try booking Saturday twice. The second booking now shows that the class is full. Nobody has received an email.” Share internals when asked. Never imply an unavailable link, control or preview exists.
 
 ## When they show you

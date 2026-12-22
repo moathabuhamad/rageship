@@ -8,13 +8,13 @@ Skip this for a toy that saves nothing. For a personal product, list only the ac
 
 Write one row for each action that changes something, as a table at the top of one test file. Include the quiet ones, such as undo, cancel, edit, settings and import. If a row serves nothing the creator asked for and no promise needs it, leave that action out of the product.
 
-For each row, settle who may do it and every number in its rule. Then settle what happens in these situations. Most answers are the same for every row, because every change has one way in. Write those once at the top, and in each row only what differs.
+For each row, settle who may do it and every number in its rule. Then settle what happens in these situations. Most answers are the same for every row, because every change has one way in. Write those once at the top, and in each row only what differs. When everything is saved on the one computer it runs on, no answer can get lost, so skip the two “sent” situations.
 
 - **Old screen.** They opened it, someone did something else to the same thing, then they saved.
 - **Sent twice.** The answer got lost, so they sent it again.
 - **Sent corrected.** The answer got lost, and they changed something before sending again.
 - **Damaged.** One field is missing, the wrong kind or far too big.
-- **Changed later.** Something behind it changed afterwards, such as a price, a date or one more person. What was worked out from it is worked out again, or says it's out of date.
+- **Changed later.** Something behind it changed afterwards, such as a price, a date or one more person. What was worked out from it is worked out again, or says it's out of date. A new price or rule in the settings leaves alone what was already agreed or paid.
 - **Taken back late.** Something else happened before it was undone. Nobody drops out of the record because of it.
 
 Under the table, list what the product tells people as fact, such as a yes, a warning or a total. Give each a case where it should appear and a close one where it shouldn't.

@@ -49,7 +49,7 @@ Never sit waiting for a check. Give anything slower than ten seconds a time limi
 
 ### 4. Use it, then try to break it
 
-Reread their message. Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. Then make the slips an ordinary day brings.
+Reread their message. Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. For a game, play whole rounds, first as a beginner and then as someone good, and change whatever is unfair, dull or slow to restart. For anything else, make the slips an ordinary day brings.
 
 - Look someone up with the name spelled wrong.
 - Mark the wrong one done, close the product, come back and put it right.
@@ -59,16 +59,16 @@ Reread their message. Then do the whole job on the finished product as the perso
 
 Fix whatever stops or slows the job. Suggest new extras in the reply instead of adding them now.
 
-If others will rely on it, walk a bad day too, as each kind of person, including one who should be refused. Then open [code review](references/experts/code-review.md) and go through it once. Before the creator sees it, fix what could harm someone or make the next change risky. Then stop.
+If others will rely on it, walk a bad day too, as each kind of person, including one who should be refused. Whoever it's for, open [code review](references/experts/code-review.md) and go through it once. It has a shorter pass for a small personal product. Before the creator sees it, fix what could harm someone or make the next change risky. Then stop.
 
 ### 5. Show it
 
-Open [workspace](references/workspace.md) and write the README and the short notes. If you opened choices, make its page from the finished product. Then reply in under about 300 words, in this order.
+Open [workspace](references/workspace.md) and write the README and the short notes, before the review's clean start. If you opened choices, make its page from the finished product. Then reply in under about 300 words, in this order.
 
 1. What they have and the one thing to open.
 2. Two things to try, one sentence each, with what they'll see.
 3. How to start with their own information, and what they can rely on it for today.
-4. What that takes, such as one computer with a password and a weekly copy. If the device they named can't open it yet, give the steps to get it there, what that costs and who could then see it. Say what isn't safe to do with it yet.
+4. What that takes, such as one computer with a password and a weekly copy. If the device they named can't open it yet, say what getting it there takes and costs, who could then see it and what you'd check together first. Say what isn't safe to do with it yet.
 5. The rules you guessed that would cost most if wrong, three at most, each with a short example. Then name one or two useful features they didn't mention and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
 6. What's pretend or unchecked, once.
 7. One question, the one whose answer would change the product most. Say what each answer leads to.
@@ -77,7 +77,7 @@ Leave out a line that doesn't apply. Claim only what you saw happen. Leave out t
 
 ## Always
 
-- Keep the last good copy of valuable work. Show success only once a save is confirmed.
+- Keep the last good copy of valuable work. Test on examples or a copy, never on the creator's own entries. Show success only once a save is confirmed.
 - Missing evidence stays unchecked. Say when you reviewed your own work.
 - Separate a preference, a misread goal and a defect. After two failed fixes, test what both assumed before editing again.
 - Verify authority before spending, outside messages or transfers, tracking, access changes or destructive actions.
@@ -88,6 +88,7 @@ Leave out a line that doesn't apply. Claim only what you saw happen. Leave out t
 | When | Open |
 | --- | --- |
 | Words, feedback or a correction that could mean different things | [interpretation](references/interpretation.md) |
+| Asking to see alternatives, or accepting your offer to show some | [choices](references/choices.md) |
 | Comparing or undoing versions, voice, sketches, photos, recordings or rageprompt phrases | [creator](references/creator.md) |
 | A field you don't know, or something that will run unattended | [discovery](references/discovery.md) |
 | A tool or device is missing, or the first Keep | [foundations](references/foundations.md) |
@@ -97,6 +98,6 @@ Leave out a line that doesn't apply. Claim only what you saw happen. Leave out t
 | Real sign-in, or real information about other people that a second device can reach | [security](references/experts/security.md) |
 | Something feels slow, or a list will reach thousands | [performance](references/experts/performance.md) |
 | A second failed fix, a defect that came back, or an incident | [repair](references/repair.md) |
-| It will go online, reach another device or send anything | [release](references/release.md), then [operations](references/experts/operations.md) |
+| It's about to go online, reach another device or send anything | [release](references/release.md), then [operations](references/experts/operations.md) |
 | Looking after a product that's already live | [operations](references/experts/operations.md) |
 | Transfer to a team | [handoff](references/handoff.md) |
