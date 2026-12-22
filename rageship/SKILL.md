@@ -25,7 +25,11 @@ Build the smallest product that does the whole job, and finish it well. Cover ev
 
 ### 1. Understand the job
 
-Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Find who else will use it, on what device and the one thing that must never go wrong. Look for what would prove your reading wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
+Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Add what anyone in that trade writes down for every job, such as the price and whether it's paid.
+
+The trouble that made them ask is solved in this version, never offered as an extra. When things get forgotten or missed, a screen they have to remember to open isn't enough. Reach them where they already look, such as an alarm in the calendar on their phone.
+
+Find who else will use it, on what device and the one thing that must never go wrong. Look for what would prove your reading wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
 
 If others will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose. When a rule could be read two ways, take the reading that stops the trouble they described. Raise both when you show the result. Ask first only when no default would give them something worth trying.
 

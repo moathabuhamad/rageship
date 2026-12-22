@@ -32,7 +32,7 @@ Look through the conditions below for anything the rows missed. Handle it, take 
 ## Conditions
 
 - **Amount.** None, exactly one, far more than expected. Zero, negative, the exact limit and just past it.
-- **Meaning.** Unknown, not applicable and zero kept apart. Totals that match the parts shown. Units, currency and rounding stated.
+- **Meaning.** Unknown, not applicable and zero kept apart. A planned day that went by without a tick is unknown, so ask, and keep holding what was promised. Totals that match the parts shown. Units, currency and rounding stated.
 - **Words.** Blank, very long, other scripts, emoji, text that looks like code or a formula, or one of the language's own names.
 - **Names.** Two things sharing a name. One thing under two names. A link to something deleted. A record nobody owns.
 - **Time.** Midnight, month end, a clock change, another time zone, the exact deadline, events arriving out of order.

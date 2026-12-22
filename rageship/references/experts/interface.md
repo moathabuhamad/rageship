@@ -19,8 +19,9 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - Show the number people decide on. One total that mixes different kinds misleads.
 - When something already sent out changes, show what changed on the new one.
 - Make each list for the moment it's used. A morning list covers everything due that day.
+- In a new entry, never fill a box with a guess as if they'd typed it. Offer what was used last time as a button.
 - If the product asks for a detail, it uses it. A tick or an “all clear” never hides something they typed.
-- Searching for a person or thing forgives a small misspelling.
+- Searching for a person or thing forgives a small misspelling. An exact match, such as a whole number, always comes first.
 - Say only what happened. A finish message counts what was done, not what was planned.
 - Design for the thirtieth time as well as the first. Let people skip what they already know and change the pace.
 - When people make or choose something with it, what it makes matters most. Make that convincing before anything else, start them from several finished examples and offer the range an ordinary session needs.
