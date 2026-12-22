@@ -1,9 +1,9 @@
 # Project route
 
-Read this first. It routes and stores nothing else. Keep it under 80 lines.
+Keep only routes that exist. Use exact relative paths. Keep current status in its own record. Stay under 80 lines.
 
-- The product in three lines: what it is, who it is for, what stage it has reached
-- Current state and environment limits in `state/now.md` when present
+- What the product is and who uses it
+- Current work, environment limits and open decisions in `state/now.md`
 
 | To do this | Open | Then read |
 | --- | --- | --- |
@@ -11,12 +11,10 @@ Read this first. It routes and stores nothing else. Keep it under 80 lines.
 | Find a familiar feature and its check | `product/` | Feature map in `brief.md` or the index it points to |
 | Build or review one aspect | `aspects/<aspect>/` | its `CONTEXT.md`, then only what its Inputs name |
 | See why something was chosen | `decisions/` | the decision the aspect map points to |
-| Pick up, check or integrate a piece of work | `work/<unit>/` | its `CONTEXT.md` and `output/report.md` |
+| Pick up or integrate an assignment | `work/<unit>/` | its `CONTEXT.md`, then the report if returned |
 | Judge a candidate as a user would (verification only) | `scenarios/` | its `CONTEXT.md`, then `scenarios.md` |
 | Resume, try or restore a version | `state/` | `now.md`, then applicable results in `checks.md` for verification |
 | See what could go wrong or was left undone | `state/` | `risks.md` |
 | Run, release or recover the live product | `aspects/operations/` | its `CONTEXT.md`, then `release.md` or `runbook.md` |
 
-- Aspects on the map, standing ones first
-- Work units not yet integrated, each marked ready or blocked
-- Open questions: count of `OPEN:` markers and where the important ones are
+Point directly to active contracts and unresolved `OPEN:` decisions. Omit unused rows.

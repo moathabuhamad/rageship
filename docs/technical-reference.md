@@ -1,6 +1,6 @@
 # Technical reference
 
-RageShip 0.20.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
+RageShip 0.21.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
 
 For the reasoning behind the design, read [How RageShip works](how-rageship-works.md). For the instructions themselves, read [`SKILL.md`](../rageship/SKILL.md).
 
@@ -68,14 +68,18 @@ When the host activates RageShip, it loads [`SKILL.md`](../rageship/SKILL.md). T
 | Clear, reversible edit within known rules | Direct change and focused check. No full discovery or review cycle |
 | Ambiguity, creative direction, new feedback or conflicting evidence | `interpretation.md` |
 | First use in a project, or the environment changed | `foundations.md` |
-| Set up, reconcile or save records, resume substantial work | `workspace.md` with the project route, current state and relevant contracts |
-| Advice, a choice between options, an undo, spoken input | `creator.md` |
-| New product, substantial feature, or a changed rule, audience, platform or risk | `discovery.md`, `aspects.md`, `practice.md` |
+| Continuing or maintained work, reconciliation, resume or Keep | `workspace.md` with the project route, current state and relevant contracts |
+| Comparison, a creator decision, undo or spoken input | `creator.md` |
+| New product, substantial feature, changed workflow, audience or automation | `discovery.md` |
+| Before starting a product, choosing technology, changing platform or making a consequential engineering decision | `practice.md` |
+| Multiple specialties or a change in exposure | `aspects.md` |
 | Work handed to separate workers | `delegation.md`. Each worker reads one expert playbook and one project folder |
-| Building a unit | `experts/architecture.md` and `experts/code-design.md`, plus `experts/interface.md` for what people use |
+| Saved work, imports, shared state or boundaries between components | `experts/architecture.md` |
+| Substantial implementation or safeguards in code | `experts/code-design.md` |
+| Designing or reviewing interactions and presentation | `experts/interface.md` |
 | Trust, access, data or abuse | `experts/security.md` |
-| Responsiveness, capacity or cost | `experts/performance.md` |
-| Planning checks or judging a candidate | `experts/verification.md` and affected aspect guides |
+| Timing, growing collections, capacity or cost | `experts/performance.md` |
+| Substantial work, saved data, order-sensitive actions or candidate review | `experts/verification.md` and affected aspect guides |
 | Launch, hosting or a live product | `experts/operations.md` |
 | Classifying exposure or considering release | `release.md` |
 | Recurring or consequential defect, two failed fixes or breakage for users | `repair.md` |
@@ -83,9 +87,17 @@ When the host activates RageShip, it loads [`SKILL.md`](../rageship/SKILL.md). T
 
 A change to who can buy the last print calls for fresh domain work. A color change to the buy button usually needs only a visual check and a checkout replay. Data loss, access changes and workflow changes always deserve the relevant deeper checks, even on a private laptop.
 
+### Choosing the first preview
+
+Ask which observation could most change the next decision. Build enough of the real task to get that observation. If a buyer needs to compare sizes, show a representative item and let them choose. If the risk is selling the last one twice, exercise two buyers against the same stock. A scripted checkout could demonstrate the layout but would leave that risk unresolved.
+
+Protect data, authority and costly delivery decisions first. Keep disposable experiments isolated and identify the assumptions they tested. Retain the requested scope and continue building after the preview. Record the revision the creator saw when their feedback affects later work.
+
+Separate the technical result, the creator's reaction and any practical outcome. A faster checkout might still generate just as many calls about pickup. Use an existing baseline or observe the same task before and after if that would help. Adding analytics requires a reason and authority. A personal project can succeed on the creator's own terms.
+
 ### From a promise to a failure test
 
-Before designing a new build, the agent should check the relevant playbooks and primary sources. Record a rule that matters to the product, where it came from and any exception. For the biggest risk, write a short guide to the chosen approach and how it could fail. Reuse up-to-date project sources when they apply. If the agent can't access a source, flag the assumption for review.
+Before designing a new build, the agent should check the relevant playbooks and primary sources. Record a rule that matters to the product, where it came from and any exception. For a consequential risk, write a short guide to the safeguard and how it could fail. Reuse up-to-date project sources when they apply. If the agent can't access a source, flag the assumption for review.
 
 “I want to finish this tomorrow.” To check that promise, start with a drawing you can recognize after a restart.
 
@@ -127,16 +139,16 @@ flowchart TD
     Q -->|New work, correction or mix| I["Identify outcome, scope and preservation"]
     Q -->|Repeated failure| RP["Reproduce and reassess the cause"] --> I
     I <-->|Refine interpretations| D["Check relevant practice and exceptions"]
-    I --> K["Update affected product and domain records"]
-    K --> A["Map expertise and choose techniques"]
-    A --> V["Prepare observable checks and separate judging cases"]
-    V --> W["Issue scoped contracts and build privately"]
+    I --> V["Choose what to try and define checks"]
+    V --> W["Protect critical boundaries and build privately"]
     W -->|Challenge or stale inputs| I
-    W -->|Returned| C["Review, integrate and replay scenarios"]
+    W --> C["Exercise the working path and preserved behavior"]
     C -->|New evidence| I
     C --> P["Show the result and explain gaps"]
     SE --> P
+    P -->|More requested work| V
     P -->|Feedback| R
+    P -->|Scope covered| Done["Verify integrated result and report gaps"]
     Q -->|Publish request| G["Check actual candidate and release tier"]
     G -->|Checks and required approvals complete| L["Publish and verify live"]
     G -->|Unresolved risk| H["Hold affected operation"]
@@ -161,7 +173,7 @@ If a business decision remains, keep the conversation on that choice. For exampl
 | An older camera change returns | [Work contract](../rageship/assets/workspace/work/_unit/CONTEXT.md) and [checks](../rageship/assets/workspace/state/checks.md) | Compare revisions and affected IDs. Hold stale work, preserve unrelated changes and issue updated inputs. |
 | The new candidate is ready | Technical results and a matched preview | Replay the same steering input, check timing, speed and horizon stability. Ask the creator to judge the weight. |
 
-Store a short sanitized phrase, scope and basis for meaningful corrections. A preference is provisional until explicitly stated or clearly isolated by a choice. Keep saves a version without endorsing every attribute. A later correction supersedes the earlier reading only within its scope.
+Store a short sanitized phrase, scope and basis for meaningful corrections. Pair a helpful professional term with the phrase in the brief or feature map. Record what a rejection rules out only when the evidence isolates that attribute. A preference is provisional until explicitly stated or clearly isolated by a choice. Keep saves a version without endorsing every attribute. A later correction supersedes the earlier reading only within its scope.
 
 Follow the changed IDs through guides, decisions, assignments, judging cases and checks. Look for implicit dependencies too. Retain prior results with their revisions. Retire a case only for a justified change of goal or rule. Recheck affected behavior on the new candidate. Cite sources without copying private records, transcripts or credentials.
 
@@ -194,7 +206,7 @@ The installed folder holds the reusable instructions. Each project keeps its res
 │       └── findings.md    what was found wrong, open and closed
 ├── decisions/             numbered choices that are costly to reverse
 ├── work/
-│   └── <NNN-outcome>/     one folder per piece of work
+│   └── <NNN-outcome>/     one folder per assignment
 │       ├── CONTEXT.md     the work contract: Inputs, Process, Outputs
 │       └── output/report.md   results by ID, gaps, challenges
 └── state/
@@ -203,28 +215,28 @@ The installed folder holds the reusable instructions. Each project keeps its res
     └── risks.md           what could go wrong and what was knowingly left undone
 ```
 
-When permitted, the coordinator adds one pointer block to the applicable project instructions, preserving unrelated guidance.
+For continuing projects, when permitted, the coordinator adds one pointer block to the applicable project instructions, preserving unrelated guidance.
 
 ### Standard records
 
-Create each record when there's something to put in it. A small edit needs no new records. A small local project can keep minor concerns in the same file, with separate judging cases and a brief sourced guide for the main risk. Give each dedicated aspect or work folder a contract. Shared products use the full structure as the need arises.
+A reversible solo experiment can stay in session. A clear edit needs only updates to durable facts it changes. For continuing work, start with the route, brief and current state. Reuse existing records and IDs. No conversion is needed. Add the remaining records at their triggers below. Apply these triggers to the affected work, including valuable data on a personal device.
 
 | A team would call it | Record | Created | Kept by |
 | --- | --- | --- | --- |
 | Entry point for agents | `.rageship/CONTEXT.md` | First writable checkpoint | Coordinator |
 | Product brief | `product/brief.md` | First writable checkpoint | Coordinator |
 | Current state | `state/now.md` | First writable checkpoint | Coordinator |
-| Requirements and obligations | `product/domain.md` | Discovery | Coordinator |
-| Acceptance scenarios | `scenarios/` | Before the first build | Verification |
-| Aspect map | `aspects/CONTEXT.md` | After discovery | Coordinator |
-| Aspect contract, guide and source log | `aspects/<aspect>/` | Dedicated work or research on that aspect | That aspect's expert |
-| Architecture overview | `aspects/architecture/guide.md` | First design decisions | Architecture |
-| Interface contract register | `aspects/architecture/contracts.md` | More than one part, or an outside consumer | Architecture |
-| Coding and contribution rules | `aspects/code-design/guide.md` | When the technology is chosen | Code design |
-| Security requirements and threat list | `aspects/security/guide.md` | When the technology is chosen | Security |
-| Test strategy and definition of done | `aspects/verification/strategy.md` | Before the first build | Verification |
+| Requirements and obligations | `product/domain.md` | Lasting workflow rule | Coordinator |
+| Acceptance scenarios | `scenarios/` | Before shared or consequential work or separate judging | Verification |
+| Aspect map | `aspects/CONTEXT.md` | Coordinated or shared work | Coordinator |
+| Aspect contract, guide and source log | `aspects/<aspect>/` | Dedicated work or consequential risk | That aspect's expert |
+| Architecture overview | `aspects/architecture/guide.md` | Consequential design boundary | Architecture |
+| Interface contract register | `aspects/architecture/contracts.md` | Independently changing parts or an outside consumer | Architecture |
+| Coding and contribution rules | `aspects/code-design/guide.md` | Dedicated work on project conventions | Code design |
+| Security requirements and threat list | `aspects/security/guide.md` | Technology chosen for a trust boundary | Security |
+| Test strategy and definition of done | `aspects/verification/strategy.md` | Before shared or consequential work | Verification |
 | Decision log | `decisions/` | Each choice that is costly to reverse | Coordinator |
-| Task and its result | `work/NNN-outcome/` | Contract before work, report on return | Coordinator, then the worker |
+| Task and its result | `work/NNN-outcome/` | Contract before dispatch, report on return | Coordinator, then the worker |
 | Test results | `state/checks.md` | First candidate | Verification |
 | Review findings | `aspects/<aspect>/findings.md` | First finding | That aspect's expert |
 | Risk register and deferred work | `state/risks.md` | First known risk | Coordinator |
@@ -235,7 +247,7 @@ Create each record when there's something to put in it. A small edit needs no ne
 | README and setup guide | `README.md` in the project root | First kept version | Coordinator |
 | Handoff index | `HANDOFF.md` in the project root | On transfer | Coordinator |
 
-To pick up a project, start with the route and handoff index. If a check couldn't run or a preview used simulated data, record that limitation next to the result or list it as an open risk. There's no separate onboarding checklist or log of process deviations.
+To pick up a project, start with its route and current state. Use the handoff index if present. If a check couldn't run or a preview used simulated data, record that limitation next to the result or list it as an open risk. There's no separate onboarding checklist or log of process deviations.
 
 ### Finding a feature again
 
@@ -250,13 +262,14 @@ Reuse project automation. If setup is expensive to repeat, keep a small driver w
 
 ### Contracts
 
-Every aspect folder and work folder has a `CONTEXT.md` with the same three parts.
+Each dedicated aspect and assignment has a `CONTEXT.md`. Use existing acceptance criteria or review steps as the check in older contracts.
 
 | Part | Form | Purpose |
 | --- | --- | --- |
-| Inputs | Table: Source, Location, Scope, Why | Names each file to read and the IDs or section within it. Nothing else is loaded. |
+| Inputs | Table: Source, Location, Scope, Why | Separate the working files from reference material. Name exact relative paths and the relevant sections or IDs. |
 | Process | Numbered steps | What to do. A work contract also lists owned paths, permitted tools and stop conditions. |
 | Outputs | Table: Artifact, Location, Format | Where results go. Nothing is written anywhere else. |
+| Check | Verifier, action and expected effect | What permits dependent work to proceed. Keep results in the existing report or checks. |
 
 ### Layers and the read rule
 
@@ -267,6 +280,8 @@ Every aspect folder and work folder has a `CONTEXT.md` with the same three parts
 | 2 | The `CONTEXT.md` of an aspect or work folder | What do I read, do and write | For the task in hand |
 | 3 | `product/`, an aspect's `guide.md`, `decisions/` | What rules apply | Only what the contract's Inputs name |
 | 4 | `work/*/output/`, `state/`, the product itself | What am I working with | Only what the contract's Inputs name |
+
+Test a changed route without relying on chat history. Starting at the pointer, follow the route to the current task. Check that the named files exist, the public replay works and the remaining work is clear. Fix a stale path where it is defined. Keep changing status in the record it describes.
 
 Read only the inputs the contract names. A reviewer judging the product from outside uses the scenario contract, safe sample data and the entry point. Give the builder the observed failure and the criteria it violated. Keep the judging cases private.
 
@@ -279,20 +294,20 @@ Read only the inputs the contract names. A reviewer judging the product from out
 | Record dependencies | Work references decisions and aspect guides. Both trace to scoped product outcomes and rules. |
 | Files stay small | A `CONTEXT.md` stays under 80 lines, any other record under 200. Larger files are split by topic. |
 | Read the current file | A person or another agent may have changed it since the last session. |
-| Handoff through folders | One unit's `output/report.md` is the next unit's input and the reviewer's evidence. Findings go to the aspect's `findings.md`. |
+| Handoff through folders | A worker’s `output/report.md` supplies evidence for the reviewer and relevant inputs for dependent work. Findings go to the aspect's `findings.md`. |
 | Builders stop at returned | A work unit's status runs planned, ready, in progress, returned, checked, integrated. The builder stops at returned. Verification moves the unit forward. |
 | Scenarios are held back | `scenarios/` never appears in a builder's Inputs. Verification judges the running candidate. Actual isolation depends on the host. |
 | One unit at a time | An agent holds one work folder and records its result before opening the next. |
-| Write before you work | The contract and its status are saved before the work starts, so the next session can reconcile interrupted work. |
-| Unknowns are marked in place | `OPEN:` plus the question and who can answer it. The route carries the count. A release waits on any it depends on. |
+| Write before you work | The coordinator saves the contract and status before dispatch, so the next session can reconcile interrupted work. |
+| Unknowns are marked in place | `OPEN:` plus the question and who can answer it. The route points to unresolved decisions. A release waits on any it depends on. |
 | Reconcile after change | The coordinator identifies affected records, pauses dependent work and rechecks the combined result. |
-| Depth follows exposure | A simple edit can skip new records. A toy can use compact sections. |
+| Depth follows exposure | A simple edit can skip new records. Local data loss still deserves full checks. |
 
 Exclude credentials, customer data, raw chat and unsanitized output. A past approval in the notes cannot authorize another release. If the project already has equivalent documents, the route points to those.
 
 ### How the coordinator chooses expertise
 
-Start with the standing responsibilities. Use the aspect map to identify any others the product needs.
+Consider the standing responsibilities while following the task. Use an aspect map for shared or coordinated work.
 
 1. Derive responsibilities from outcomes and exceptions. Consider perception, motion, sound, trust, money, identity, shared state, devices, access, regulation and recovery where relevant. Add a specialty when it changes a decision or covers a distinct risk.
 2. For each consequential aspect, create a folder, research current practice in primary sources, log those sources in `sources.md` and write `guide.md`.
@@ -303,13 +318,13 @@ For instance, a game may need a specialist in motion and a store may need one in
 
 ### Standing experts
 
-Every project covers the first five areas. One agent can work through them in turn. Each playbook sets a baseline, specifies the research to do and describes how to review the result. The project folder holds the findings for that product.
+Every project covers the first five areas. One agent can handle them together. Load the relevant playbook at the trigger above. Routine responsibilities can share a short record. Reserve dedicated guides for consequential risks and specialist work.
 
 | Expert | On the map | Baseline in its playbook | What research adds to its folder |
 | --- | --- | --- | --- |
 | Security | Always | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
 | Performance | Always | Measure before and after, under the same conditions | Targets from the constraints, the platform's own measurement tools, its known costly patterns |
-| Architecture | Always | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register when there is more than one part |
+| Architecture | Always | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register for independently changing parts or external consumers |
 | Low-level design and code quality | Always | One reason to change per unit, each rule in one place, explicit interfaces, clean tools | The language's and framework's style guide, formatter, linter, idioms and layout |
 | Verification | Always | Predefined criteria, separate verification, real failure detection and creator judgment of taste | How this technology is tested, written as the test strategy and the definition of done |
 | Interface | When people see or touch the product | Hierarchy, contrast, focused controls, failure and retry | The platform's interface conventions and the accessibility standard that applies |
@@ -325,7 +340,7 @@ The [design sources](sources.md#quality-and-release) informed these choices. Mar
 | --- | --- | --- |
 | StrongDM's held-back scenarios | Verification writes user journeys before building. Builders receive outcomes and constraints. A judge replays the journeys from the real entry point. | A solo session shares context. Even separate agents can read shared files unless access is restricted. |
 | OpenAI's short project map | `.rageship/CONTEXT.md` routes to small scoped contracts. | The agent must follow the route and read the current files. |
-| Anthropic's progress files | Record work before starting. On resume compare files, current state and a known path through the accepted version. | Results can drift. Markdown cannot attest that a command ran. |
+| Anthropic's progress files | Save state for continuing work. On resume compare files, current state and a known path through the accepted version. | Results can drift. Markdown cannot attest that a command ran. |
 | One unit per worker, explicit blockers and a return step | Each contract names the base, dependencies, inputs and outputs. A builder returns work for verification. | No scheduler, access control or queue is installed. |
 | Service stand-ins | Reproduce documented behavior with safe synthetic data and mark it simulated. | A live operation needs its own evidence. |
 
@@ -416,16 +431,29 @@ Record the decision and the options you ruled out. Guide the creator through sig
 
 ## How technology gets chosen
 
-The agent follows [`practice.md`](../rageship/references/practice.md) for each aspect. It starts without a default or fallback stack.
+The agent follows [`practice.md`](../rageship/references/practice.md) before creating a project or changing a technical choice. Start with what the creator will receive and how people will use it. If that distinction matters and the project gives no answer, ask how someone will open it. Keep working choices unless evidence shows a gap.
+
+| What the creator wants | What to build and check privately |
+| --- | --- |
+| Friends join the same game in Roblox | An editable place. Try joining with two clients in [Studio’s multiplayer test](https://create.roblox.com/docs/studio/testing-modes) and check what each player sees. |
+| An Unreal Engine project they can edit and a game they can install | Open the project in the editor and try the scene. Separately, [package the game](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project) and launch it on the target machine. |
+| Guests play immediately from a link on their phones | Try the game in the intended mobile browsers with touch controls, starting from the link. |
+| An existing batch job can process a file overnight | Run the command from the job with sample input. Check the output and how the job detects a failure. |
+
+These are examples. A reference to a game's lighting leaves the platform open. Local tools affect which claims the agent can verify. A missing editor leaves the editor check open, even if a separate visual study looks convincing.
 
 1. **Constraints.** Describe the devices, expected load and response time. Identify what people share, what must survive a restart and what happens when two people act at once. Account for private data, money, rights, distribution rules, running costs and who will maintain the product.
 2. **Research.** Check official documentation for the platforms, engines, frameworks and providers under consideration. Read applicable standards, security guidance and distribution rules. Record versions and dates. Look closely at where components interact. Continue until you can explain the preferred approach, its main alternative, the costliest mistake and how to detect it.
-3. **Choice.** Compare fit, safe defaults, maintenance, current documentation, cost and the work the creator will have to do. Check who owns the data and how to leave. Pick the smallest set of tools that meets all the needs. Exclude popularity and the agent's familiarity from the decision.
-4. **Record.** Write the guide and the [decision](../rageship/assets/workspace/decisions/000-template.md) into the project. State which constraints ruled out alternatives and what the preview can demonstrate. Carry any remaining target checks into verification.
+3. **Choice.** Rule out options that fail a requirement. Compare the remaining candidates on usability, accessibility, performance, reliability, safe defaults, maintenance, ecosystem, extensibility, cost and operational effort. Check licensing, ownership, portability, exit and the ability to diagnose and test failures. Investigate existing support before building a custom component. When several options fit equally well, prefer fewer moving parts.
+4. **Record.** Keep consequential safeguards in the guide and costly commitments in a [decision](../rageship/assets/workspace/decisions/000-template.md). State which constraints ruled out alternatives and what the preview can demonstrate. Carry any remaining target checks into verification.
 
 For a costly unresolved choice, identify the observation that would change the recommendation before running a trial. A [walk at sunset](how-rageship-works.md#where-will-you-play-it) might use a quick visual study to compare lighting. If offline play matters, try a cold launch on the target machine without a connection first. A route that cannot start offline needs a remedy or a different delivery choice. Then check controller navigation, reconnect mid-walk and measure frame timing through the densest trees. A lighting preference can stand even if that delivery route fails.
 
 Without research access the agent works from what it knows, marks each practice as provisional recall and lists what to verify later.
+
+### When automation pays off
+
+Distinguish product automation from repeatable engineering checks. A small test that starts from known data can help from the first build. For an unattended workflow, check the frequency, inputs, reliability, savings, failure handling and who can intervene. Try an uncertain step under supervision. Keep external effects simulated until authorized. RageShip itself has no scheduler.
 
 ### Fixed outcomes
 
@@ -447,7 +475,7 @@ Two agents can choose different tools for the same idea. Check the decision reco
 
 ## What depends on the host
 
-On first use the agent checks which tools it has. At the next writable checkpoint it records the check date, relevant limits and their impact in [`state/now.md`](../rageship/assets/workspace/state/now.md). It uses harmless local checks and avoids probing credentials or making a live change to discover access.
+On first use the agent checks which tools it has. For continuing work it records the check date, relevant limits and their impact in [`state/now.md`](../rageship/assets/workspace/state/now.md). It uses harmless local checks and avoids probing credentials or making a live change to discover access.
 
 | Missing | What the skill tells the agent to do |
 | --- | --- |
@@ -455,7 +483,7 @@ On first use the agent checks which tools it has. At the next writable checkpoin
 | Separate workers | Cover each responsibility in sequence. Report review as self-review. |
 | Browser or target device | Run logic and integration checks. Leave visual and device checks marked unchecked. |
 | Git | Take a recoverable private snapshot before editing. Check parent directories before initializing a repository. |
-| The needed runtime | Use an installed toolchain or guide the creator through the one install step. Never silently swap a shared product for a local simulation. |
+| Required engine, runtime or build tools | Try compatible tools or authorized setup. Continue on the intended project, describe what still needs to run and leave build and launch steps. |
 | Filesystem writes | Keep the same context in memory for the session. |
 | Monitoring service | Record the gap and prepare a repeatable manual check. Never claim ongoing coverage. |
 

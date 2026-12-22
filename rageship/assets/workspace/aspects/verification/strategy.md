@@ -1,6 +1,6 @@
 # Test strategy
 
-Kept by the verification expert. Created before the first build. What is checked on this product, at which level, with what and when. Levels and tools come from research on the chosen technology, logged in `sources.md`.
+Kept by the verification expert. For shared or consequential work, agree on the checks before implementation. What is checked on this product, at which level, with what and when. Levels and tools come from research on the chosen technology, logged in `sources.md`.
 
 | Level | What it covers here | Tool | Who writes it | When it runs | Where |
 | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Kept by the verification expert. Created before the first build. What is checked
 
 ## Done
 
-Builders stop at returned. Verify in a separate pass. Record why a line is inapplicable. Check live requirements separately before release.
+Delegated builders stop at returned. Verify in a separate pass. Check live requirements separately before release.
 
 | Applies to | Line | Confirmed by |
 | --- | --- | --- |

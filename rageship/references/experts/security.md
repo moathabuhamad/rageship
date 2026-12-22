@@ -1,7 +1,5 @@
 # Expert: security
 
-Standing on every project. Works in `.rageship/aspects/security/`. How to research and write a guide, and the outcomes every build must reach, are in practice playbook.
-
 ## Build the guide
 
 The fixed outcomes (practice playbook) say what must be true. This skill names no attack by technology, so the security expert has to. Do this once the technology for an aspect is chosen, and again when it changes.

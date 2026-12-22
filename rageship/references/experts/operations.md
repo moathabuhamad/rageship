@@ -1,7 +1,5 @@
 # Expert: operations
 
-On the map from the first launch decision. Works in `.rageship/aspects/operations/`. How to research and write a guide, and the outcomes every build must reach, are in practice playbook.
-
 Keep the preview local until release is requested. Assume no host, store or channel. Prefer a target the creator already owns when it meets the requirements below.
 
 ## Build the guide

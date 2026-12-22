@@ -1,6 +1,6 @@
 # Work unit NNN: outcome in a few words
 
-The contract for one piece of work. Whoever opens this folder can do the work or check it without the chat. Keep it under 80 lines.
+One assignment, usable without chat history. Keep it under 80 lines.
 
 - Owner and base revision
 - Status: planned, ready, in progress, returned, checked, integrated or retired. The builder stops at returned
@@ -11,6 +11,8 @@ The contract for one piece of work. Whoever opens this folder can do the work or
 - May run without questions: yes or no. If no, what it waits for
 
 ## Inputs
+
+Name the current files to change separately from the reference material. Replace placeholders and omit unused rows.
 
 | Source | Location | Scope | Why |
 | --- | --- | --- | --- |
@@ -35,3 +37,7 @@ Never list `../../scenarios/` here. Exclude case details and judging notes from 
 | --- | --- | --- |
 | The change | Owned paths, on an isolated copy or branch | Code and tests named with rule and practice IDs |
 | Report | `output/report.md` | Results by ID, gaps and challenges |
+
+## Check
+
+Name the replay or command, expected effect and verifier. The coordinator checks the returned revision before dependent work proceeds.

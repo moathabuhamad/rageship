@@ -14,13 +14,11 @@ The creator gets to be loud, vague or both. The agent stays calm, figures out wh
 
 ## The promise
 
-**Your idea. The right team behind it.**
+**Start with the part you can picture.**
 
-Tell your coding agent what you're making and what you want to keep. RageShip guides the agent as it learns how people will use your software, works out what expertise it needs and builds a private version you can try. You decide what ships.
+A creator might know they want to drift around a tight corner but have no idea how the car should feel. Show them driving that corner, asking for more weight and trying it again. The speed and drift they liked should still be there.
 
-**You don't need to know what it's called. You just need to know what you want.**
-
-Pair this line with a choice the creator can make. Show two cars taking the same corner and ask which feels heavier.
+Show how the same project grows. When a friend joins the race, the agent has to work out what happens if one player loses their connection halfway through the lap. The creator can keep directing the game without managing the engineering.
 
 ### Who we're talking to
 
@@ -77,7 +75,7 @@ Present stories as examples. Keep customer quotes for real customers who agreed 
 
 ### GitHub About
 
-RageShip helps you build software in Codex or Claude Code without an engineering background. Describe your idea in your own words, try it privately and decide what ships.
+RageShip helps you build software with Codex or Claude Code, even if you’ve never written code. Start with a rough idea and try it privately while you work out what you like.
 
 Suggested [repository topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) include `agent-skills`, `codex`, `claude-code`, `ai-agents` and `product-development`.
 
@@ -105,7 +103,7 @@ A release about a change of plans could open with the print shop.
 
 ### Product introduction
 
-> You tell your coding agent you want a shop for your prints. Halfway through, you remember the art fair next Saturday. Can someone buy the last copy online while you're selling it at your table? RageShip helps your agent spot questions like that, research how to handle them and build a private version you can try. You decide what goes live. It's one skill for Codex, Claude Code and other compatible coding agents.
+> You tell your coding agent you want a shop for your prints. While you're trying the checkout, you remember the art fair next Saturday. Can someone buy the last copy online while you're selling it at your table? RageShip guides your agent as it works out how to handle both sales and checks what happens when two people try to buy that print. You decide when to open the shop.
 
 ### A short demo
 

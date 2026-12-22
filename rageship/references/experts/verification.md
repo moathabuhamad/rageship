@@ -4,19 +4,20 @@ Own the strategy, judging cases and results. Establish observable criteria befor
 
 ## Plan the checks
 
-Choose checks that could catch the likely mistake. Use current guidance for the chosen technology. Cover isolation of data, time, concurrency and outside effects where relevant. Write the [strategy and definition of done](../../assets/workspace/aspects/verification/strategy.md) at the project's scale. Identify manual checks, synthetic limits, missing coverage and the target environment.
+Choose checks that could catch the likely mistake. Start from known synthetic data, isolate runs, control time and outside effects where relevant and wait for observable readiness. Capture enough sanitized evidence to reproduce a failure. For shared or consequential work, agree on the [strategy and definition of done](../../assets/workspace/aspects/verification/strategy.md) before implementation. For a reversible trial, exercise the path and its likely failure directly.
 
-Separate three judgments.
+Keep the evidence distinct.
 
 1. Is the interpretation grounded? Challenge the rule or assumption against an applicable source, practitioner example or creator decision. A test cannot establish its own premise.
 2. Does the product work? Check observable outcomes, important failures, obligations and preserved behavior on the actual candidate.
-3. Does it feel right? Present a meaningful preview for the creator. Compare the same activity with only the disputed variable changed when practical. Record a preference only from clear evidence. Keep unresolved taste separate from technical results.
+3. Does it feel right? Present a meaningful preview for the creator. Compare the same activity with only the disputed variable changed when practical. Record a preference only from clear evidence. Skip alternatives for a clear direction.
+4. Does it help? When a practical outcome matters, compare the real task with the prior workflow. A successful demonstration alone cannot prove lasting improvement.
 
 ## Challenge what the creator relies on
 
-Replay the defining moment through the intended distribution path, input and device where possible. Record what the available preview can establish and what remains untested on the target. An easy substitute cannot satisfy an incompatible delivery requirement.
+Check the delivered artifact. Open it in the required host or install and launch a private build as intended. Replay the defining moment with the expected input on the target device. Distinguish source checks, editor previews and tested builds. Report missing evidence at each relevant step. A substitute cannot pass a target check.
 
-Write a realistic counterexample before seeing the implementation. A passing routine path alone leaves the promise unchecked. Prefer two genuinely independent actors for contention. If you have only one agent it can still open separate sessions on the same safe test data. Use the actual product surface and inspect the persisted result.
+Choose a realistic counterexample before implementation. A passing routine path alone leaves the promise unchecked. Prefer two genuinely independent actors for contention. If you have only one agent it can still open separate sessions on the same safe test data. Use the actual product surface and inspect the persisted result.
 
 - For saved work, start with recognizable content, restart the application and compare it. Open a second copy before editing the first. Try stale navigation and competing edits. Reopen to check which changes survived. Verify that pending work can be recovered after conflict, interruption or storage failure.
 - For replacement and history, make two changes, undo one, reject a damaged input and redo. Compare both content and settings. Try a successful restore in a fresh environment.
@@ -30,7 +31,7 @@ For high-consequence rules with many competing transitions, consider model check
 
 ## Make the check reusable
 
-For the highest risk, link a runnable check or precise replay from the existing project notes. Include prerequisites, how to start the right revision with isolated data, a sign it is ready, the action and the expected effect. Keep judging details out of builder inputs.
+For the highest risk, leave a runnable check or precise replay in the product or existing notes. Include prerequisites, how to start the right revision with isolated data, a sign it is ready, the action and the expected effect. Keep judging details out of builder inputs.
 
 Reuse existing product automation. When repeated setup or driving the same controls is costly, keep a small project-local helper that uses the real entry point, accepts safe inputs and reports observable results. Link it or the manual replay from the feature map. Keep private assertions separate.
 
@@ -38,7 +39,7 @@ Repeat the highest-risk check from its instructions in a clean session or isolat
 
 ## Verify the return
 
-Builders stop at returned. Prefer a verifier who did not build the change. In one session, switch explicitly from building to a separate verification pass. Use the criteria fixed before work and report self-review. This can satisfy tiers 1 and 2 where policy allows. Tier 3 live use still requires independent review and qualified human sign-off.
+Delegated builders stop at returned. Prefer a verifier who did not build the change. In one session, switch explicitly from building to a separate verification pass. Use the criteria fixed before work and report self-review. This can satisfy tiers 1 and 2 where policy allows. Tier 3 live use still requires independent review and qualified human sign-off.
 
 1. Compare the actual change and its input revisions with the current brief, decisions and rules. Look for unintended behavior, lost constraints and optional features added without authority. Challenge a mismatch before accepting.
 2. Trace each applicable objective outcome, preservation constraint, rule and practice ID to a test or replay. Name IDs in new tests or link existing checks by location and name. For manual checks record starting state, action and expected result.
@@ -47,6 +48,6 @@ Builders stop at returned. Prefer a verifier who did not build the change. In on
 
 ## Judge the result from outside
 
-Follow the scenarios contract using only the entry point, safe data and held-back stories. Prefer a separate judge without implementation context. A solo pass can replay the same cases but cannot claim blind or independent review. An unavailable entry point stays unchecked.
+For held-back scenarios follow the contract using only the entry point, safe data and held-back stories. Prefer a separate judge without implementation context. A solo pass can replay the same cases but cannot claim blind or independent review. An unavailable entry point stays unchecked.
 
-Report the candidate, satisfied count, practical gaps and what was simulated. “Nine of the eleven things a customer would try worked. Changing the delivery day lost the address, and I couldn't check a real refund.” Keep exact cases and judging notes away from builders. Return the broken behavior for repair.
+When scenarios exist, report the candidate, satisfied count, practical gaps and what was simulated. “Nine of the eleven things a customer would try worked. Changing the delivery day lost the address, and I couldn't check a real refund.” Keep exact cases and judging notes away from builders. Return the broken behavior for repair.

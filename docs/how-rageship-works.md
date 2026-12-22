@@ -1,10 +1,12 @@
 # How RageShip works
 
-You can tell your coding agent you want to sell prints online, try the shop in private and change your mind about how checkout works. You don't need an engineering background or a team to manage.
+“I want to make a little cartoon. I can't draw the ball in the right place unless I can see where it was.”
 
-RageShip gives the agent two jobs. As product lead, it learns how you work and asks about choices only you can make. As coordinator, it figures out which skills the job calls for, puts the work in order and checks that the pieces work together.
+That’s enough to start. Your agent can make a private version where you draw the ball, turn the page and see a faint copy as you draw the next frame. Play the bounce. Is the old drawing too dark? Does the ball hang in the air too long?
 
-See the [technical reference](technical-reference.md) for the file layout, load order, record formats and release tiers.
+Animators call that faint view *onion skinning*. Once you know the name, you can ask for lighter onion skinning. “Make the old drawing fainter” still works. Your agent can keep both phrases together so the next session knows which view you mean.
+
+RageShip helps your coding agent choose what to build first and keep going through the rest of your request. You can decide how it should feel while the agent handles the engineering.
 
 [Install](../README.md#install) · [Technical reference](technical-reference.md) · [Read the skill](../rageship/SKILL.md)
 
@@ -26,19 +28,23 @@ flowchart TD
     Idea["Describe an idea or a change"] --> Lead["Find the experience and what must stay"]
     Lead -->|Unfamiliar or consequential| Learn["Check real practice and exceptions"]
     Learn -->|Revise the interpretation| Lead
-    Lead -->|Ready| Team["Choose the expertise and plan the checks"]
-    Team --> Build["Build privately and integrate"]
+    Lead -->|Ready| Build["Build the part that answers the biggest question"]
     Lead -->|Clear small edit| Edit["Make the change"]
     Edit --> Check["Check what changed and what should stay"]
     Build --> Check
     Check -->|New evidence| Lead
     Check --> Preview["Try a private version and judge the feel"]
     Preview -->|Feedback| Lead
+    Preview -->|More requested work| Build
     Preview -->|Keep| Saved["Save a recoverable version"]
     Preview -->|Request a launch| Ready["Check readiness and explain the impact"]
     Saved -->|Request a launch| Ready
     Ready -->|Owner approves version, destination and audience| Live["Publish and check the live result"]
 ```
+
+If the question is how the bounce feels, you need to watch it move. A mock-up of a toolbar won't help much. If the question is whether you can safely finish tomorrow, the agent needs to try saving, closing and reopening a drawing. It should protect your work before you entrust it with anything you want to keep.
+
+A quick experiment might be worth throwing away. The agent should tell you when that's the case, what it learned and which parts still need to be built. You don't need to say “keep going” after each preview.
 
 The [entry point](../rageship/SKILL.md) also handles questions, reviews and existing previews without changing files. The creator can ask to compare versions, blend two ideas, undo a change or stop. [Creator control](../rageship/references/creator.md) keeps those choices separate from release approval.
 
@@ -54,17 +60,19 @@ The [entry point](../rageship/SKILL.md) also handles questions, reviews and exis
 
 The agent's [first guess](../rageship/references/interpretation.md) was lighting. Movement and sound might matter too. Trying one change on the same walk makes it easier to tell what you liked.
 
-Now the agent knows what “cinematic” means to you when you're playing. The trailer can still have sweeping camera moves. The agent can measure how quickly the controls respond, but only you can say whether the walk feels right.
+That tells the agent you like this light and want the view steady on foot. It still has to find out which other details make a scene feel cinematic to you. The trailer can still have sweeping camera moves. The agent can measure how quickly the controls respond, but only you can say whether the walk feels right.
 
 ### Where will you play it?
 
-Imagine starting that game from an empty folder. “I want to walk through an island at sunset and see the shadows move in the wind.” A short scene in a browser could help you judge the light. Before building the whole game, RageShip needs to know how you picture playing it.
+Imagine starting that game from an empty folder. “I want to walk through an island at sunset and see the shadows move in the wind.” Before the agent starts building, it needs to know how you picture playing it.
 
 > **You** — On the computer by my TV. I want to pick up my controller and play even when the internet’s out.
 >
 > **RageShip** — I’ll try one path through the trees. I’ll check that you can start offline, get through the menus with just the controller and turn without the view wobbling. You can tell me if the sunset feels real.
 
-That changes [how the agent compares ways to deliver the game](technical-reference.md#how-technology-gets-chosen). It needs to check how the controls, lighting and performance hold up on the computer by your TV. A browser version might work. Until someone tries it there, the preview can help you choose the light, but offline play and controller support on that machine remain open questions.
+That changes [how the agent chooses tools](technical-reference.md#how-technology-gets-chosen). It can start with one trail in the game project. You can judge the light there. To check the rest, someone needs to take the computer by your TV offline, start the game and walk the trail with your controller.
+
+“I want my friends to join me in Roblox” tells the agent where the game has to run. “I like the blocky look of Roblox” tells it something about your taste. And if you ask for a project you can edit in Unreal Engine, you should get that project. If the agent can't run the editor, it should say which checks still need the editor.
 
 ## When a fix keeps missing
 
@@ -136,11 +144,17 @@ A museum asks for "a way to find our objects." If the team follows [Collections 
 - **Specialist work.** A collections workflow specialist checks terminology and exceptions. The data specialist preserves history. The designer makes recording a move simple at the point of handoff.
 - **Integrated check.** Move a sample object from its shelf to photography and back. Search for it again. The shelf should be current and both dated moves should still be visible.
 
+### Did it help?
+
+Suppose a theatre director wants fewer messages about rehearsal changes. Try moving a scene with two actors who also appear in other scenes. Can the director find everyone affected without checking three group chats? Can the actors tell where to go? Compare it with the last time a rehearsal moved.
+
+If everyone still needs a follow-up message, the schedule may be correct and the problem still there. Try a clearer change notice first. Once the same routine works reliably and often enough to justify the effort, the agent can help automate it. Drafting a notice lets the director check it before anyone receives it. Sending messages needs permission.
+
 ## No assumed stack
 
 A racing game and a print shop have different reasons to care about timing. The game has to respond the moment a player steers. The shop has to settle two orders for the same print. Those differences shape which tools the agent chooses and where the software runs.
 
-The agent breaks the product into areas that need particular expertise, such as payments, shared inventory or real-time play. For each one it looks for current primary sources, records practices and checks, then chooses technology that fits. The guides stay in the project so another agent can see which decisions came from the creator, which came from research and which still need confirmation.
+Before writing its own solution, the agent checks what your project and established tools already handle well. For instance, can the shop's existing software reserve the last copy safely when two orders arrive together? If it can, the agent can use that and test it. If it can't, the agent needs to explain the gap before you take orders.
 
 Every project gets attention to security, performance, architecture, code quality and verification. The depth depends on the risks. For instance, the security review identifies threats specific to the chosen technology, records a defense and a test for each, and checks the candidate against that list.
 
@@ -148,21 +162,21 @@ Some requirements hold across projects. Users shouldn't be able to grant themsel
 
 ## What agents share
 
-When you come back to a project, the agent can look up what you decided in `.rageship/`. It keeps private details out of the notes and uses the folder layout to find just the files it needs.
+A quick experiment can stay in the conversation. When work needs to carry over, the agent keeps important decisions in your existing notes or in `.rageship/`. It uses only the parts of this layout the project needs and keeps private details out.
 
 | Folder in `.rageship/` | Holds |
 | --- | --- |
 | [`CONTEXT.md`](../rageship/assets/workspace/CONTEXT.md) | The route: what the product is and which folder to open for which job. |
 | [`product/`](../rageship/assets/workspace/product/domain.md) | The brief, and how the work is really done as rules with IDs. |
 | [`scenarios/`](../rageship/assets/workspace/scenarios/CONTEXT.md) | What a real person does with the product from start to finish. Written first and kept away from whoever builds, so the result is judged from outside. |
-| [`aspects/`](../rageship/assets/workspace/aspects/CONTEXT.md) | A map of what the product must get right, and one folder per aspect with its contract, practices, sources and findings. |
+| [`aspects/`](../rageship/assets/workspace/aspects/CONTEXT.md) | A map of what the product must get right, and separate guides for specialist work and consequential risks. |
 | [`decisions/`](../rageship/assets/workspace/decisions/000-template.md) | Technology and delivery choices, with the candidates that were compared. |
-| [`work/`](../rageship/assets/workspace/work/_unit/CONTEXT.md) | One folder per piece of work, with a contract going in and a report coming out. |
+| [`work/`](../rageship/assets/workspace/work/_unit/CONTEXT.md) | Assignments for other agents, with a contract going in and a report coming out. |
 | [`state/`](../rageship/assets/workspace/state/checks.md) | How to resume, and the result of every check on the current candidate. |
 
 Each aspect and work folder says what to read, what to do and where to report back. For example, a worker assigned to `work/004-checkout-hold/` can find the photographer's policy, the relevant payment guidance and the checks for expired holds. A reviewer can trace that work back to the same decision. A developer taking over later can follow the same links.
 
-You can try the running product yourself. The agent also reports how many of the scenarios it wrote before the build actually worked. If it built and tested the product alone, it tells you. A small project may need only a few sections of notes. A simple tweak needs no new paperwork. See [the workspace rules](../rageship/references/workspace.md) and [full folder layout](technical-reference.md#records-written-in-the-creators-project).
+You can try the running product yourself. For shared products or work where a mistake could be costly, the agent writes scenarios before building and reports how many worked. If it built and tested the product alone, it tells you. A small project may need only a few sections of notes. A simple tweak needs no new paperwork. See [the workspace rules](../rageship/references/workspace.md) and [full folder layout](technical-reference.md#records-written-in-the-creators-project).
 
 The [coordinator](../rageship/references/aspects.md) works out which expertise is missing even when it works alone. It uses the [assignment guidance](../rageship/references/delegation.md) when handing work to another agent. If a specialist finds evidence that contradicts a rule, the coordinator resolves the conflict, updates the rule at its source and reopens the work that depends on it. The same records support [review](../rageship/references/experts/security.md) and [handoff](../rageship/references/handoff.md).
 

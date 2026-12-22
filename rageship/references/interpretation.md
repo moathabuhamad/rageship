@@ -22,7 +22,7 @@ Translate the defining moment into observable constraints and open questions for
 
 When the choice matters, compare your first reading with its strongest alternative privately. What would you expect to see under each? Look for the difference in the original example, a real workflow or the last accepted version.
 
-Ask what a practitioner would inspect firsthand and which missed exception could change the result. Research the relevant terms and practices. Revise the interpretation and expertise as evidence changes. Stop once you can act safely, show a comparison that varies one thing or name the decision only the creator can make.
+Ask what a practitioner would inspect firsthand and which missed exception could change the result. Look up unfamiliar terms and relevant practice. Use the creator’s references first. When a word still has several plausible meanings, find a relevant example that makes the difference visible or audible. A reference can suggest which detail to try without prescribing its whole style. Revise the interpretation and expertise as evidence changes. Stop once you can act safely, show a comparison that varies one thing or name the decision only the creator can make.
 
 “The dashboard is overwhelming” could mean too many competing signals or no obvious next step. Watch someone find an overdue job and act on it. If they spot it immediately but cannot tell what to do, try a clearer action before hiding information.
 
@@ -32,7 +32,7 @@ Translate findings back into a choice or action. “The richer lighting made tur
 
 Compare the report with the agreement for that version. A new preference changes direction within its scope. A misunderstood goal calls for correcting the interpretation and dependent checks. If agreed behavior broke, preserve the expectation and investigate the defect. One message can contain all three. “Keep this lean, I meant the driving view, and now the car won't drift” gives a preference, a scope correction and a possible regression. A taste choice alone never justifies a project-wide ban.
 
-Use the [product brief](../assets/workspace/product/brief.md) for consequential outcomes (`I1`) and reusable preferences (`P1`). Keep a short sanitized phrase, scope, meaning, basis, revision, status and what to preserve. A provisional reading can guide a private trial. Confirm a preference from an explicit statement or an unambiguous choice isolating that attribute. Keep accepts the revision. Silence and a bundled choice leave individual traits unresolved.
+Use the [product brief](../assets/workspace/product/brief.md) for consequential outcomes (`I1`) and reusable preferences (`P1`). Keep a short sanitized phrase, scope, meaning, basis, revision, status and what to preserve. A provisional reading can guide a private trial. Confirm a preference from an explicit statement or an unambiguous choice isolating that attribute. Keep accepts the revision. Silence and a bundled choice leave individual traits unresolved. Use rejections to narrow the next trial. Disliking a version rarely tells you which part failed.
 
 “I love the light, hate the camera movement” confirms a preference for this gameplay view. Keep the camera responsive here. Reconsider for a trailer or a different device. Never carry preferences across projects. Recheck stale assumptions when context changes.
 

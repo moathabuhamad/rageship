@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.21.0
+
+- Start with a working part of the idea that the creator can judge. Show it as soon as it’s safe to try, then continue through the full request.
+- Choose tools for how people will get and use the product. Start in the requested platform or engine, even when the agent can only check part of the project locally.
+- Use the creator’s words, introduce useful terms in context and try one change at a time when the direction is unclear. Keep track of what they liked and what they ruled out.
+- Check what existing tools already do before building custom parts. Try a real workflow before recommending automation.
+- Keep reversible experiments light. Save decisions and checks when others depend on them, work needs to resume or a mistake could be costly. Check that a fresh session can find the task and repeat the check. Existing project records still work.
+
 ## 0.20.0
 
 - Distinguish a change of taste from a misunderstanding or a bug. For serious or recurring bugs, fix the cause and show that the same check fails on the broken version and passes on the repair.

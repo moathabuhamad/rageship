@@ -2,11 +2,15 @@
 
 ![RageShip. Born from rageprompting. Built for shipping. A fierce paper boat with a lightning bolt sail faces three calm robots working on a racing game, a print shop and a project board.](docs/assets/rageship-hero.svg)
 
-**RageShip helps you build software with a coding agent, even if you've never written code.**
+**Start with the part of your idea you can picture.**
 
-Say you're making a racing game. You like the way the car drifts, but the camera tips every time you turn. You can tell your agent exactly that. It can steady the camera, replay the turn and check that the car still drifts the way you like.
+> I want to draw little cartoons like a flip book. Can I see the last drawing faintly while I draw the next one?
 
-RageShip is one [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. It guides your agent as it researches how people will use your software, figures out what expertise the job calls for and builds a private version you can try. You can start with an empty folder or bring an existing project. You decide what goes live.
+RageShip helps your coding agent build software with you, even if you've never written code. In this example, you could draw a bouncing ball, add a few frames and press Play. Maybe the last drawing gets in the way. Tell your agent to make it fainter.
+
+You can work out what you like by trying it. Your agent handles the engineering, from getting the drawings to move to making sure you can [open them again tomorrow](docs/how-rageship-works.md#what-finish-it-tomorrow-means). You decide what goes live.
+
+RageShip is one [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. Bring an existing project or start in an empty folder.
 
 [Install](#install) · [Try it](#try-it-in-an-empty-folder) · [How it works](docs/how-rageship-works.md) · [Technical reference](docs/technical-reference.md)
 
@@ -77,27 +81,17 @@ Rageprompting is what happens on the third try. You asked for one change, the ag
 >
 > **RageShip** — The car still leans and the camera stays level. Try the hairpin again. Yesterday's version is still saved.
 
-When the agent [replays the same lap](docs/technical-reference.md#how-intent-travels), it can see whether the camera keeps swinging after the car straightens out. If two fixes miss, it [checks what both attempts assumed](docs/how-rageship-works.md#when-a-fix-keeps-missing) before trying a third.
-
-Suppose the camera code changes how much the car skids. The agent can give the camera just the lean angle it needs to draw the view. Then it can [save a test for the next change](docs/technical-reference.md#how-a-correction-survives-the-next-change). That test should catch the lost drift on the old version and pass on the repair.
+If two fixes miss, your agent [checks what both attempts assumed](docs/how-rageship-works.md#when-a-fix-keeps-missing). It can [save a test for the next change](docs/technical-reference.md#how-a-correction-survives-the-next-change) so the car keeps drifting the way you like.
 
 <a id="the-expertise-follows-the-product"></a>
 
 ## What your agent needs to figure out
 
-You can describe a game, a shop or a tool for your team without knowing which specialists you'd need to build it.
+You might start with “I want fewer emails about revisions.” Try sending a sample design back for changes. Can the client tell which version they're approving? Can you find their answer without digging through your inbox?
 
-| You say | What RageShip has to work out |
-| --- | --- |
-| "A racing game where my friends and I build cars and race each other." | How do steering, animation and sound affect the feel of a turn? What happens when a player reconnects? How do you settle a disputed finish? |
-| "A site where photographers sell limited-edition prints." | How long should checkout hold a print? What if two people pay at once? Who needs to hear when an edition sells out? |
-| "A feedback tracker for small creative agencies." | Which version did the client approve? Who can sign off, which comments stay private and what closes a round of feedback? |
+Your agent [learns how you work](rageship/references/discovery.md) and [chooses tools that fit](rageship/references/practice.md). If your friends will join your game in Roblox, that's where the agent should build it. If they need to play by tapping a link, [that changes the choice](docs/how-rageship-works.md#where-will-you-play-it).
 
-Your agent looks at [how people work today](rageship/references/discovery.md), checks current sources where it can and [chooses tools that fit](rageship/references/practice.md). It saves the rules, sources and decisions [in your project](docs/technical-reference.md#records-written-in-the-creators-project) so you can pick up where you left off. When you add something like sales at fairs, it [works out what else needs attention](rageship/references/aspects.md).
-
-You can stay in one conversation. If your tools support other agents, the one you're talking to can split up the work. Otherwise it handles each part in turn and tells you when it reviewed its own work.
-
-If you say “I want to finish it tomorrow,” the agent should [check that your work survives](docs/how-rageship-works.md#what-finish-it-tomorrow-means) a restart, a failed save and an edit in another window.
+Your agent keeps building after the first preview. It saves important decisions [in your project](docs/technical-reference.md#records-written-in-the-creators-project) so you can pick up where you left off.
 
 ## You decide what ships
 
@@ -108,24 +102,12 @@ If you say “I want to finish it tomorrow,” the agent should [check that your
 
 ## How big can the idea be?
 
-Start with one playable race, one sale or one round of feedback. Try it, keep what works and build out the rest from there.
+A private print shop can grow to handle orders online and at fairs. Before taking real payments, your agent needs to [check access, test failures and rehearse recovery](rageship/references/release.md). High-risk work such as handling card numbers directly needs independent review and qualified sign-off before live use.
 
-RageShip [matches launch checks to risk](rageship/references/release.md). A simple portfolio with no accounts or tracking can go live after basic checks. A product with sign-in or hosted checkout needs tests, a recovery plan and a rehearsal first. Features that handle card numbers directly, sensitive health or financial records, or children's data stay in a private test version until independent review and sign-off from a qualified person.
-
-### What depends on your coding agent
-
-- Your agent's settings and your project's permissions control which tools the agent can use. RageShip gives the agent instructions but can't block a tool call.
-- Without web access, the agent relies on what you tell it and what it can find in your project. It flags assumptions it still needs to check.
-- If neither you nor a reliable source can settle a question that needs professional judgment, the agent tells you who to ask and helps you phrase the question.
+RageShip guides your agent. Its tools and permissions determine what it can do. If it can't check a source, run a test or try the product on your device, it should tell you what's still uncertain.
 
 ## For technical readers
 
-| If you want | Read |
-| --- | --- |
-| Follow a request from idea to release | [How RageShip works](docs/how-rageship-works.md) |
-| Inspect how the agent chooses expertise and shares decisions | [Intent and corrections](docs/technical-reference.md#how-intent-travels) · [Routing](docs/technical-reference.md#how-a-request-is-routed) · [Project files](docs/technical-reference.md#records-written-in-the-creators-project) · [Technology choices](docs/technical-reference.md#how-technology-gets-chosen) |
-| Check the last-print example or prepare a release | [Rule to test](docs/technical-reference.md#tracing-a-rule-to-a-check) · [Release tiers](docs/technical-reference.md#tiers) · [Host controls](docs/technical-reference.md#controls-to-add-around-it) |
-| The instructions the agent reads | [`rageship/SKILL.md`](rageship/SKILL.md) and [`rageship/references/`](rageship/references/) |
-| The reasoning and sources behind the design | [Sources](docs/sources.md) |
+[How RageShip works](docs/how-rageship-works.md) · [Technical reference](docs/technical-reference.md) · [Skill instructions](rageship/SKILL.md) · [Playbooks](rageship/references/) · [Sources](docs/sources.md)
 
 [Brand kit](docs/brand.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)

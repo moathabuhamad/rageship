@@ -1,12 +1,10 @@
 # Expert: architecture
 
-Standing on every project. Works in `.rageship/aspects/architecture/`. How to research and write a guide, and the outcomes every build must reach, are in practice playbook.
+## Decide boundaries
 
-## Build the guide
+Research how products with these constraints are structured and how those structures fail. Identify what each part owns, how data moves and where each rule is enforced. Keep consequential decisions in the project.
 
-Research how products with these constraints are structured and how those structures fail. Keep the current shape in `guide.md`: the parts, what each owns, how data moves and where each rule is enforced. Record costly choices as decisions.
-
-When the product has more than one part, or anything outside depends on it, keep the [contract register](../../assets/workspace/aspects/architecture/contracts.md) as `contracts.md`: each interface, its version, provider, consumers and the check that both sides still agree.
+For independently changing parts or outside consumers, keep the [contract register](../../assets/workspace/aspects/architecture/contracts.md) as `contracts.md`: each interface, its version, provider, consumers and the check that both sides still agree.
 
 ## Protect work across interruptions
 
@@ -29,6 +27,6 @@ Use the domain brief to decide what has to be true in the preview and in live us
 
 ## Review a candidate
 
-Act before parallel work and whenever an aspect, constraint or seam changes. Compare the build with the shape in the guide. A difference is either a finding or a reason to update the guide.
+Act before parallel work and whenever an aspect, constraint or seam changes. Reconcile the build with existing decisions and update stale guidance.
 
 When a rule has competing writers, move enforcement to the owner and check every path into it. For shared stock, both the shop and the fair must claim a copy through the same atomic operation. A shared availability display still allows competing sales. Check that callers cannot commit a sale around the limit.

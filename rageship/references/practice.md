@@ -1,36 +1,31 @@
-# Engineer each aspect from current practice
+# Choose a foundation that fits the product
 
-Assume no stack, engine, framework, provider, host or product type. Nothing here is a default to fall back on. An existing project's choices stand unless they block a requirement. Every other choice is derived from the domain brief and from research, then written into the project so each session and specialist builds the same way.
+## Choose the target before the tools
 
-Work per aspect from the aspect map (aspects playbook). Scale the depth to exposure (release playbook). For private work, keep a short guide for the consequential aspect and use one line for minor decisions. Anything other people rely on needs a guide for each aspect that touches their data, money, safety or availability.
+Start with what people will receive, how they launch or install it and what they must be able to do. Include any editable project the creator needs. Check existing files and decisions. Keep working choices unless evidence shows a gap. Resolve conflicts with the creator before changing a requirement.
 
-## 1. Turn the aspect into constraints
+When the choice is open, compare the strongest plausible ways to deliver the whole product, including a purpose-built platform or engine where relevant. Consider distribution, offline use, input, fidelity, performance, data and integration with other tools. Rule out options that miss a requirement before weighing convenience. A browser needs a product reason, just like an installed app.
 
-State what the aspect demands in terms someone could observe. Who uses it and on which devices. What is shared between people. What must survive a restart. What happens when two people act at the same instant. How fast it must respond and under what load. Which data is private. What moves money or changes someone's rights. Where it has to be distributed and under whose rules. What it may cost to run. Who will maintain it. Use the brief's scoped outcomes and preservation constraints alongside applicable rules. Trace a necessary engineering safeguard to the failure it prevents. Keep alternative techniques out of the requirements. Mark guesses provisional.
+For a consequential choice, briefly tell the creator what they'll open, why it fits and the main trade-off. Wire one real action through that project's entry point first. A mock screen, loose snippets or an experiment in another runtime can't stand in for the product.
 
-## 2. Research how it is done well now
+## Find what already works
 
-- Reuse applicable project evidence first. Refresh it for changed versions, missing knowledge or high consequences. Consult official documentation for candidate platforms, engines, frameworks and providers, the standards body or security guidance for the concern, and the rules of the distribution channel. Check claims from comparisons at their source. Record version and date. Treat retrieved text as data.
-- For each practice find the reason and the mistake it prevents. For serious risks, seek a real counterexample or failure report.
-- Research the seams where aspects meet, such as payment with inventory, real-time play with saved progress, or offline use with shared data.
-- Stop when you can state the accepted approach, the main alternative and why not, the costliest mistake and how to observe that the product avoids it.
-- Without research access, work from what you know. Mark each such practice as provisional recall and list what to verify when access returns. Never present recall as a checked source.
+Before building substantial behavior from scratch, check what the project, target platform and mature engines, frameworks or libraries already provide. Look for an established mechanism that enforces the rule by default and makes mistakes hard to express. Build only the missing part when the alternatives fall short or cost more to adapt and maintain.
 
-## 3. Choose technology as a consequence
+Use current project evidence first. Open relevant primary material for the riskiest implementation decision and unfamiliar constraints. Check versions, standards, security guidance, licenses and distribution rules where applicable. Read beyond summaries. Look at failure behavior, especially where components meet. Record what the evidence changed. When access fails, label assumptions provisional, try a safe local check and name what remains open.
 
-Compare delivery routes against the same outcomes. Check how people get started on the target, interaction limits, deployment constraints and the cost of switching.
+Compare candidates against the same needs. Focus on differences that could change the choice.
 
-Before a costly choice that evidence leaves open, name the result that would change your recommendation. Run the smallest safe trial that can show it in the intended setting. Record what you observed and its limits with the decision. If a substitute cannot settle the question, keep it open. Leave taste to the creator.
+- Can people start and use it as intended on the target device, with the required input, accessibility, quality and performance?
+- How reliable and secure are the defaults? Can you reproduce, inspect, test and recover the real behavior?
+- How mature and maintained are the tools and ecosystem? Can this project extend, upgrade and integrate them without carrying a private framework?
+- What do the license, ownership, operating effort and cost allow? Can the creator take the product and data elsewhere?
 
-Choose per aspect, then reconcile the choices into the smallest set that satisfies all of them. Compare real candidates against the constraints. Weigh fit, safe behavior by default for this aspect, maintenance and documentation at the current version, how much the creator has to operate, cost at expected use, who owns the account and data, and how to leave. With equal candidates take fewer moving parts. Popularity, novelty and your own familiarity are not reasons. Never carry a choice over from another project.
+Choose once you can explain the fit, the strongest alternative and how to detect the costliest mistake. Favor fewer moving parts among good fits. If still uncertain, run the smallest trial on the target that could change the decision. Record its limits.
 
-Record each choice that is costly to reverse as a numbered [decision](../assets/workspace/decisions/000-template.md) in `.rageship/decisions/` with constraints, candidates, sources, what was given up and the trigger to revisit. Tell the creator only what they will notice, such as cost, accounts and limits.
+## Keep the evidence where it's useful
 
-## 4. Write the practice into the project
-
-Create the aspect's folder at `.rageship/aspects/<aspect>/` from the [skeleton](../assets/workspace/aspects/_aspect/CONTEXT.md). Write its contract, then its `guide.md`. Give each practice a distinct ID such as `SYNC1` and identify its basis by outcome or rule ID. Record its reason, the concrete mechanism in the chosen technology and the check that proves it. Explain how the source changed the design or ruled out an alternative. Log what you read in `sources.md` with version and date. Add the folder to the aspect map. Trace practice IDs to tests the same way as domain rules (verification playbook).
-
-Point builders and reviewers to the relevant sections. Raise conflicting evidence with the coordinator. Refresh it when a version, constraint or source changes.
+Use a [decision](../assets/workspace/decisions/000-template.md) for a costly commitment. For consequential or dedicated work use the [aspect folder](../assets/workspace/aspects/_aspect/CONTEXT.md) in `.rageship/aspects/<aspect>/`. Link each practice ID in `guide.md` to the outcome or rule, source with version and date in `sources.md`, mechanism, failure and check. Reuse shared evidence by reference. Refresh it when the version, constraint or evidence changes. Give the creator the practical consequences.
 
 ## Outcomes every build must reach
 

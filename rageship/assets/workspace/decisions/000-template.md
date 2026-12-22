@@ -9,7 +9,7 @@
 What are we deciding, and why now?
 
 ## Options and decision
-Candidates compared against the same outcomes, sources and dates, selected approach and trade-offs. For delivery choices, name the target, what the preview can establish and the remaining check on that target.
+Candidates compared against the same outcomes, sources and dates, selected approach and trade-offs. For delivery choices, name the required artifact and target, why alternatives fall short, how to launch it and what remains unverified there.
 
 ## Consequences
 Benefits, costs, risks, and a trigger for revisiting this decision.

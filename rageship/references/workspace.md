@@ -4,21 +4,22 @@ Use the [workspace kit](../assets/workspace/CONTEXT.md) in `.rageship/`. Follow 
 
 ## Read in layers and stop
 
-Start with the route, then the assigned aspect or work folder's `CONTEXT.md`. Read only the sections and IDs in its Inputs. Follow its Process and write only its Outputs. Reopen files before relying on them. Keep one home per fact. Use path and ID references. Split a contract before 80 lines and other files before 200. List the parts in the contract.
+Start with the route. For an assignment or dedicated aspect, open its `CONTEXT.md`. Read only the named Inputs, follow the Process and write only the Outputs. Check the result as specified. Keep stable guidance separate from the current revision and evidence. Cite each fact by path and ID. Split a contract before 80 lines and other files before 200. List the parts in the contract.
 
 Keep raw messages, recordings, credentials, private records and unsanitized output out of notes and shipped assets. Use synthetic examples. Protect the workspace from public serving and packaging.
 
 ## Scale the records
 
-- An obvious small edit needs no new records. If it changes a durable fact, update that fact and affected checks.
-- For a local toy, keep outcomes, rules, responsibilities and checks compact. Use inline sections for minor concerns. Keep judging cases separate and a sourced guide for the highest risk. Private work can still lose irreplaceable data. Create a contract before assigning any work or opening a dedicated aspect.
-- For a shared product, use the standard paths below and a folder per active aspect. Add specific records only at their trigger.
+- Clear edit or reversible solo experiment without valuable data or lasting decisions? Work in session. Update existing facts only if they changed.
+- For work that needs to resume, save the route, brief and current state at the first writable checkpoint. Capture the goal, the next thing to try, what must stay, recovery and unfinished scope. Add observed checks with the candidate. Keep minor decisions inline.
+- Before a consequential change, even locally, record the affected rule or constraint, sourced safeguard and failure case. Keep judging cases separate. For shared products use the standard records below as triggered. Give dedicated work and consequential risks their own aspect contract and guide.
+- When a trial becomes lasting work, carry forward confirmed direction and evidence. Recheck any shortcuts before reuse. Existing projects keep their paths and IDs. Fill gaps only where the current work depends on them.
 
 For a maintained product, the coordinator keeps a compact feature map in the [brief](../assets/workspace/product/brief.md) or links the equivalent project index. Start with the affected journeys. Connect a short phrase the creator uses to the actual starting point, action, visible effect, outcome or rule ID and reusable check. Confirm the route on the candidate. Refresh changed entries when the behavior, wording, route or check moves. Skip cataloguing untouched features. A cosmetic edit that leaves the route and behavior intact needs no map update.
 
 ## Work through folders
 
-Write state and the contract before work starts. One unit per agent. A builder stops at returned. Review and verify before integration. Hold dependent work on failed required checks. Record status changes as they happen. Mark unknowns `OPEN:` with the question and who can answer it. Count unresolved markers in the route.
+For delegated work, write state and the contract before dispatch. One ready unit per worker. A builder stops at returned. Review and verify before integration. Hold dependent work on failed required checks. Record status changes as they happen. Mark unknowns `OPEN:` with the question and who can answer it. Point the route to open decisions.
 
 Keep scenario scripts, expected case details and judging notes out of builder inputs, including prior reports. Pass failures back as observed behavior and violated criteria. Use isolated access when possible. Folder names alone provide no access controls.
 
@@ -31,7 +32,9 @@ Keep scenario scripts, expected case details and judging notes out of builder in
 
 ## Resume and Keep
 
-At the first permitted checkpoint add the [pointer block](../assets/project/POINTER.md) once to the applicable project instructions. Preserve existing instructions. If out of scope, use an existing documentation index when allowed. Host discovery varies. Avoid global edits.
+For continuing work, add the [pointer block](../assets/project/POINTER.md) once to the applicable project instructions. Preserve existing instructions. If out of scope, use an existing documentation index when allowed. Host discovery varies. Avoid global edits.
+
+When setting up or changing a route, try it without chat history. Can a fresh session find the task and current evidence from the pointer, route and named record, run the relevant check and tell what remains? Follow the relative paths. Repair missing or misleading directions at their source. Keep case details private.
 
 On resume compare `state/now.md`, the branch, changes, preview and results with reality. Reconcile intervening edits. Before substantial work, confirm the last kept revision still runs in isolation if available. Use a familiar path without exposing held-back cases. Notes never grant consent.
 
@@ -45,18 +48,18 @@ Use these paths for separate records. Read each trigger in light of the project 
 | --- | --- | --- | --- |
 | Route | `CONTEXT.md` | First writable checkpoint | Coordinator |
 | Brief | `product/brief.md` | First writable checkpoint | Coordinator |
-| Domain rules and obligations | `product/domain.md` | Discovery | Coordinator |
-| Scenarios | `scenarios/` | Before the first build | Verification |
-| Aspect map | `aspects/CONTEXT.md` | After discovery | Coordinator |
-| Contract, guide and sources | `aspects/<aspect>/` | When the aspect needs its own work or research | That aspect's expert |
+| Domain rules and obligations | `product/domain.md` | Lasting workflow rule | Coordinator |
+| Scenarios | `scenarios/` | Before shared or consequential work or separate judging | Verification |
+| Aspect map | `aspects/CONTEXT.md` | Coordinated or shared work | Coordinator |
+| Contract, guide and sources | `aspects/<aspect>/` | Dedicated work or consequential risk | That aspect's expert |
 | Findings | `aspects/<aspect>/findings.md` | First finding | That aspect's expert |
-| Test strategy and definition of done | `aspects/verification/strategy.md` | Before the first build | Verification |
-| Interface contracts | `aspects/architecture/contracts.md` | When the product has more than one part or an outside consumer | Architecture |
+| Test strategy and definition of done | `aspects/verification/strategy.md` | Before shared or consequential work | Verification |
+| Interface contracts | `aspects/architecture/contracts.md` | Independently changing parts or an outside consumer | Architecture |
 | Environments | `aspects/operations/environments.md` | First launch decision | Operations |
 | Release steps | `aspects/operations/release.md` | First proven release procedure | Operations |
 | Runbook | `aspects/operations/runbook.md` | First live signal to handle | Operations |
 | Decisions | `decisions/NNN-title.md` | When a choice is costly to reverse | Coordinator |
-| Work contract and report | `work/NNN-outcome/` | Contract before work, report on return | Coordinator, then the worker |
+| Work contract and report | `work/NNN-outcome/` | Contract before dispatch, report on return | Coordinator, then the worker |
 | Incident report | `work/NNN-outcome/output/incident.md` | After anything breaks for real users | Operations |
 | Checks | `state/checks.md` | With the first candidate | Verification |
 | Risks and deferred work | `state/risks.md` | When the first one is known | Coordinator |

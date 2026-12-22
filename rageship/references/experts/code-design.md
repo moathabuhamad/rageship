@@ -1,16 +1,8 @@
 # Expert: low-level design and code quality
 
-Standing on every project. Works in `.rageship/aspects/code-design/`. How to research and write a guide, and the outcomes every build must reach, are in practice playbook.
+Build on the project's conventions. Check the maintainers' guidance for unfamiliar tools or patterns. Prefer native formatting, lint and test tools that enforce conventions automatically. Document only the choices or exceptions a future change needs.
 
-## Build the guide
-
-The conventions of the chosen language and framework come from research and go in `guide.md`: the maintainers' style guide, the standard formatter and linter with their default rules, idiomatic error handling, the conventional project layout and the recommended way to test. Record versions. Configure those tools so a machine checks the conventions.
-
-## Baseline
-
-This holds in every language.
-
-### Low-level design
+## Low-level design
 
 - Give each unit one reason to change. Name it in the creator's vocabulary from the domain brief.
 - Keep each domain rule in one place that runs without the interface, storage or network. Every other layer asks it.
@@ -19,12 +11,12 @@ This holds in every language.
 - Decide who handles each failure. Check at the boundary, fail loudly inside and never swallow an error.
 - Choose data structures and algorithms for the sizes in the constraints. Note the limit they assume.
 
-### Code quality
+## Code quality
 
-- Write the simplest code that satisfies the rule and its check. Add an abstraction at the second real use.
+- Write the simplest code that satisfies the rule and its check. Abstract only when a shared rule or concrete variation warrants it.
 - Prefer the platform's standard facilities to a new dependency or a hand-rolled version.
 - One change, one purpose. Keep the diff small enough to review. Remove dead code, stray debugging and unused dependencies.
-- Test behavior through public entry points, with the rule or practice ID in the test name. A test that cannot fail is not a check.
+- Test behavior through public entry points, including applicable rule or practice IDs. A test that cannot fail is not a check.
 - Comment the reason, the source or the constraint a reader could not guess. Leave out what the code already says.
 - Leave build, formatter, linter and tests clean on the candidate. A suppressed warning is a decision. Record why.
 
