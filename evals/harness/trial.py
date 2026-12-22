@@ -72,9 +72,11 @@ def isolated(folder, home, command):
     steps = [f"mkdir -p {home}", f"mount --bind '{folder}' {home}"]
     steps += [f"mount -t tmpfs none {path}" for path in HIDDEN_FOLDERS if os.path.isdir(path)]
     # /tmp goes last: it holds the runs themselves.
-    steps += [f"mount --bind '{temporary}' /tmp", f"cd {home}", 'exec "$@"']
-    script = " && ".join(steps)
-    return ["unshare", "--mount", "--pid", "--fork", "--mount-proc", "sh", "-c", script, "sh", *command]
+    steps += [f"mount --bind '{temporary}' /tmp", f"cd {home}", '"$@"']
+    # The shell stays as the first process, so it clears away finished browsers that a check left behind.
+    script = " && ".join(steps) + "; exit $?"
+    own_space = ["unshare", "--mount", "--pid", "--fork", "--kill-child", "--mount-proc"]
+    return [*own_space, "sh", "-c", script, "sh", *command]
 
 
 def session(folder, home, prompt, system, log, limit, extra=()):
