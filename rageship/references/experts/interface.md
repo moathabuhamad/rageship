@@ -12,7 +12,7 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - Make every task work by keyboard as well as by pointer or touch. A focused control keeps its normal keys. Name controls, selected states and errors for assistive technology.
 - Say what happened after each action, next to where it was pressed. Offer undo for easy mistakes. Prevent an accidental second press.
 - Draw the other states too: first use, empty, loading, full, refused, failed and done. On first use, say what to do first. Set up the examples so the creator can reach the states that change what someone does next.
-- When something fails, keep what they typed and give the next step in plain words.
+- When something fails, keep what they typed and give the next step in plain words. A half-filled form isn't thrown away without asking.
 - When the answer is no, offer the nearest yes and let them take it from there. That goes for changing something as well as adding it.
 - Show the number people decide on. One total that mixes different kinds misleads.
 - Make each list for the moment it's used. A morning list covers everything due that day.

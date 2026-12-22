@@ -73,7 +73,7 @@ Open [workspace](references/workspace.md) and write the README and the short not
 6. What's pretend or unchecked, once.
 7. One question, the one whose answer would change the product most. Say what each answer leads to.
 
-Leave out a line that doesn't apply. Claim only what you saw happen. Leave out tools and tests unless they ask. An open decision that lives only in the notes hasn't been asked.
+Leave out a line that doesn't apply. Claim only what you saw happen, and give a link only if you opened it. Leave out tools and tests unless they ask. An open decision that lives only in the notes hasn't been asked.
 
 ## Always
 
