@@ -1,6 +1,6 @@
 # Expert: code design
 
-Good code makes the next change small, safe and easy to find. Write the least code that keeps the promises. Aim for under three thousand lines and share them out before you start, such as 600 for rules and saving, 1,300 for screens, 300 for styles and 500 for checks. Write each part whole, once, and run it before polishing. When a part goes over, find what's written twice or what no step of the job needs.
+Good code makes the next change small, safe and easy to find. Write the least code that keeps the promises. Every line has to be written, read and kept working, so a product twice as long takes twice as long to make. For a first version, about 500 lines of rules and saving, 1,000 of screens, 250 of styles and 350 of checks go a long way. Before writing a part, ask what would make it half as long, such as one list or one form drawn from a short description. Write each part whole, once, and run it before polishing.
 
 ## Set the standard first
 
@@ -32,7 +32,7 @@ Rules, storage and screens are usually enough parts for a first version. Add ano
 
 ## Test what people rely on
 
-Keep two sets. The quick one covers rules, saving and requests, and finishes in under ten seconds. The first time it doesn't, make the slowest check faster or move it to the other set. Never drop the only check of a rule or a save. Run it after each change. The screen one follows each main task once and presses every control that changes something. Run it when the screens settle and again after the last fix.
+Keep two sets. The quick one covers rules, saving and requests, in about twenty checks that finish in under ten seconds. Put similar cases in one table instead of one check each. The first time it's slow, make the slowest check faster or move it to the other set. Never drop the only check of a rule or a save. Run it after each change. The screen one follows each main task once and presses every control that changes something. Run it when the screens settle and again after the last fix.
 
 - Take the expected result from what the creator asked for, never from the code.
 - Try each number in a rule at its limit and one step past it, each kind of person and each exception.

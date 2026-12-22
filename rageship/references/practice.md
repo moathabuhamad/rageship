@@ -33,7 +33,7 @@ The second one needs all of these.
 - **Mistakes.** They can correct an entry and erase a person for good.
 - **Only here.** No other device can open it. Say what goes wrong if two computers each keep their own.
 
-When they already keep a list, such as families or members, let them paste it in and see what was understood before it's saved. Mark every line that isn't fully clear for them to settle. Never turn unclear words into a yes, and never drop a line quietly. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
+When they already keep a list, such as families or members, let them paste it in and see what was understood before it's saved. Read amounts, sizes and dates in it as what they are. Mark every line that isn't fully clear for them to settle. Never turn unclear words into a yes, and never drop a line quietly. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
 
 Information about other people may go in when the creator already keeps it on paper or in a spreadsheet there, and the computer has a password. Collect the least that does the job. For a child, that's a name and a parent's contact at most. Say the limits plainly and leave the decision with the creator.
 

@@ -41,20 +41,21 @@ Open [code design](references/experts/code-design.md). Then add only what applie
 - It has screens or controls: [interface](references/experts/interface.md).
 - The creator is unsure what they want, or the product's look is the point: [choices](references/choices.md).
 
-Keep the plan to a few lines. List the screens, the forms behind them and every action that changes something. About four screens and ten actions usually cover a first version. Cut what no step of the job or safeguard needs, and any second way to do the same thing. Offer the best of those in the reply.
+Keep the plan to a few lines. Name the screens, the forms behind them, every action that changes something and what the checks will cover. A first version usually needs about four screens, eight actions, twenty quick checks and three walks through the screens. Cut what no step of the job or safeguard needs, and any second way to do the same thing. Offer the best of those in the reply.
 
-Get the main action working through its real way in first, saving included, and look at it. Then build the rest. When the creator wants several people to use it and each does something different, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
+Settle each question once and move on. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole. When the creator wants several people to use it and each does something different, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
 
 Never sit waiting for a check. Give anything slower than ten seconds a time limit and its own background command, and write the next piece while it runs. Speed up the clock instead of living through a real ten minutes. Where that's impossible, try each kind of step once on the shortest example. After a failure, rerun only what failed. Run everything once after the last edit and read the results before you reply.
 
 ### 4. Use it, then try to break it
 
-Reread their message. Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. For a game, play whole rounds, first as a beginner and then as someone good, and change whatever is unfair, dull or slow to restart. For anything else, make the slips an ordinary day brings.
+Reread their message and point to where the product does each thing it asks for. Someone who hasn't read your reply should find each one from the screen. Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. For a game, play whole rounds, first as a beginner and then as someone good, and change whatever is unfair, dull or slow to restart. For anything else, make the slips an ordinary day brings.
 
 - Look someone up with the name spelled wrong.
 - Mark the wrong one done, close the product, come back and put it right.
 - Type a wrong date or price, then correct it a day later. Whatever depends on it follows.
 - Leave a box empty.
+- Get interrupted halfway through a form, look something else up, then finish it.
 - Enter something that began months ago.
 
 Fix whatever stops or slows the job. Suggest new extras in the reply instead of adding them now.
@@ -66,7 +67,7 @@ If others will rely on it, walk a bad day too, as each kind of person, including
 Open [workspace](references/workspace.md) and write the README and the short notes, before the review's clean start. If you opened choices, make its page from the finished product. Then reply in under about 300 words, in this order.
 
 1. What they have and the one thing to open.
-2. Two things to try, one sentence each, with what they'll see.
+2. Two things to try, one sentence each, with what they'll see. Say where to find anything else they asked for.
 3. How to start with their own information, and what they can rely on it for today.
 4. What that takes, such as one computer with a password and a weekly copy. If the device they named can't open a file, give the steps to put it there themselves, what that costs and who could then see it. Say what isn't safe to do with it yet.
 5. The rules you guessed that would cost most if wrong, three at most, each with a short example. Then name one or two useful features they didn't mention and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
