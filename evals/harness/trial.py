@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build and judge matched pairs, one with RageShip and one without.
 
-    trial.py build  CASES RUNS [case ...] [--arm skill|none] [--jobs N]
-    trial.py judge  CASES RUNS [case ...] [--jobs N]
+    trial.py build  CASES RUNS [case ...] [--arm skill|none] [--skill FOLDER] [--jobs N]
+    trial.py judge  CASES RUNS [case ...] [--question code|creator] [--jobs N]
     trial.py replay CASES RUNS [case ...] [--jobs N]
     trial.py reseat CASES RUNS
     trial.py count  CASES RUNS
@@ -121,14 +121,14 @@ def read_log(path):
     return rows
 
 
-def skill_hash():
+def skill_hash(skill):
     digest = hashlib.sha256()
-    for path in sorted(SKILL.rglob("*.md")):
-        digest.update(str(path.relative_to(SKILL)).encode() + b"\0" + path.read_bytes() + b"\0")
+    for path in sorted(skill.rglob("*.md")):
+        digest.update(str(path.relative_to(skill)).encode() + b"\0" + path.read_bytes() + b"\0")
     return digest.hexdigest()
 
 
-def build(case, arm, runs):
+def build(case, arm, skill, runs):
     place = runs / case["id"] / arm
     if (place / "build.json").exists():
         return f"{case['id']} {arm}: already built"
@@ -137,11 +137,11 @@ def build(case, arm, runs):
     subprocess.run(["git", "init", "-q", str(project)], check=True)
     message = case["message"]
     if arm == "skill":
-        shutil.copytree(SKILL, project / ".claude/skills/rageship")
+        shutil.copytree(skill, project / ".claude/skills/rageship")
         message = f"/rageship {message}"
     system = (HERE / "prompts/builder.md").read_text().replace("{{PORTS}}", take_ports()).strip()
     record = session(project, "/home/creator/project", message, system, place / "log.jsonl", BUILD_LIMIT)
-    record["skill"] = skill_hash() if arm == "skill" else None
+    record["skill"] = skill_hash(skill) if arm == "skill" else None
     (place / "build.json").write_text(json.dumps(record, indent=2))
     return f"{case['id']} {arm}: {record['ended']}, {record['minutes']} min, {record['tokens_written']} tokens"
 
@@ -393,6 +393,7 @@ def main():
     parser.add_argument("runs", type=pathlib.Path)
     parser.add_argument("only", nargs="*")
     parser.add_argument("--arm", choices=ARMS)
+    parser.add_argument("--skill", type=pathlib.Path, default=SKILL, help="another copy of the skill, for practice")
     parser.add_argument("--question", choices=QUESTIONS)
     parser.add_argument("--jobs", type=int, default=4)
     options = parser.parse_args()
@@ -404,7 +405,7 @@ def main():
         return {"count": count, "reseat": reseat}[options.action](cases, runs)
     if options.action == "build":
         arms = (options.arm,) if options.arm else ARMS
-        work = [(build, case, arm, runs) for case in cases for arm in arms]
+        work = [(build, case, arm, options.skill, runs) for case in cases for arm in arms]
     else:
         for case in cases:
             for arm in ARMS:
