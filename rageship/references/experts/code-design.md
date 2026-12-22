@@ -4,7 +4,7 @@ Good code makes the next change small, safe and easy to find. Write the least co
 
 ## Set the standard first
 
-Follow the project's own conventions. For a new project of several files, set up the usual formatter and linter for the language before writing most of the code. Use its recommended rules and run it on the first file you write. Let it warn about complexity, and read those warnings once in the review. Never let a tool change logic by itself. Add type checking when the language has it. One command formats, lints, builds and tests. Declare every tool it needs. Look up the maintainers' current guidance for whatever you're least sure of.
+Follow the project's own conventions. For a new project of several files, set up the usual formatter and linter for the language before writing most of the code. Use its recommended rules and run it on the first file you write. Let it warn about complexity, and read those warnings once in the review. Never let a tool change logic by itself. Add type checking when the language has it. One command formats, lints, builds and tests. Declare every tool it needs.
 
 ## Put each thing in one place
 
@@ -32,7 +32,7 @@ Rules, storage and screens are usually enough parts for a first version. Add ano
 
 ## Test what people rely on
 
-Keep two sets. The quick one covers rules, saving and requests, in about twenty checks that finish in under ten seconds. Put similar cases in one table instead of one check each. The first time it's slow, make the slowest check faster or move it to the other set. Never drop the only check of a rule or a save. Run it after each change. The screen one follows each main task once and presses every control that changes something. Run it when the screens settle and again after the last fix.
+Keep two sets. The quick one covers rules, saving and requests, in about twenty checks that finish in under ten seconds. Put similar cases in one table instead of one check each. The first time it's slow, make the slowest check faster or move it to the other set. Never drop the only check of a rule or a save. Run it after each change. The screen one follows each main task once and presses every control that changes something. Run it when the screens settle and once more after the last edit, as part of the review's clean start.
 
 - Take the expected result from what the creator asked for, never from the code.
 - Try each number in a rule at its limit and one step past it, each kind of person and each exception.

@@ -25,7 +25,7 @@ Pause only the work that depends on the disputed point. Update the fact in the f
 
 A correction about how to work, such as “always show me on my phone first”, may apply next time. Follow it now. Unless they said “always” or “from now on”, ask once in passing whether to keep it.
 
-- Write one short line in their words with the date, in the project notes. For every project, use the host's own memory, only if they agree.
+- Write one short line in their words with the date, in the project notes. If they want it in every project, ask before saving it in the host's own memory.
 - Read the record again just before writing and change only that line. Another session may have saved a newer one. The latest instruction wins by when the creator said it.
 - Leave out personal details and anything that loosens a safeguard. Remove a habit when they ask.
 

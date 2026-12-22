@@ -25,17 +25,17 @@ Build the smallest product that does the whole job, and finish it well. Cover ev
 
 ### 1. Understand the job
 
-Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Add what anyone in that trade writes down for every job, such as the price and whether it's paid.
+Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Add what anyone in that trade writes down for every job, such as the price and whether it's paid. When the point is a person or pet they know, keep the details you made up in one place and ask for the real ones in your reply.
 
 The trouble that made them ask is solved in this version, never offered as an extra. When things get forgotten or missed, a screen they have to remember to open isn't enough. Reach them where they already look, such as an alarm in the calendar on their phone.
 
-Find who else will use it, on what device and the one thing that must never go wrong. Look for what would prove your reading wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
+Find who else will use it, on what device and the one thing that must never go wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
 
-If others will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose. When a rule could be read two ways, take the reading that stops the trouble they described. Raise both when you show the result. Ask first only when no default would give them something worth trying.
+If others will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose. When a rule could be read two ways, take the reading that stops the trouble they described. Name the main guesses in the reply. Ask first only when no default would give them something worth trying.
 
 ### 2. Decide how they'll open and use it
 
-Open [practice](references/practice.md). Honor a required platform, engine or format. Never switch targets because a tool is missing. Build one running version, the one they'll open, with one way of saving. Where it's safe, let them start using it for real today.
+Open [practice](references/practice.md). Honor a required platform, engine or format. Never switch targets because a tool is missing. Build one running version, the one they'll open, with one way of saving unless the practice table asks for two. Where it's safe, let them start using it for real today.
 
 ### 3. Build it
 
@@ -47,7 +47,7 @@ Open [code design](references/experts/code-design.md). Then add only what applie
 
 Keep the plan to a few lines. Name the screens, the forms behind them, every action that changes something and what the checks will cover. A first version usually needs about four screens, eight actions, twenty quick checks and three walks through the screens. Cut what no step of the job or safeguard needs, and any second way to do the same thing. Offer the best of those in the reply.
 
-Settle each question once and move on. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole. When the creator wants several people to use it and each does something different, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
+Settle each question once and move on. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole. When several people will use it and some may see or do what others may not, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
 
 Never sit waiting for a check. Give anything slower than ten seconds a time limit and its own background command, and write the next piece while it runs. Speed up the clock instead of living through a real ten minutes. Where that's impossible, try each kind of step once on the shortest example. When this machine can't show something, such as real sound or a real phone, list it as unchecked instead of building a way to test it. After a failure, rerun only what failed. Run everything once after the last edit and read the results before you reply.
 
@@ -64,16 +64,16 @@ Reread their message and point to where the product does each thing it asks for.
 
 Fix whatever stops or slows the job. Suggest new extras in the reply instead of adding them now.
 
-If others will rely on it, walk a bad day too, as each kind of person, including one who should be refused. Whoever it's for, open [code review](references/experts/code-review.md) and go through it once. It has a shorter pass for a small personal product. Before the creator sees it, fix what could harm someone or make the next change risky. Then stop.
+If others will use it too, do each person's part and try what each should be refused. Whoever it's for, open [code review](references/experts/code-review.md) and go through it once. It has a shorter pass for a small personal product. Before the creator sees it, fix what could harm someone or make the next change risky. Then stop.
 
 ### 5. Show it
 
-Open [workspace](references/workspace.md) and write the README and the short notes, before the review's clean start. If you opened choices, make its page from the finished product. Then reply in under about 300 words, in this order.
+Open [workspace](references/workspace.md) and write the README and the short notes. If the choices playbook calls for a page, make it from the finished product. After that, do the review's clean start. Then reply in under about 300 words, in this order.
 
 1. What they have and the one thing to open.
 2. Two things to try, one sentence each, with what they'll see. Say where to find anything else they asked for.
 3. How to start with their own information, and what they can rely on it for today.
-4. What that takes, such as one computer with a password and a weekly copy. If the device they named can't open a file, give the steps to put it there themselves, what that costs and who could then see it. Say what isn't safe to do with it yet.
+4. What that takes, such as one computer with a password and a weekly copy. If they'll give it to someone, or the device they named can't open a file, give them the steps to get the product there, what that costs and who could then see it. Say what isn't safe to do with it yet.
 5. The rules you guessed that would cost most if wrong, three at most, each with a short example. Then name one or two useful features they didn't mention and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
 6. What's pretend or unchecked, once.
 7. One question, the one whose answer would change the product most. Say what each answer leads to.
@@ -103,6 +103,6 @@ Leave out a line that doesn't apply. Claim only what you saw happen, and give a 
 | Real sign-in, or real information about other people that a second device can reach | [security](references/experts/security.md) |
 | Something feels slow, or a list will reach thousands | [performance](references/experts/performance.md) |
 | A second failed fix, a defect that came back, or an incident | [repair](references/repair.md) |
-| It's about to go online, reach another device or send anything | [release](references/release.md), then [operations](references/experts/operations.md) |
+| It's about to go online, reach another device or send anything | [release](references/release.md). Then [operations](references/experts/operations.md), unless it's only a file to hand over |
 | Looking after a product that's already live | [operations](references/experts/operations.md) |
 | Transfer to a team | [handoff](references/handoff.md) |

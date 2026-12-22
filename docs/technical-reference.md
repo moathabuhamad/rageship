@@ -91,7 +91,7 @@ A first version of a shared product reads about seven playbooks, each at the ste
 
 ### Choosing the first preview
 
-Ask which observation could most change the next decision. Build enough of the real task to get that observation. If a buyer needs to compare sizes, show a representative item and let them choose. If the risk is selling the last one twice, exercise two buyers against the same stock. A scripted checkout could demonstrate the layout but would leave that risk unresolved.
+Build the smallest product that does the whole job. Get its main action working for real first, saving included. If a buyer needs to compare sizes, show a representative item and let them choose. If the risk is selling the last one twice, exercise two buyers against the same stock. A scripted checkout could demonstrate the layout but would leave that risk unresolved.
 
 Protect data, authority and costly delivery decisions first. Keep disposable experiments isolated and identify the assumptions they tested. Retain the requested scope and continue building after the preview. Record the revision the creator saw when their feedback affects later work.
 
@@ -506,7 +506,7 @@ The agent follows [`practice.md`](../rageship/references/practice.md) before cre
 These are examples. A reference to a game's lighting leaves the platform open. Local tools affect which claims the agent can verify. A missing editor leaves the editor check open, even if a separate visual study looks convincing.
 
 1. **Constraints.** Describe the devices, expected load and response time. Identify what people share, what must survive a restart and what happens when two people act at once. Account for private data, money, rights, distribution rules, running costs and who will maintain the product.
-2. **Research.** Check official documentation for the platforms, engines, frameworks and providers under consideration. Read applicable standards, security guidance and distribution rules. Record versions and dates. Look closely at where components interact. Continue until you can explain the preferred approach, its main alternative, the costliest mistake and how to detect it.
+2. **Research.** Check official documentation for the platforms, engines, frameworks and providers under consideration. Read applicable standards, security guidance and distribution rules. Record versions and dates. Look closely at where components interact. Keep to the few facts that could sink the build, and stop when another page wouldn't change it.
 3. **Choice.** Rule out options that fail a requirement. Compare the remaining candidates on usability, accessibility, performance, reliability, safe defaults, maintenance, ecosystem, extensibility, cost and operational effort. Check licensing, ownership, portability, exit and the ability to diagnose and test failures. Investigate existing support before building a custom component. When several options fit equally well, prefer fewer moving parts.
 4. **Record.** Keep consequential safeguards in the guide and costly commitments in a [decision](../rageship/assets/workspace/decisions/000-template.md). State which constraints ruled out alternatives and what the preview can demonstrate. Carry any remaining target checks into verification.
 
@@ -537,7 +537,7 @@ Two agents can choose different tools for the same idea. Check the decision reco
 
 ## What depends on the host
 
-On first use the agent checks which tools it has. For continuing work it records the check date, relevant limits and their impact in [`state/now.md`](../rageship/assets/workspace/state/now.md). It uses harmless local checks and avoids probing credentials or making a live change to discover access.
+On first use the agent checks which tools it has. Lasting limits go in the [project notes](../rageship/assets/workspace/CONTEXT.md) with the date. It uses harmless local checks and avoids probing credentials or making a live change to discover access.
 
 | Missing | What the skill tells the agent to do |
 | --- | --- |

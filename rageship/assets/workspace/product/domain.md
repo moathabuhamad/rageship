@@ -5,7 +5,7 @@
 - Real example, handoff and most consequential exception
 - Relevant versions, location, risk and open decisions
 
-## D1 — Name the behavior
+## D1: Name the behavior
 
 - Relevant outcome IDs, scope, revision and status (active or retired)
 - Basis (creator decision, documented requirement, recommendation or provisional assumption)

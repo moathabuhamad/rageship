@@ -32,7 +32,7 @@ Translate findings back into a choice or action. “The richer lighting made tur
 
 Compare the request with itself, earlier decisions and what the product already does. Look for wishes that can't both hold, such as simple with everything included, offline with everyone seeing changes at once, or open to anyone with private records. A relaxed standard that contradicts an earlier promise counts too.
 
-First look for a design that honors both. If there is none, put the two statements side by side in their words, show what each means for one example and recommend one. “You asked for it to work without signal and for everyone to see bookings straight away. In the van it can do one of those. I'd let the van pencil a booking in and confirm it when it's back online.” Continue on what doesn't depend on the answer. Never settle it silently.
+First look for a design that honors both. If there is none, put the two statements side by side in their words, show what each means for one example and recommend one. “You asked for it to work without signal and for everyone to see bookings straight away. In the van it can do one of those. I'd let the van pencil a booking in and confirm it when it's back online.” Build the one you recommend and say so when you show it. Never settle it silently.
 
 ## Learn from corrections
 

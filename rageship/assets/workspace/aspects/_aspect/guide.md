@@ -2,7 +2,7 @@
 
 One section per practice. Split by topic into more files in this folder before any file passes 200 lines, and list them in the contract.
 
-## ID — Name the practice
+## ID: Name the practice
 
 - Status and basis (primary source, standard, provider requirement, recommendation or provisional recall)
 - Source row in `sources.md`, applicability to this environment and the decision it informed

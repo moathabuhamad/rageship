@@ -33,4 +33,4 @@ Answer the ones that apply. Take a sensible default for the rest and raise the o
 
 ## What can wait for launch
 
-Real sign-in, account management, live messages and a server the creator can't open usually wait. Note them for launch and don't build them beside the first version. Sample people stand in for them. Build sign-in early if the creator wants to try it. Enforce what each person may do from the start, and keep that separate from how they're identified, so real sign-in can replace the switch. Say once what's simulated and what launch will add.
+Real sign-in, account management, live messages to other people and a server the creator can't open usually wait. Note them for launch and don't build them beside the first version. Sample people stand in for them. Build sign-in early if the creator wants to try it. Enforce what each person may do from the start, and keep that separate from how they're identified, so real sign-in can replace the switch. Say once what's simulated and what launch will add.
