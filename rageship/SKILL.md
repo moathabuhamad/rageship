@@ -27,7 +27,7 @@ Build the smallest product that does the whole job, and finish it well. Cover ev
 
 Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Find who else will use it, on what device and the one thing that must never go wrong. Look for what would prove your reading wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
 
-If others will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose and raise it when you show the result. Ask first only when no default would give them something worth trying.
+If others will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose. When a rule could be read two ways, take the reading that stops the trouble they described. Raise both when you show the result. Ask first only when no default would give them something worth trying.
 
 ### 2. Decide how they'll open and use it
 
@@ -49,7 +49,15 @@ Never sit waiting for a check. Give anything slower than ten seconds a time limi
 
 ### 4. Use it, then try to break it
 
-Reread their message. Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. Ask what someone who has done this job for years would miss and what takes more presses than it should. Fix up to three that stop or slow the job. Suggest new extras in the reply instead of adding them now.
+Reread their message. Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. Then make the slips an ordinary day brings.
+
+- Look someone up with the name spelled wrong.
+- Mark the wrong one done, close the product, come back and put it right.
+- Type a wrong date or price, then correct it a day later. Whatever depends on it follows.
+- Leave a box empty.
+- Enter something that began months ago.
+
+Fix whatever stops or slows the job. Suggest new extras in the reply instead of adding them now.
 
 If others will rely on it, walk a bad day too, as each kind of person, including one who should be refused. Then open [code review](references/experts/code-review.md) and go through it once. Before the creator sees it, fix what could harm someone or make the next change risky. Then stop.
 

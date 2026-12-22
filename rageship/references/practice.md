@@ -26,7 +26,7 @@ Made-up examples prove the idea. Their own list, saved, starts solving the probl
 
 The second one needs all of these.
 
-- **A short start.** Ask only for what's needed to begin, then point to the first thing to add. No passwords. When it matters who did what, ask for a name as they save and remember it. Say that's on trust. Keep a list of people only when different people do different steps.
+- **A short start.** Ask for what every later entry needs, such as prices. Show the rules you guessed as filled-in answers they can change. That same page is the settings afterwards. Then point to the first thing to add. No passwords. When it matters who did what, ask for a name as they save and remember it. Say that's on trust. Keep a list of people only when different people do different steps.
 - **It stays.** Everything is there after closing, reopening, a sudden stop and starting it twice.
 - **A copy.** One button saves a copy to keep elsewhere. Another brings it back. Remind them when the last one is old.
 - **Mistakes.** They can correct an entry and erase a person for good.

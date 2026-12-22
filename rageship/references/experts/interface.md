@@ -16,6 +16,8 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - When the answer is no, offer the nearest yes and let them take it from there. That goes for changing something as well as adding it.
 - Show the number people decide on. One total that mixes different kinds misleads.
 - Make each list for the moment it's used. A morning list covers everything due that day.
+- If the product asks for a detail, it uses it. A tick or an “all clear” never hides something they typed.
+- Searching for a person or thing forgives a small misspelling.
 - Say only what happened. A finish message counts what was done, not what was planned.
 - Design for the thirtieth time as well as the first. Let people skip what they already know and change the pace.
 - When people make or choose something with it, what it makes matters most. Make that convincing before anything else, start them from several finished examples and offer the range an ordinary session needs.

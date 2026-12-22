@@ -1,6 +1,6 @@
 # Expert: code design
 
-Good code makes the next change small, safe and easy to find. Write the least code that keeps the promises. Aim for under three thousand lines, styles and checks included. Count them when the main action works and again when the screens do. If it's heading past that, cut an action or merge two forms before writing more.
+Good code makes the next change small, safe and easy to find. Write the least code that keeps the promises. Aim for under three thousand lines and share them out before you start, such as 600 for rules and saving, 1,300 for screens, 300 for styles and 700 for checks. When a part goes over, find what's written twice or what no step of the job needs.
 
 ## Set the standard first
 
@@ -16,7 +16,7 @@ Rules, storage and screens are usually enough parts for a first version. Add ano
 - **Think one change ahead.** Picture a rule that needs something it doesn't use yet, such as what happened last week or who is asking. It should touch the rule, the call that hands it the facts and the words on screen. If storage would change too, fix the shape now.
 - **Work out the current state from recorded facts,** in one function that returns one named state. Flags that several places must reset will drift apart.
 - **Every change has one way in.** The shared safeguards live there: who may do it, whether the screen was old, whether it was sent before and whether anything is damaged. Each action holds only its own rule. A safeguard copied into each action gets forgotten in some.
-- **One undo for everything.** Keep the whole record from before the last change and offer to put it back, unless something has been saved since. The ordinary edit form fixes a mistake noticed later. Don't add an opposite for each action. Erasing a person clears them from undo too. Only when several devices share the data, put back just what that change touched.
+- **One undo for everything.** Keep the whole record from before the last change and offer to put it back, unless something has been saved since. A mistake noticed later is fixed from the thing's own page. Its state can be set back there, so anything marked done by mistake can be reopened, even weeks later. Don't add a separate opposite for each action. Erasing a person clears them from undo too. Only when several devices share the data, put back just what that change touched.
 - **One form for adding and correcting** the same thing.
 - **Say each thing once.** That covers the list of operations, each kind of input such as money or dates, and each limit. Screens take limits and their wording from the rule.
 - **Keep practice things together.** Sample people, sample data, looks and the choices page sit in one folder. Delete it and the product still runs.
@@ -32,11 +32,11 @@ Rules, storage and screens are usually enough parts for a first version. Add ano
 
 ## Test what people rely on
 
-Keep two sets. The quick one covers rules, saving and requests, and finishes in seconds. Run it after each change. The screen one follows each main task once and presses every control that changes something. Run it when the screens settle and again after the last fix.
+Keep two sets. The quick one covers rules, saving and requests, and finishes in under ten seconds. Cut it down the first time it doesn't. Run it after each change. The screen one follows each main task once and presses every control that changes something. Run it when the screens settle and again after the last fix.
 
 - Take the expected result from what the creator asked for, never from the code.
 - Try each number in a rule at its limit and one step past it, each kind of person and each exception.
-- For anything shared, booked or counted, run random valid actions from a saved seed, including undo and screens opened several steps ago. After each one, check that the main promise still holds.
+- For anything shared, booked or counted, run random valid actions from a saved seed for a second or two, including undo and screens opened several steps ago. After each one, check that the main promise still holds.
 - After a save, reopen and compare.
 - Wait for what a person would see, never for a fixed time. Give every wait an end, and the whole run one too.
 - Start each check from its own small saved data, on the screen it tests. None may depend on an earlier one passing. Go through the whole job once.
