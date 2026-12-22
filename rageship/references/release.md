@@ -2,6 +2,8 @@
 
 Classify the actual behavior, users and data. Apply the highest relevant tier to the affected operation. Respect stricter project or industry requirements. These are engineering defaults, not legal determinations.
 
+**Private first use isn't a release.** That means one owner, one computer and nothing another device can reach. The practice playbook says what it needs. Classify again before it goes online, reaches a second device or sends anything. Hold any part that takes card, health or password details, or could harm someone's safety, money or rights.
+
 | Exposure | What to finish | Before live use |
 | --- | --- | --- |
 | 1 · Local toy or static content without sensitive data, tracking or accounts | Open the result, exercise the requested path and undo. Inspect the exact files to share. | Check rights, outbound links and the artifact for secrets. Identify the previous build or removal path. A solo builder can finish. |
@@ -12,13 +14,13 @@ Hosting a payment page elsewhere does not remove other risks. Reassess when the 
 
 ## Before asking to release
 
-Trace required outcomes, preserved behavior, rules and practices to candidate checks. Judge the integrated experience separately against the held-back scenarios. Show the exact version for any unresolved creative decision that affects release. A technical pass cannot settle taste. Optional ideas outside the agreed scope never become release gates. Every required scenario must be satisfied before a tier 2 or tier 3 release. Raise every open business decision with the creator before asking to release. Hold the release while a required check is failed or unchecked, or while an `OPEN:` marker remains on anything it depends on.
+Trace required outcomes, preserved behavior, rules and practices to candidate checks. Show the exact version for any unresolved creative decision that affects release. A technical pass cannot settle taste. Optional ideas outside the agreed scope never become release gates. When held-back scenarios exist, every required one must be satisfied before a tier 2 or tier 3 release. Raise every open business decision with the creator before asking to release. Hold the release while a required check is failed or unchecked, or while a question it depends on is still open in the notes.
 
 Review recorded risks, including `.rageship/state/risks.md` when present. With the release question, tell the creator each open risk or deferred item that could affect the people using the product, in plain words. A risk they accept is recorded with the date.
 
 ## Release sequence
 
-1. Replace preview stand-ins the live product relies on, such as the sample-person switch, simulated messages and made-up data. Confirm the switch cannot be reached. Repeat the access checks with real sign-in.
+1. Replace preview stand-ins the live product relies on, such as the sample-person switch, simulated messages and made-up data. Confirm the switch cannot be reached. Carry over what the creator already entered and check it arrived. Repeat the access checks with real sign-in.
 2. Recheck changing industry and platform rules, affected tests and the release contents. Confirm recovery, effective permissions, auto-deploy settings, destination and visibility. Resolve failures and rerun before relying on a check.
 3. Tie a recognizable preview name to the exact artifact or commit internally. Ask for explicit approval if absent. “Publish the Saturday page you just tried to your public workshop site? Anyone with the link will be able to book.” Include costs, data effects and important limitations. Reconfirm if build, destination, audience or impact changes.
 4. Deploy through the approved path. Compare the platform's recorded version to the candidate. Verify access and the primary journey with safe data. Check health and performance.

@@ -4,7 +4,6 @@
 - Industry, audience, actual workflow and what must stay unchanged
 - Real example, handoff and most consequential exception
 - Relevant versions, location, risk and open decisions
-- Aspects this raises, to carry into the aspect map
 
 ## D1 — Name the behavior
 

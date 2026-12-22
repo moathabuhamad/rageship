@@ -1,34 +1,23 @@
 # Show choices people can react to
 
-Use this when nothing has been accepted yet and taste is open, when the creator says they don't know, when worthwhile features are missing from the request or when a business rule has real alternatives. Follow a clear direction directly. Skip it for a small edit.
+People recognize what they want faster than they can describe it. Use this when the creator is unsure, when the look is the point or when they ask to see alternatives. When the direction is clear, build it. Name the rules you guessed and a useful feature in the reply, and offer to show them side by side.
 
-People recognize what they want faster than they can describe it. Put the choice in front of them and let them react.
+## What to show
 
-## Decide what to show
+- **Rules.** Show what happens to the same example under each answer. “A $4,000 order goes through on one yes today. With a second yes above a limit, it would wait for finance.” Let them change the few numbers most likely to be wrong on a screen in the product.
+- **Features.** Useful things people in this field usually need that they didn't mention. For each, give one ordinary moment when it matters and what it costs. “When a manager is on holiday, someone else can answer for them. I'd add this before your team uses it.”
+- **Looks.** Pick one good look when they haven't raised taste, and say it can change. When they say they don't know what they want, or the look is the point, show two or three directions anyone can tell apart by layout, density and mood. Use the same real screen and data. Make each one a short set of layout, colors, type and spacing, so no screen mentions a look. After a version is accepted, vary one thing.
 
-- **Looks.** Two or three directions that differ in ways anyone can see, such as density, layout and mood. Show the same real screens or scene with the same data. Before a version is accepted, distinct directions teach more than small variations. Afterwards vary one thing.
-- **Features.** Capabilities people in this field usually need that the creator didn't mention. Say what each does in their words, one ordinary moment when it matters and what it adds in effort, cost or upkeep. Mark each as included, suggested or left out, with your recommendation. “When a manager is on holiday, someone else can answer for them. I'd add this before your team uses it.”
-- **Rules.** Business decisions you had to assume. Show what happens to the same example under each answer. “A $4,000 order goes through on one yes today. With a second yes above a limit, it would wait for finance.”
+Three rules and three features is plenty. Mark your recommendation and what the product does today. Suggesting isn't building. Label anything that doesn't exist yet and build it once they pick it. Include what an earlier promise needs, and say so.
 
-Show the choices that change the product most. About three looks, five suggested features and three rules is plenty at once. Say how many others are waiting and keep them in the [brief](../assets/workspace/product/brief.md). For a small personal product, choose one sensible look unless they raise taste, and suggest a feature or two in a sentence.
+## Where to show it
 
-Suggesting is not building. A picture, a short mock or a worked example is enough. Label anything that doesn't exist yet. Build a suggestion once the creator picks it. Essentials for a promise they already made belong in scope, so include them and say so.
-
-## Put it in front of them
-
-Use the lightest surface that lets them judge. That might be a switch inside the private preview, one local page, a comparison scene beside the original or a selectable question in the host. When none is available, use a short labeled list. They should be able to open it themselves without a terminal. Never claim a gallery or control exists unless it does.
-
-- Take pictures from the actual candidate. Keep data, viewport, lighting, route and sound level the same across options.
-- Use short stable labels everywhere. Give each a one-line difference in text. Support keyboard, touch and narrow screens.
-- Show the current version first when there is one, with a way to keep it. Mark your recommendation without selecting it for them.
-- Tie each option to its revision. Try every option and the way back before sharing.
+Use one plain page beside the product that opens without a terminal. Keep it out of the product's code. Take its pictures from the final version. If the choice moves or makes sound, let them switch it in the product instead. For a small personal product, a sentence in the reply is enough.
 
 ## Use the reaction
 
-Point to the board in the reply without repeating what's on it. Ask about the one choice that matters most.
+Mention the page in the reply. Ask about the one choice that matters most.
 
-Accept any answer, including “none”, “what's the difference?” and “B with A's colors”. A mix is a new candidate. Trying an option is not keeping it. Picking a look leaves features and rules undecided. No choice here authorizes publishing or spending.
+Accept any answer, including “none”, “what's the difference?” and “B with A's colors”. A mix is a new version. Trying an option isn't keeping it. Picking a look leaves features and rules undecided. Nothing here authorizes publishing or spending.
 
-Record the answer once and don't ask again unless something it relied on changes. When they don't answer, continue on the reversible default and say which one you used. Once a look is kept, remove the others from the product and keep them recoverable.
-
-Bring the board back when a new feature opens real alternatives or an accepted version makes the next choice visible.
+Record the answer once and don't ask again unless something it relied on changes. Without an answer, carry on with the default and say which one you used. Once a look is kept, take the others out of the product and keep them recoverable.

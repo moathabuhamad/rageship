@@ -1,16 +1,33 @@
-# Sweep for the cases nobody mentions
+# Settle what each action does on a bad day
 
-Most surprises come from an ordinary part meeting an unusual condition. People rarely think to mention these, so asking more questions won't find them. Go through them privately before building and again on the candidate.
+Most surprises come from an ordinary action meeting an ordinary disruption. People rarely mention these. A sweep done in your head gets forgotten in some of the actions, so write it down before the code. Never show the creator the list.
 
-## Run the sweep
+## List the actions
 
-1. Settle the setting first. Who else can see or change this? Is it one device or many, one group or several kept apart? Skip conditions that can't occur. A private toy may need only saved work, input and undo.
-2. List the parts already in scope, such as screens, actions, records, files and connections. Don't add new ones.
-3. Match each part with the conditions below that it can meet.
-4. Settle each match in one of three ways. Handle it and check it, assume a sensible default and write down why, or leave it out on purpose. Keep the reasons short and beside the rule or check they affect.
-5. Ask the creator only about facts of their world or choices that change what people experience. Put those on the choice board. Decide the rest yourself.
+Skip this for a toy that saves nothing. For a personal product, list only the actions that could lose work.
 
-Spend the effort where a miss would lose work, money, trust or access. Never show the creator the list.
+Write one row for each action that changes something, as a table at the top of one test file. Include the quiet ones, such as undo, cancel, edit, settings and import. If a row serves nothing the creator asked for and no promise needs it, leave that action out of the product.
+
+For each row, settle who may do it, every number in its rule and what happens in these situations. Where one can't occur, say why.
+
+- **Old screen.** They opened it, someone did something else to the same thing, then they saved.
+- **Sent twice.** The answer got lost, so they sent it again.
+- **Sent corrected.** The answer got lost, and they changed something before sending again.
+- **Damaged.** One field is missing, the wrong kind or far too big.
+- **Changed later.** Something behind it changed afterwards, such as a price, a date or one more person. What was worked out from it is worked out again, or says it's out of date.
+- **Taken back late.** Something else happened before it was undone. Nobody drops out of the record because of it.
+
+Under the table, list what the product tells people as fact, such as a yes, a warning or a total. Give each a case where it should appear and a close one where it shouldn't.
+
+## Turn the list into one check
+
+Have that file run every row through every situation on one small day of data and compare everything people can see before and after.
+
+- “Saved” when the change isn't there is a failure. So is a refusal for some other reason.
+- An action the product offers but the table lacks is a failure.
+- Where the screen says yes, do it and see it accepted. Where it warns, carry on and see the trouble arrive.
+
+Look through the conditions below for anything the rows missed. Handle it, take a sensible default or leave it out on purpose. Spend the effort where a miss would lose work, money, trust or access. Ask the creator only about facts of their world.
 
 ## Conditions
 
@@ -29,8 +46,4 @@ Spend the effort where a miss would lose work, money, trust or access. Never sho
 - **Access.** A direct link, search, export or notification that shows more than the screen would.
 - **Generated content.** An answer that is malformed, invented or confidently wrong. A consequential step taken without a person.
 
-Add conditions from the field and the chosen technology. When a defect gets through and nothing here describes it, record the condition with the project's checks so the next sweep includes it.
-
-## On the candidate
-
-Provoke the consequential ones through the real entry point. Compare what happens with what you settled. Report anything left out that could surprise the people using the product.
+Add conditions from the field and the chosen technology. When a defect gets through and nothing here describes it, note the condition with the project's checks.

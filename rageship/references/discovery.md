@@ -16,11 +16,11 @@ Listen for what the creator takes for granted as well as what they ask for. Peop
 
 ## Decide how to tell
 
-Before building, define an observable result, what must stay and the costliest ordinary failure with recovery. For shared or consequential work, or separate judging, prepare the [held-back scenarios](../assets/workspace/scenarios/CONTEXT.md) before the affected implementation. Give builders outcomes and constraints only.
+Before building, define an observable result, what must stay and the costliest ordinary failure with recovery. When someone who didn't build it will judge the result, prepare the [held-back scenarios](../assets/workspace/scenarios/CONTEXT.md) first and give builders outcomes and constraints only.
 
 When useful, compare the same task with how it's done today. Let someone try it without coaching. Look for the step where they hesitate, need help or repeat work. A shorter form may still leave just as many calls. Use existing evidence or a simple observation. A creator finishing a scene can be enough. Don't add tracking or services to find out.
 
-Keep reusable direction in the [brief](../assets/workspace/product/brief.md). For lasting workflow rules and obligations use the [domain record](../assets/workspace/product/domain.md) or equivalent. Give each a stable ID, basis, date, scope, exception, consequence and check. Revisit only affected rules when evidence changes. A preview can settle taste but cannot certify professional practice.
+Record each rule you settle with who decided it or where it came from, its exception and its check. Revisit only affected rules when evidence changes. A preview can settle taste but cannot certify professional practice.
 
 ## When automation would help
 

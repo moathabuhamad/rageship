@@ -1,21 +1,29 @@
-# Project route
+# Project notes
 
-Keep only routes that exist. Use exact relative paths. Keep current status in its own record. Stay under 80 lines.
+For the next session. About a page. Check it against the real files before relying on it.
 
-- What the product is and who uses it
-- Current work, environment limits and open decisions in `state/now.md`
+- What the product is, who it's for and the moment it should make better
+- What must never go wrong and what must stay as it is
+- How to open the current version and its revision
+- Last version the creator kept, and how to get it back
 
-| To do this | Open | Then read |
-| --- | --- | --- |
-| Understand the product or a rule | `product/` | `brief.md`, then the rules you need in `domain.md` |
-| Find a familiar feature and its check | `product/` | Feature map in `brief.md` or the index it points to |
-| Build or review one aspect | `aspects/<aspect>/` | its `CONTEXT.md`, then only what its Inputs name |
-| Change the code or see how it fits together | `aspects/architecture/` | `overview.md` |
-| See why something was chosen | `decisions/` | the decision the aspect map points to |
-| Pick up or integrate an assignment | `work/<unit>/` | its `CONTEXT.md`, then the report if returned |
-| Judge a candidate as a user would (verification only) | `scenarios/` | its `CONTEXT.md`, then `scenarios.md` |
-| Resume, try or restore a version | `state/` | `now.md`, then applicable results in `checks.md` for verification |
-| See what could go wrong or was left undone | `state/` | `risks.md` |
-| Run, release or recover the live product | `aspects/operations/` | its `CONTEXT.md`, then `release.md` or `runbook.md` |
+## Decided and assumed
 
-Point directly to active contracts and unresolved `OPEN:` decisions. Omit unused rows.
+| Rule, choice or preference, in their words | Who decided, or assumed and raised on date |
+| --- | --- |
+| | |
+
+## Where it stands
+
+- What was checked on this version and what happened
+- What's pretend or unchecked, known problems and what they could do to people
+- The question waiting for the creator and the default in use
+- What launch will need, and the next thing to do
+
+## Other records
+
+Add a row only when the record exists. Older projects may have more. Use exact relative paths.
+
+| To do this | Read |
+| --- | --- |
+| Change the code | `../README.md`, then `aspects/architecture/overview.md` or `guide.md` if there is one |

@@ -2,9 +2,9 @@
 
 Keep the preview local until release is requested. Assume no host, store or channel. Prefer a target the creator already owns when it meets the requirements below.
 
-## Build the guide
+## Keep three records
 
-The guide holds the route and why it was chosen. Three more records sit beside it, each from the kit and each written from what has actually worked.
+Put them in `.rageship/aspects/operations/`. Write each from what has actually worked.
 
 - [`environments.md`](../../assets/workspace/aspects/operations/environments.md): what runs where, whose account it is, what it costs, where configuration and secrets live and who can reach it. Names and locations only.
 - [`release.md`](../../assets/workspace/aspects/operations/release.md): the steps to release and to roll back, so anyone following them gets the same result.
@@ -12,8 +12,8 @@ The guide holds the route and why it was chosen. Three more records sit beside i
 
 ## Choose where it runs
 
-1. Derive what delivery has to provide from the domain brief and practice guides. Consider the kind of artifact, who reaches it and how, shared durable state, data location, expected load, budget, and any review or eligibility rules of a store or platform.
-2. Research current candidates in their own documentation, pricing and terms on the day of the decision. Follow practice research. Record version and date.
+1. Derive what delivery has to provide from the project notes. Consider the kind of artifact, who reaches it and how, shared durable state, data location, expected load, budget, and any review or eligibility rules of a store or platform.
+2. Research current candidates in their own documentation, pricing and terms on the day of the decision. Record version and date.
 3. Before choosing, verify in those sources that the route gives the creator:
    - an account and data they own, with a way to export and leave
    - release of one identified build and a return to the previous one

@@ -1,32 +1,32 @@
 # Expert: code review
 
-Review the code itself before offering a version made of several files, and again on each substantial change. A working preview with passing checks can still be unsafe to change.
+Review the code before offering a first version, and after a change to a rule, saved data or access. Passing checks only cover what the builder thought of.
 
 ## Who reviews
 
-Prefer someone who didn't write it. Builders tend to test what they already thought of. When helpers are allowed and other people will rely on the product, give one of them this playbook, the code, the product rules and how to run it. Leave out the builder's reasoning and opinion of the result. The reviewer works on a scratch copy and returns findings. The builder fixes them.
+Prefer someone who didn't write it. When helpers are allowed and others will rely on the product, give one of them this playbook, the code, the product's rules, the action list and how to run it. Leave out the builder's opinion. The reviewer works on a scratch copy and returns findings. The builder fixes them.
 
-Working alone, finish building first. Then start a separate pass from the files, not from memory of writing them. Choose what to break from the list of rules, screens and buttons, and include the ones you don't remember testing. Say it was self-reviewed.
+Working alone, finish building first and start again from the files, not from memory. Say it was self-reviewed.
 
 ## The pass
 
-1. **Start clean.** Copy only what the project would share, then install, build and run every check from its recorded steps. A tool or setting that was never written down fails here.
-2. **Read as the person inheriting it.** Open every changed source file. Look for a function doing several jobs, a line too dense to follow, a name that hides its purpose, a rule worked out in two places, a limit or step typed into screen wording and sample data that the real product depends on.
-3. **Rehearse the next change.** Pick a likely one from the brief, such as another approval step, a second location or a new price rule. Make it roughly in the scratch copy. Count the places it touched and note what broke without a check noticing. If one rule needs edits all over, improve the structure now. Throw the rehearsal away.
-4. **Break it on purpose.** One at a time, move a limit by one, remove a permission, let one person act twice and make a filter or total wrong. Remove a main button, then a quieter one such as undo, cancel or edit. Make a save report success without saving, including in settings. Drop a rule from one of the paths that needs it. A check should fail each time, for that reason. Strengthen the ones that don't. Run the whole set a few times and fix any check that fails at random.
-5. **Push on the edges.** Send each entry point something malformed, too long and too many. It should refuse that one, say why and keep working for everyone else. Input is never cut silently. Have two people change different parts of the same thing, in both orders, from screens opened earlier. Neither change may vanish. Repeat a request after its answer was lost, once unchanged and once corrected. If the product runs as a service, start a second copy on the same data. Confirm that an unexpected error leaves enough detail to trace.
-6. **Compare it with what was meant.** Follow each rule past the moment it is first applied. An approval at one price says nothing about a higher one. A person who approved, booked or owns something may leave. Search and reports should still find what they did.
+Go through it once, in this order.
 
-For a small single-file product, read it once and do steps 4 and 5 on whatever would hurt most.
+1. **Read it and shrink it.** Open every file as the next developer. Fix any name or function you had to read twice. Name what the creator can do because of each file. Remove any without an answer, along with unused options, dead code and layers that only pass a call along. Search for the condition behind each main rule. If two places decide it, keep one. Never shrink by dropping a safeguard, a test of a rule or something they asked for, or by crowding lines.
+2. **Press everything.** Have the screen checks note each control they see and each one they press, then print the ones never pressed. Press those, reopen and look for the effect. Press each saving button twice, fast. Fill forms in an unusual order. Remove a control that isn't worth checking.
+3. **Spoil a save.** Open the same thing twice, change the same part in both and save both. Refuse a save, then lose its answer. Nothing vanishes without a word, the screen never says it's saved when it isn't, and what was typed stays.
+4. **Follow each rule past its first use.** Change, extend, undo and restore must obey it too. An approval at one price says nothing about a higher one. A person who booked or approved something may leave.
+5. **Break it on purpose.** In one scripted pass on a scratch copy, plant six faults, one at a time, in the actions you gave least thought to. Break one action's own behavior, never a shared safeguard, because any other check would notice that. Run only the quickest checks that should notice. Strengthen what missed and replay just that one. Do this in the background while you write the README.
+6. **Start clean, once.** On the final version, copy only what the project would share, leaving out saved data and anything the steps recreate. Install it from the written steps and run the check command. If a check fails there but passed before, repeat just that check until you know why.
+
+For a small personal product, do steps 1, 2 and 6. After a later change, keep each step to what it touches and do 6 only if setup changed.
 
 ## Act on the findings
 
-Record each with its location, what it could do to people or their data and a way to show it. Reproduce it before fixing it. Rank them.
+Reproduce a finding before fixing it. Fix the cause and rerun the checks it affects. Removing a check or loosening a rule only hides it.
 
-- **Harm.** Someone could lose work, see or do what they shouldn't, or trust a wrong answer. Fix before anyone tries the version.
-- **Risky to change.** The next change is likely to break something. Fix before Keep.
-- **Tidiness.** Leave it to the formatter and linter, or skip it.
+- **Harm.** Someone could lose work, see or do what they shouldn't, or trust a wrong answer. Fix it before anyone tries the version. If you can't, take out the part that causes it and say so. Never offer a version with a known harm, however many rounds it has taken.
+- **Risky to change.** Fix it now too. After two rounds, record what's left in the project's notes and move on.
+- **Tidiness.** Leave it to the formatter and linter.
 
-Fix the cause and rerun the checks that apply. Removing a feature, loosening a rule or silencing a warning only hides a finding. After two rounds, put what remains in the project's risks and move on. Keep the creator's first look moving by saving the second group for Keep.
-
-Tell the creator only what it means for them. “Before you tried it, I had the code checked separately. That turned up a way to order more than was approved, and it's fixed.”
+Tell the creator only what it means for them. “I found a way to order more than was approved, and fixed it before you tried it.”

@@ -16,9 +16,9 @@ Name the current files to change separately from the reference material. Replace
 
 | Source | Location | Scope | Why |
 | --- | --- | --- | --- |
-| Product direction | `../../product/brief.md` | revision, applicable outcome and preference IDs, preservation constraints | What must change and stay |
-| Domain rules | `../../product/domain.md` | rule IDs and revision | What must be true |
-| Aspect contract and guide | `../../aspects/<aspect>/` | practice IDs | How to do it here |
+| Product direction | `../../CONTEXT.md` or `../../product/brief.md` | the parts that apply | What must change and stay |
+| Rules | `../../../README.md` or `../../product/domain.md` | the rules it touches | What must be true |
+| Specialist guide | `../../aspects/<aspect>/` | the parts that apply | How to do it here |
 | Decisions | `../../decisions/NNN-title.md` | whole file | What is already settled |
 | Earlier work | `../<unit>/output/report.md` | named section | What this builds on |
 
@@ -35,7 +35,7 @@ Never list `../../scenarios/` here. Exclude case details and judging notes from 
 
 | Artifact | Location | Format |
 | --- | --- | --- |
-| The change | Owned paths, on an isolated copy or branch | Code and tests named with rule and practice IDs |
+| The change | Owned paths, on an isolated copy or branch | Code, and tests named in plain words for the rule they protect |
 | Report | `output/report.md` | Results by ID, gaps and challenges |
 
 ## Check

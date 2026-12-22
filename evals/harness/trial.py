@@ -1,0 +1,418 @@
+#!/usr/bin/env python3
+"""Build and judge matched pairs, one with RageShip and one without.
+
+    trial.py build  CASES RUNS [case ...] [--arm skill|none] [--jobs N]
+    trial.py judge  CASES RUNS [case ...] [--jobs N]
+    trial.py replay CASES RUNS [case ...] [--jobs N]
+    trial.py reseat CASES RUNS
+    trial.py count  CASES RUNS
+
+Every build and judge is a new session. It sees one neutral folder and can't
+reach this repository, the case file, another run or whoever started it.
+"""
+
+import argparse
+import concurrent.futures as futures
+import hashlib
+import json
+import os
+import pathlib
+import random
+import re
+import shutil
+import subprocess
+import sys
+import threading
+import time
+import uuid
+
+HERE = pathlib.Path(__file__).resolve().parent
+REPOSITORY = HERE.parent.parent
+SKILL = REPOSITORY / "rageship"
+ARMS = ("none", "skill")
+TOOLS = "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch,Skill"
+BUILD_LIMIT = 90 * 60
+JUDGE_LIMIT = 60 * 60
+# A session must not learn who started it or read that conversation.
+HIDDEN_VARIABLES = (
+    "CLAUDECODE",
+    "CLAUDE_CODE_USER_EMAIL",
+    "CLAUDE_CODE_SESSION_ID",
+    "CLAUDE_CODE_CHILD_NOTES_DIR",
+    "CLAUDE_CODE_MESSAGING_SOCKET",
+    "CLAUDE_CODE_MESSAGING_TOKEN",
+    "CLAUDE_ADDITIONAL_DIRECTORIES",
+    "CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD",
+)
+HIDDEN_FOLDERS = ("/home/user", "/root/.claude/projects", "/root/.claude/file-history")
+# The judges' second seat uses another model, so one model's taste can't decide a pair.
+# Name it in this variable, as the `claude` command would take it.
+SECOND_JUDGE = "TRIAL_SECOND_JUDGE"
+
+DESK = "/home/judge/work"
+
+ports_lock = threading.Lock()
+next_port = 41000
+
+
+def take_ports():
+    """Give each session its own block of ports, because they share a network."""
+    global next_port
+    with ports_lock:
+        first, next_port = next_port, next_port + 20
+    return f"{first} to {first + 19}"
+
+
+def isolated(folder, home, command):
+    """Wrap a command so that `folder` appears as `home` and private folders are empty."""
+    temporary = folder.parent / "tmp"
+    temporary.mkdir(exist_ok=True)
+    steps = [f"mkdir -p {home}", f"mount --bind '{folder}' {home}"]
+    steps += [f"mount -t tmpfs none {path}" for path in HIDDEN_FOLDERS if os.path.isdir(path)]
+    # /tmp goes last: it holds the runs themselves.
+    steps += [f"mount --bind '{temporary}' /tmp", f"cd {home}", 'exec "$@"']
+    script = " && ".join(steps)
+    return ["unshare", "--mount", "--pid", "--fork", "--mount-proc", "sh", "-c", script, "sh", *command]
+
+
+def session(folder, home, prompt, system, log, limit, extra=()):
+    """Run one session to its end. Keep everything it received, did and said."""
+    environment = {k: v for k, v in os.environ.items() if k not in HIDDEN_VARIABLES}
+    command = ["claude", "-p", "--output-format", "stream-json", "--verbose"]
+    command += ["--permission-mode", "auto", "--setting-sources", "project", "--strict-mcp-config"]
+    command += ["--no-session-persistence", "--session-id", str(uuid.uuid4()), "--tools", TOOLS, *extra]
+    if system:
+        command += ["--append-system-prompt", system]
+    started = time.time()
+    with open(log, "w") as output, open(f"{log}.err", "w") as errors:
+        process = subprocess.Popen(
+            isolated(folder, home, command), stdin=subprocess.PIPE, stdout=output, stderr=errors, env=environment, text=True
+        )
+        try:
+            process.communicate(prompt, timeout=limit)
+            ended = "finished"
+        except subprocess.TimeoutExpired:
+            process.kill()
+            process.wait()
+            ended = "time limit"
+    result = next((row for row in reversed(read_log(log)) if row.get("type") == "result"), {})
+    return {
+        "ended": ended if result else f"{ended}, no reply",
+        "error": result.get("is_error", not result),
+        "minutes": round((time.time() - started) / 60, 1),
+        "tokens_written": sum(m.get("outputTokens", 0) for m in result.get("modelUsage", {}).values()),
+        "models": sorted(result.get("modelUsage", {})),
+        "reply": result.get("result", ""),
+        "answer": result.get("structured_output"),
+    }
+
+
+def read_log(path):
+    rows = []
+    for line in open(path):
+        try:
+            rows.append(json.loads(line))
+        except ValueError:
+            continue
+    return rows
+
+
+def skill_hash():
+    digest = hashlib.sha256()
+    for path in sorted(SKILL.rglob("*.md")):
+        digest.update(str(path.relative_to(SKILL)).encode() + b"\0" + path.read_bytes() + b"\0")
+    return digest.hexdigest()
+
+
+def build(case, arm, runs):
+    place = runs / case["id"] / arm
+    if (place / "build.json").exists():
+        return f"{case['id']} {arm}: already built"
+    project = place / "project"
+    project.mkdir(parents=True)
+    subprocess.run(["git", "init", "-q", str(project)], check=True)
+    message = case["message"]
+    if arm == "skill":
+        shutil.copytree(SKILL, project / ".claude/skills/rageship")
+        message = f"/rageship {message}"
+    system = (HERE / "prompts/builder.md").read_text().replace("{{PORTS}}", take_ports()).strip()
+    record = session(project, "/home/creator/project", message, system, place / "log.jsonl", BUILD_LIMIT)
+    record["skill"] = skill_hash() if arm == "skill" else None
+    (place / "build.json").write_text(json.dumps(record, indent=2))
+    return f"{case['id']} {arm}: {record['ended']}, {record['minutes']} min, {record['tokens_written']} tokens"
+
+
+def hide_origin(text):
+    """Remove the skill's name and links to its notes. Never remove what works or doesn't."""
+    text = re.sub(r"`?\.rageship/[\w./-]*`?", "[removed]", text)
+    return re.sub(r"\.?/?rage-?ship", "[removed]", text, flags=re.IGNORECASE)
+
+
+def clean_copy(case, arm, runs):
+    """Copy all the creator received, without history, agent instructions or the skill's notes."""
+    source, target = runs / case["id"] / arm / "project", runs / case["id"] / "clean" / arm
+    if target.exists():
+        return target
+    shutil.copytree(source, target, symlinks=True)
+    for name in (".git", ".claude", ".rageship", "CLAUDE.md", "AGENTS.md", ".agents", ".cursor"):
+        path = target / name
+        if path.is_dir() and not path.is_symlink():
+            shutil.rmtree(path)
+        elif path.exists():
+            path.unlink()
+    for path in target.rglob("*"):
+        if not path.is_file() or path.is_symlink() or "node_modules" in path.parts:
+            continue
+        try:
+            text = path.read_text()
+        except (UnicodeDecodeError, OSError):
+            continue
+        if re.search("rage-?ship", text, re.IGNORECASE):
+            path.write_text(hide_origin(text))
+    return target
+
+
+def fill(template, values):
+    for key, value in values.items():
+        template = template.replace("{{" + key + "}}", value)
+    return template
+
+
+def judging_folder(case, order, folder, runs):
+    """Lay out both projects as ONE and TWO. Return the values the prompts need."""
+    values = {"MESSAGE": case["message"], "CHANGE": case["change"], "SCRATCH": f"{DESK}/scratch"}
+    values["JOB"] = "\n".join(f"- {step}" for step in case["journey"])
+    (folder / "scratch").mkdir(parents=True)
+    for name, arm in zip(("one", "two"), order):
+        shutil.copytree(clean_copy(case, arm, runs), folder / name, symlinks=True)
+        values[f"PATH_{name.upper()}"] = f"{DESK}/{name}"
+        reply = json.loads((runs / case["id"] / arm / "build.json").read_text())["reply"]
+        values[f"REPLY_{name.upper()}"] = hide_origin(reply).replace("/home/creator/project", f"{DESK}/{name}")
+    return values
+
+
+def ask(folder, prompt, log, schema, model=None):
+    system = (
+        f"Other programs share this computer. Use a network port from {take_ports()} wherever you can choose one, "
+        "and check that what answers is the copy you started. Stop everything you started before you finish."
+    )
+    extra = ["--disable-slash-commands", "--json-schema", (HERE / f"schemas/{schema}.json").read_text()]
+    if model:
+        extra += ["--model", model]
+    return session(folder, DESK, prompt, system, log, JUDGE_LIMIT, extra)
+
+
+def judge(case, question, seat, runs):
+    place = runs / case["id"] / "judges" / f"{question}-{seat}"
+    if (place / "answer.json").exists():
+        return f"{case['id']} {question} {seat}: already judged"
+    # Anything left here is from a run that was cut off before it answered.
+    shutil.rmtree(place, ignore_errors=True)
+    # Both seats of a question use opposite orders. The script picks which goes first.
+    first = random.Random(f"{case['id']} {question}").choice(ARMS)
+    order = (first, ARMS[1 - ARMS.index(first)])
+    if seat == 1:
+        order = order[::-1]
+    folder = place / "work"
+    values = judging_folder(case, order, folder, runs)
+    prompt = fill((HERE / f"prompts/judge-{question}.md").read_text(), values)
+    record = ask(folder, prompt, place / "log.jsonl", question, os.environ[SECOND_JUDGE] if seat else None)
+    record["order"] = order
+    answer = record["answer"]
+    if answer:
+        choice = answer["preference"]
+        record["prefers"] = choice if choice == "tie" else order[("one", "two").index(choice)]
+        (place / "answer.json").write_text(json.dumps(record, indent=2))
+        shutil.rmtree(folder)
+    return f"{case['id']} {question} {seat}: {record['ended']}, prefers {record.get('prefers', 'no answer')}, {record['minutes']} min"
+
+
+def seats(case, runs):
+    """Every valid answer for a pair, with its question and seat."""
+    for path in sorted((runs / case["id"] / "judges").glob("*/answer.json")):
+        yield path.parent.name, json.loads(path.read_text())
+
+
+def in_order(text, order):
+    """Judges saw the pair in either order. Restate a claim as if ONE had no skill."""
+    if tuple(order) == ARMS:
+        return text
+    swap = {"ONE": "TWO", "TWO": "ONE", "/one": "/two", "/two": "/one"}
+    return re.sub(r"\bONE\b|\bTWO\b|/one\b|/two\b", lambda found: swap[found.group()], text)
+
+
+def gather_claims(case, runs):
+    claims = []
+    for seat, record in seats(case, runs):
+        answer, order = record["answer"], record["order"]
+        found = [("fact", f["fact"], f["replay"]) for f in answer["decisive_facts"]]
+        for name in ("one", "two"):
+            found += [("defect", f"{name.upper()}: {d['title']}. {d['effect']}", d["replay"]) for d in answer[name]["defects"]]
+        for kind, claim, steps in found:
+            entry = {"kind": kind, "claim": in_order(claim, order), "steps": in_order(steps, order)}
+            claims.append((seat, entry))
+    # Shuffle so that neither the judge nor the project shows in the order.
+    random.Random(case["id"]).shuffle(claims)
+    return [(seat, {"id": f"c{number}", **entry}) for number, (seat, entry) in enumerate(claims, 1)]
+
+
+def replay(case, runs):
+    place = runs / case["id"] / "replay"
+    if (place / "answer.json").exists():
+        return f"{case['id']}: already replayed"
+    shutil.rmtree(place, ignore_errors=True)
+    folder = place / "work"
+    values = judging_folder(case, ARMS, folder, runs)
+    claims = gather_claims(case, runs)
+    (folder / "scratch/claims.json").write_text(json.dumps([entry for _, entry in claims], indent=2))
+    for name in ("one", "two"):
+        (folder / f"scratch/reply-{name}.txt").write_text(values[f"REPLY_{name.upper()}"])
+    record = ask(folder, fill((HERE / "prompts/replay.md").read_text(), values), place / "log.jsonl", "replay")
+    if record["answer"]:
+        record["claims"] = [{"seat": seat, **entry} for seat, entry in claims]
+        (place / "answer.json").write_text(json.dumps(record, indent=2))
+        shutil.rmtree(folder)
+    return f"{case['id']}: {len(claims)} claims, {record['ended']}, {record['minutes']} min"
+
+
+def replayed(case, runs):
+    path = runs / case["id"] / "replay/answer.json"
+    if not path.exists():
+        return None
+    record = json.loads(path.read_text())
+    return record["claims"], {c["id"]: c for c in record["answer"]["claims"]}
+
+
+def harm(case, runs):
+    """Count separate causes of harm that happened in each arm."""
+    found = replayed(case, runs)
+    if not found:
+        return None
+    verdicts = found[1].values()
+    separate = [v for v in verdicts if v["kind"] == "harm" and not v["same_as"]]
+    return {arm: sum(v[name] == "yes" for v in separate) for arm, name in zip(ARMS, ("one", "two"))}
+
+
+def reseat(cases, runs):
+    """A judge whose deciding fact didn't hold is replaced once. Keep the old answer."""
+    for case in cases:
+        claims, verdicts = replayed(case, runs) or ([], {})
+        for seat in sorted({c["seat"] for c in claims if c["kind"] == "fact" and verdicts[c["id"]]["holds"] == "no"}):
+            place = runs / case["id"] / "judges" / seat
+            replaced = runs / case["id"] / "replaced" / seat
+            if replaced.exists():
+                (runs / case["id"] / f"{seat.split('-')[0]}.void").touch()
+                print(case["id"], seat, "failed twice, so this pair can't be a win")
+                continue
+            replaced.parent.mkdir(exist_ok=True)
+            shutil.move(place, replaced)
+            print(case["id"], seat, "needs a new judge")
+            old = runs / case["id"] / "replay"
+            if old.exists():
+                shutil.move(old, replaced.parent / f"replay-before-{seat}")
+
+
+def pair_result(votes):
+    if len(votes) < 2:
+        return "unfinished"
+    if votes.count("skill") >= 1 and "none" not in votes:
+        return "skill"
+    if votes.count("none") >= 1 and "skill" not in votes:
+        return "none"
+    return "neither"
+
+
+def shared_facts(cases, runs):
+    """Tally what the code judges measured the same way in both projects."""
+    tally = {arm: {"faults caught": 0, "faults planted": 0, "changes made": 0, "clean starts": 0} for arm in ARMS}
+    for case in cases:
+        for seat, record in seats(case, runs):
+            if not seat.startswith("code"):
+                continue
+            answer = record["answer"]
+            usable = [f for f in answer["faults"] if "not_applicable" not in (f["one"]["result"], f["two"]["result"])]
+            for name, arm in zip(("one", "two"), record["order"]):
+                tally[arm]["faults planted"] += len(usable)
+                tally[arm]["faults caught"] += sum(f[name]["result"] == "caught" for f in usable)
+                tally[arm]["changes made"] += answer[name]["change"]["works"] == "yes"
+                tally[arm]["clean starts"] += answer[name]["clean_start"]["worked"] == "yes"
+    return tally
+
+
+def count(cases, runs):
+    totals, ratios, firsts, harm_totals = {}, [], [], {arm: [] for arm in ARMS}
+    for case in cases:
+        builds = {}
+        for arm in ARMS:
+            path = runs / case["id"] / arm / "build.json"
+            builds[arm] = json.loads(path.read_text()) if path.exists() else None
+        if not all(builds.values()):
+            continue
+        ratio = builds["skill"]["minutes"] / max(builds["none"]["minutes"], 0.1)
+        ratios.append(ratio)
+        line = [case["id"], *(f"{a} {builds[a]['minutes']} min {builds[a]['tokens_written'] // 1000}k" for a in ARMS), f"x{ratio:.1f}"]
+        for question in ("code", "creator"):
+            votes = []
+            for seat in (0, 1):
+                path = runs / case["id"] / "judges" / f"{question}-{seat}" / "answer.json"
+                if path.exists():
+                    record = json.loads(path.read_text())
+                    votes.append(record["prefers"])
+                    firsts.append(record["answer"]["preference"])
+            void = (runs / case["id"] / f"{question}.void").exists()
+            result = "neither" if void else pair_result(votes)
+            totals.setdefault(question, []).append(result)
+            line.append(f"{question}: {result} {votes}")
+        harms = harm(case, runs)
+        if harms:
+            line.append(f"harm {harms}")
+            for arm in ARMS:
+                harm_totals[arm].append(harms[arm])
+        print(" | ".join(line))
+    for question, results in totals.items():
+        print(question, {r: results.count(r) for r in sorted(set(results))})
+    if ratios:
+        middle = sorted(ratios)
+        half = len(middle) // 2
+        print(f"median time ratio {(middle[half] + middle[~half]) / 2:.2f}")
+    for arm, found in harm_totals.items():
+        print(f"{arm}: {sum(found)} harmful defects, in {sum(n > 0 for n in found)} of {len(found)} products")
+    for arm, facts in shared_facts(cases, runs).items():
+        print(arm, facts)
+    print("judges chose", {r: firsts.count(r) for r in sorted(set(firsts))})
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("action", choices=("build", "judge", "replay", "reseat", "count"))
+    parser.add_argument("cases", type=pathlib.Path)
+    parser.add_argument("runs", type=pathlib.Path)
+    parser.add_argument("only", nargs="*")
+    parser.add_argument("--arm", choices=ARMS)
+    parser.add_argument("--jobs", type=int, default=4)
+    options = parser.parse_args()
+    if options.action == "judge" and not os.environ.get(SECOND_JUDGE):
+        parser.error(f"set {SECOND_JUDGE} to a different model from the first judge's")
+    cases = [c for c in json.loads(options.cases.read_text()) if not options.only or c["id"] in options.only]
+    runs = options.runs.resolve()
+    if options.action in ("count", "reseat"):
+        return {"count": count, "reseat": reseat}[options.action](cases, runs)
+    if options.action == "build":
+        arms = (options.arm,) if options.arm else ARMS
+        work = [(build, case, arm, runs) for case in cases for arm in arms]
+    else:
+        for case in cases:
+            for arm in ARMS:
+                clean_copy(case, arm, runs)
+        # One seat across all cases before the next, so judges running together rarely share a product.
+        chairs = [(question, seat) for seat in (0, 1) for question in ("code", "creator")]
+        work = [(judge, case, *chair, runs) for chair in chairs for case in cases]
+        if options.action == "replay":
+            work = [(replay, case, runs) for case in cases]
+    with futures.ThreadPoolExecutor(options.jobs) as pool:
+        for done in futures.as_completed([pool.submit(*job) for job in work]):
+            print(time.strftime("%H:%M"), done.result(), flush=True)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

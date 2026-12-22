@@ -68,7 +68,7 @@ That tells the agent you like this light and want the view steady on foot. It st
 >
 > **RageShip** — Here's the same to-do list in three styles. Below it are two things you didn't mention. Someone can answer for a manager who's away, and a price that goes up after approval can go back for another yes. Which would you want before your team uses this?
 
-People often know what they want when they see it. The [choice board](../rageship/references/choices.md) shows looks, features and undecided rules with an everyday example of each. A suggested feature can be a picture or a worked example. The agent builds it once you pick it.
+People often know what they want when they see it. The [choices page](../rageship/references/choices.md) shows looks, features and undecided rules with an everyday example of each. A suggested feature can be a picture or a worked example. The agent builds it once you pick it.
 
 A rough drawing, a photo of a paper form or a recording works as well as a description. The agent should say what it took from it and what it left open.
 
@@ -132,7 +132,7 @@ A photographer prints an edition of 25. Her shop passes a test that sells all 25
 
 The photographer's agreement with the gallery gives us a rule we can test. Call it D1. Start with 22 sold and let two buyers race for the last copy. Exactly one should succeed. Reload the page and check for 23 sales and a closed edition. The photographer can compare the preview with her last release.
 
-The agent puts D1 in the test name or links the rule to an existing check. At release, it accounts for each active rule on the actual build. A skipped check stays unchecked. If she changes the policy, the agent updates the rule and reruns the affected checks. [Follow D1 through the project files and test](technical-reference.md#worked-example-from-the-print-shop).
+The agent links D1 to a test named in plain words. At release, it accounts for each active rule on the actual build. A skipped check stays unchecked. If she changes the policy, the agent updates the rule and reruns the affected checks. [Follow D1 through the project files and test](technical-reference.md#worked-example-from-the-print-shop).
 
 If the creator is unsure, the agent needs evidence before it treats a guess as a rule. An existing procedure, a practitioner's example or an applicable standard may settle the question. A second agent can challenge the reasoning, but professional judgment still has to come from someone qualified to give it.
 
@@ -163,15 +163,15 @@ For anything a team, customers or another business relies on, the agent takes on
 - **As [solution architect](../rageship/references/experts/solution.md)** it looks at the whole situation. Who takes part, what the product replaces or joins, how people get in and what happens on a bad day.
 - **As [software architect](../rageship/references/experts/architecture.md)** it decides how the parts fit, where each rule is enforced and how work survives a failure.
 
-The questions stay the same for a clinic, a warehouse or a studio. The answers come from research into that field and from you. What a promise needs gets built. Anything else worth having goes on the choice board. A cartoon maker for one person can skip most of this.
+The questions stay the same for a clinic, a warehouse or a studio. The answers come from research into that field and from you. What a promise needs gets built. The best of the rest is suggested, and built if you want it. A cartoon maker for one person can skip most of this.
 
 ### Would another developer want to inherit it?
 
 You can try the screens yourself. The code behind them is harder to judge, so the agent has to show it holds up.
 
-It looks up the conventions of the tools it chose, writes down the ones that matter and lets automatic checks enforce them. Then it [reviews the code](../rageship/references/experts/code-review.md), with a second agent when your coding tool allows one. The reviewer tries out a change you're likely to ask for next. It breaks things on purpose to see whether the checks notice. A one-page [overview](../rageship/assets/workspace/aspects/architecture/overview.md) stays with the project for whoever works on it next.
+Each [business rule lives in one place](../rageship/references/experts/code-design.md), and automatic checks keep the code tidy. Then the agent [reviews what it built](../rageship/references/experts/code-review.md), with a second agent when your coding tool allows one. It removes what nobody needs, presses every button and breaks things on purpose to see whether the checks notice. The project's [README](../rageship/assets/project/README.md) explains the parts, the rules and the reasons to whoever works on it next.
 
-You hear only what it means for you. “I had the code checked separately. That turned up a way to order more than was approved, and it's fixed.”
+You hear only what it means for you. “I found a way to order more than was approved, and fixed it before you tried it.”
 
 ### When two wishes collide
 
@@ -206,7 +206,7 @@ A quick experiment can stay in the conversation. When work needs to carry over, 
 | [`CONTEXT.md`](../rageship/assets/workspace/CONTEXT.md) | The route: what the product is and which folder to open for which job. |
 | [`product/`](../rageship/assets/workspace/product/domain.md) | The brief, and how the work is really done as rules with IDs. |
 | [`scenarios/`](../rageship/assets/workspace/scenarios/CONTEXT.md) | What a real person does with the product from start to finish. Written first and kept away from whoever builds, so the result is judged from outside. |
-| [`aspects/`](../rageship/assets/workspace/aspects/CONTEXT.md) | A map of what the product must get right, and separate guides for specialist work and consequential risks. |
+| [`aspects/`](../rageship/assets/workspace/aspects/_aspect/CONTEXT.md) | Separate guides for specialist work and consequential risks. |
 | [`decisions/`](../rageship/assets/workspace/decisions/000-template.md) | Technology and delivery choices, with the candidates that were compared. |
 | [`work/`](../rageship/assets/workspace/work/_unit/CONTEXT.md) | Assignments for other agents, with a contract going in and a report coming out. |
 | [`state/`](../rageship/assets/workspace/state/checks.md) | How to resume, and the result of every check on the current candidate. |
@@ -215,7 +215,7 @@ Each aspect and work folder says what to read, what to do and where to report ba
 
 You can try the running product yourself. For shared products or work where a mistake could be costly, the agent writes scenarios before building and reports how many worked. If it built and tested the product alone, it tells you. A small project may need only a few sections of notes. A simple tweak needs no new paperwork. See [the workspace rules](../rageship/references/workspace.md) and [full folder layout](technical-reference.md#records-written-in-the-creators-project).
 
-The [coordinator](../rageship/references/aspects.md) works out which expertise is missing even when it works alone. It uses the [assignment guidance](../rageship/references/delegation.md) when handing work to another agent. “Swarm it” starts with up to three workers on independent parts. The agent asks before a larger run. If a specialist finds evidence that contradicts a rule, the coordinator resolves the conflict, updates the rule at its source and reopens the work that depends on it. The same records support [review](../rageship/references/experts/security.md) and [handoff](../rageship/references/handoff.md).
+The coordinator works out which expertise is missing even when it works alone. It uses the [assignment guidance](../rageship/references/delegation.md) when handing work to another agent. “Swarm it” starts with up to three workers on independent parts. The agent asks before a larger run. If a specialist finds evidence that contradicts a rule, the coordinator resolves the conflict, updates the rule at its source and reopens the work that depends on it. The same records support [review](../rageship/references/experts/security.md) and [handoff](../rageship/references/handoff.md).
 
 ## From an empty folder to a live product
 

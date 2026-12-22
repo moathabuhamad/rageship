@@ -2,14 +2,14 @@
 
 ## Build the guide
 
-The fixed outcomes (practice playbook) say what must be true. This skill names no attack by technology, so the security expert has to. Do this once the technology for an aspect is chosen, and again when it changes.
+The fixed outcomes (practice playbook) say what must be true. This skill names no attack by technology, so the security expert has to. Do this before real sign-in, or before a second device can reach real information about other people. For a private first version, the outcomes in the practice playbook are enough. Repeat it when the technology changes. Real sign-in uses a maintained service or library, never your own.
 
 1. Sketch who could misuse the product, what they want and which entry points they reach. Include an outsider, another customer, an insider and an automated caller.
 2. From the recognized security standard for this kind of product and the security documentation of each chosen technology, list every attack class that applies. Use their names. Record version and date.
 3. For each one record the mechanism that prevents it in the chosen technology, whether that mechanism is on by default and a test that attempts the attack and expects refusal.
 4. Add the provider's own requirements for payments, identity, messaging or stored files where those are used.
 
-Write this into `.rageship/aspects/security/guide.md` with a practice ID per attack class, and what you read into its `sources.md`. A security guide without named attack classes is unfinished. Without research access, list them from what you know, mark the guide provisional and say so in the result.
+Write this into `.rageship/aspects/security/guide.md` with one section per attack class, and what you read into its `sources.md`. A security guide without named attack classes is unfinished. Without research access, list them from what you know, mark the guide provisional and say so in the result.
 
 ## Review a candidate
 

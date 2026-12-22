@@ -16,8 +16,8 @@ The agent starts with the entry point, opens the playbooks it needs and copies t
 
 | Layer | Where | Loaded | Holds |
 | --- | --- | --- | --- |
-| Kernel | `SKILL.md` | Whenever the skill triggers | The loop, and a table saying which playbook to open when |
-| Playbooks | `references/` and `references/experts/` | One at a time, when its phase or expert is active | How to do one phase, or one expert's baseline, research and review |
+| Kernel | `SKILL.md` | Whenever the skill triggers | How to choose a path, the five steps of a first version and when to open the rest |
+| Playbooks | `references/` and `references/experts/` | One at a time, at the step that names it | How to do one step, or one expert's baseline and review |
 | Workspace kit | `assets/workspace/` and `assets/project/` | A file at a time, when the project first needs that record | The standard shape of every project record, with what belongs in it |
 
 ```text
@@ -25,14 +25,13 @@ rageship/
 ├── SKILL.md                  kernel
 ├── references/               phase playbooks
 │   ├── interpretation.md     infer intent, test readings, resolve conflicting wishes
-│   ├── edge-cases.md         sweep each part for conditions nobody mentions
+│   ├── edge-cases.md         list every action and settle its bad day
 │   ├── choices.md            show looks, features and undecided rules side by side
 │   ├── creator.md            advise, ask, undo, spoken and shown input, rageprompt phrases
 │   ├── foundations.md        check the environment, set up an empty project, root README
 │   ├── workspace.md          records, corrections, resume and Keep
 │   ├── discovery.md          learn the real workflow, write rules and scenarios
-│   ├── aspects.md            map what the product must get right and which experts it needs
-│   ├── practice.md           research an aspect, choose technology, the fixed outcomes
+│   ├── practice.md           how it opens and saves, starting for real, the fixed outcomes
 │   ├── delegation.md         worker limits and work contracts
 │   ├── release.md            exposure tiers and the release sequence
 │   ├── repair.md             recurring or consequential defects and incidents
@@ -41,9 +40,9 @@ rageship/
 │       ├── solution.md       the whole situation around a product people rely on
 │       ├── security.md
 │       ├── performance.md
-│       ├── architecture.md   software architecture and saved work
-│       ├── code-design.md    conventions, structure and the tools that enforce them
-│       ├── code-review.md    read, rehearse a change and break it on purpose
+│       ├── architecture.md   protect saved work, write down the design
+│       ├── code-design.md    where each thing belongs, and what to test
+│       ├── code-review.md    shrink it, press everything, break it on purpose
 │       ├── verification.md   test strategy, tracing rules to checks, judging from outside
 │       ├── interface.md      when people see or touch the product
 │       └── operations.md     hosting, launch and the live product
@@ -69,31 +68,26 @@ When the host activates RageShip, it loads [`SKILL.md`](../rageship/SKILL.md). T
 | Situation | Reads |
 | --- | --- |
 | When selected | `SKILL.md` |
-| Clear, reversible edit within known rules | Direct change and focused check. No full discovery or review cycle |
-| Ambiguity, creative direction, new feedback or conflicting evidence | `interpretation.md` |
-| First use in a project, or the environment changed | `foundations.md` |
-| Continuing or maintained work, reconciliation, resume, Keep or a habit to remember | `workspace.md` with the project route, current state and relevant contracts |
-| Open taste, “I don't know”, features worth offering or business rules to settle | `choices.md` |
+| Small reversible edit that touches no rule, saved data, access or money | Nothing else, however many files it takes |
+| First version, step 1, when others will rely on it | `experts/solution.md` |
+| First version, step 2 | `practice.md` |
+| First version, step 3 | `experts/code-design.md`. Also `edge-cases.md` and `experts/architecture.md` when it saves work, is shared or handles money, dates or imports. `experts/interface.md` when it has screens or controls |
+| First version, step 4, or a changed rule, saved data or access | `experts/code-review.md` |
+| First version, step 5 | `workspace.md`. Also `choices.md`, from step 3, when the creator is unsure or the look is the point |
+| Feedback, a correction or words with several meanings | `interpretation.md` |
 | Comparing or undoing versions, spoken or shown input, rageprompt phrases | `creator.md` |
-| New product, substantial feature, changed workflow, audience or automation | `discovery.md` |
-| Anything a team, customers or another business will rely on, or work that joins existing systems | `experts/solution.md` |
-| Substantial features, shared or saved data, imports, money, dates or outside connections | `edge-cases.md` |
-| Before starting a product, choosing technology, changing platform or making a consequential engineering decision | `practice.md` |
-| Multiple specialties or a change in exposure | `aspects.md` |
+| An unfamiliar field, or something that will run unattended | `discovery.md` |
+| A missing tool or device, or the first Keep | `foundations.md` |
+| Resume, Keep or a habit to remember | `workspace.md` |
 | Work handed to separate workers, “swarm it” or “zerg it” | `delegation.md`. Each worker reads one expert playbook and one project folder |
-| Saved work, imports, shared state or boundaries between components | `experts/architecture.md` |
-| Substantial implementation or safeguards in code | `experts/code-design.md` |
-| Before offering or keeping a version of several files, or reviewing someone's code | `experts/code-review.md` |
-| Designing or reviewing interactions and presentation | `experts/interface.md` |
-| Trust, access, data or abuse | `experts/security.md` |
-| Timing, growing collections, capacity or cost | `experts/performance.md` |
-| Changing an existing product, substantial work, saved data, order-sensitive actions or candidate review | `experts/verification.md` and affected aspect guides |
-| Launch, hosting or a live product | `experts/operations.md` |
-| Classifying exposure or considering release | `release.md` |
-| Recurring or consequential defect, two failed fixes or breakage for users | `repair.md` |
+| Changing a rule, saved data or access in an existing product | `experts/verification.md` |
+| Real sign-in, or real information about other people that a second device can reach | `experts/security.md` |
+| Something feels slow, or a list will reach thousands | `experts/performance.md` |
+| Recurring defect, two failed fixes or breakage for users | `repair.md` |
+| It will go online, reach another device or send anything | `release.md`, then `experts/operations.md` |
 | Transfer to a team | `handoff.md` |
 
-A change to who can buy the last print calls for fresh domain work. A color change to the buy button usually needs only a visual check and a checkout replay. Data loss, access changes and workflow changes always deserve the relevant deeper checks, even on a private laptop.
+A first version of a shared product reads about seven playbooks, each at the step that needs it. A change to who can buy the last print calls for the rule and saved-data checks. A color change to the buy button needs only a look at the result.
 
 ### Choosing the first preview
 
@@ -109,48 +103,60 @@ The [solution playbook](../rageship/references/experts/solution.md) derives what
 
 | Sorted as | What happens | Example for purchase approvals |
 | --- | --- | --- |
-| Essential | Built, because a promise the creator made fails without it | A history finance can search and nobody can edit |
-| Worth offering | Shown on the [choice board](../rageship/references/choices.md) and built if picked | Someone answers for a manager who is away |
+| Essential | Built, because the job can't be finished without it or people would go back to the old way | A history finance can search and nobody can edit |
+| Worth offering | The best one or two are suggested in the reply, or shown on the [choices page](../rageship/references/choices.md), and built if picked | Someone answers for a manager who is away |
 | Set aside | Left out, with a reason if the risk matters | Tax filing |
 
-The [brief](../rageship/assets/workspace/product/brief.md#choices) records what the creator saw and what they decided. [Current state](../rageship/assets/workspace/state/now.md) records whether each open decision has been raised. The list is derived again for each product, so the skill holds questions and no industry feature lists.
+The [project notes](../rageship/assets/workspace/CONTEXT.md) record what the creator decided, what was assumed and whether they were told. The list is derived again for each product, so the skill holds questions and no industry feature lists.
 
 ### What stays out of the preview
 
-Previews exist for the conversation between the creator and the agent. A creator can switch between a few sample people and see what each one may do. Building real sign-in and account management at that point slows them down without teaching anyone about the idea.
+Previews exist for the conversation between the creator and the agent. A creator can switch between a few sample people and see what each one may do. Building real sign-in and account management at that point slows them down without teaching anyone about the idea. The exception is a creator who wants to try signing in.
 
 Access rules are still enforced in the preview, separately from how a person is identified, so real sign-in can replace the switch at launch. The [release sequence](../rageship/references/release.md) starts by removing the switch and other stand-ins, then repeats the access checks.
 
-### Sweeping for edge cases
+### Using it for real before launch
 
-The [edge-case playbook](../rageship/references/edge-cases.md) lists conditions that apply to any product. The agent matches them to the parts already in scope and settles each match.
+Made-up examples show whether the idea works. The creator's own list, saved on their own computer, starts to solve the problem. The [practice playbook](../rageship/references/practice.md) asks for two ways in with the same code and separate data. One opens the examples. The other starts empty and keeps what they add.
 
-| Part | Condition | How it could be settled |
-| --- | --- | --- |
-| A second approval above $1,000 | Exactly $1,000 | Assume one approval is enough, say so and test both sides of the limit |
-| An approved request | Edited afterwards | Handle it. The approval no longer counts |
-| A cartoon saved on one laptop | Two people editing at once | Skip it. Only one person uses it. Two windows still count |
+| Allowed privately | Held until the release checks |
+| --- | --- |
+| One owner, one computer, nothing another device can reach | Going online, a second device, or sending anything |
+| Information about other people that the creator already keeps there on paper or in a spreadsheet, and only what the job needs | Card numbers, passwords, health details |
+| A copy they can save and bring back, and a way to erase a person | Any part where a mistake could harm someone's health, safety, money or rights before anyone noticed |
 
-The creator sees only what changes their experience or depends on facts about their world.
+The agent says plainly what that takes, such as a password on the computer and a weekly copy. The decision stays with the creator.
+
+### Settling each action
+
+The [edge-case playbook](../rageship/references/edge-cases.md) starts from what people can do in the product. Each action that changes something gets one row in a table at the top of a test file, including quiet ones such as undo and settings. The test then runs every row through the same bad day.
+
+| Situation | What the row settles |
+| --- | --- |
+| Old screen | Someone changed the same thing after this screen was opened |
+| Sent twice, or sent again with a correction | The first answer got lost |
+| Damaged | A field is missing, the wrong kind or far too big |
+| Changed later | A price or date behind it moved, so what was worked out from it no longer holds |
+| Taken back late | Something else happened before the undo |
+
+The same file lists what the product states as fact, such as a warning or a total, with a case where it should appear and a close one where it shouldn't. A toy that saves nothing skips this. The creator sees only what changes their experience or depends on facts about their world.
 
 ### How the code gets reviewed
 
-Passing tests show that the tested things work. They don't show that the next change will be safe. The [code review playbook](../rageship/references/experts/code-review.md) adds six steps before a version of several files is offered.
+Passing tests show that the tested things work. They don't show that the next change will be safe. The [code review playbook](../rageship/references/experts/code-review.md) adds one pass of six steps before a first version is offered.
 
-1. Install, build and check a clean copy using only what the project wrote down.
-2. Read every changed file as the person inheriting it.
-3. Rehearse a likely next change and count the places it touches.
-4. Plant faults, such as a missing permission or a limit off by one. The checks should notice.
-5. Send malformed, oversized and repeated input. One bad request must not stop the service.
-6. Follow each rule past the moment it is first applied.
+1. Read every file as the next developer, and remove what nobody needs.
+2. Press every control, saving buttons twice.
+3. Spoil a save. Use two windows, a refusal and a lost answer.
+4. Follow each rule past the moment it is first applied.
+5. Plant six faults in the least considered actions. The checks should notice.
+6. Install and check one clean copy using only what the project wrote down.
 
-A worker who built none of it does this when the host and limits allow. Otherwise the agent makes a separate pass and says it reviewed its own work. Formatting, lint and a complexity limit run in the project's own check command, because written advice alone drifts.
-
-These steps came from an [independent review of two trial builds](../evals/results/0.23.0.md). Both had passing tests, and both had faults the tests missed.
+A worker who built none of it does this when the host and limits allow. Otherwise the agent makes a separate pass and says it reviewed its own work. Known harm is always fixed, or the part that causes it comes out, before anyone tries the version. Formatting, lint and a complexity limit run in the project's own check command, because written advice alone drifts.
 
 ### From a promise to a failure test
 
-Before designing a new build, the agent should check the relevant playbooks and primary sources. Record a rule that matters to the product, where it came from and any exception. For a consequential risk, write a short guide to the safeguard and how it could fail. Reuse up-to-date project sources when they apply. If the agent can't access a source, flag the assumption for review.
+Before designing a new build, the agent should check the relevant playbooks and primary sources. Record a rule that matters to the product, where it came from and any exception. Reuse up-to-date project sources when they apply. If the agent can't access a source, flag the assumption for review.
 
 “I want to finish this tomorrow.” To check that promise, start with a drawing you can recognize after a restart.
 
@@ -219,52 +225,54 @@ If a business decision remains, keep the conversation on that choice. For exampl
 
 | Example | Where it goes | How it affects the work |
 | --- | --- | --- |
-| “Make the cars feel heavier. Keep the drift.” | [Brief](../rageship/assets/workspace/product/brief.md), outcome `I1` | Identify the accepted lap, steering and drift response to protect. Leave the technique open. |
+| “Make the cars feel heavier. Keep the drift.” | [Project notes](../rageship/assets/workspace/CONTEXT.md), or the [brief](../rageship/assets/workspace/product/brief.md) once there is one | Identify the accepted lap, steering and drift response to protect. Leave the technique open. |
 | A handling review suggests body roll or a change to the driving model | [Aspect guide](../rageship/assets/workspace/aspects/_aspect/guide.md) | Compare a reversible visual cue first. A physics rewrite needs a reason tied to the desired behavior. |
-| “I like that lean, but keep the camera level.” | Brief, scoped preference `P1` | Record the revision seen and apply the preference to driving. Leave the replay camera undecided. |
-| A worker finds that the camera inherits the car's roll | [Return report](../rageship/assets/workspace/work/_unit/output/report.md) | Identify the affected ID, evidence, effect and distinguishing check. The coordinator resolves the conflict. |
-| An older camera change returns | [Work contract](../rageship/assets/workspace/work/_unit/CONTEXT.md) and [checks](../rageship/assets/workspace/state/checks.md) | Compare revisions and affected IDs. Hold stale work, preserve unrelated changes and issue updated inputs. |
+| “I like that lean, but keep the camera level.” | Project notes, as a preference | Record the revision seen and apply the preference to driving. Leave the replay camera undecided. |
+| A worker finds that the camera inherits the car's roll | [Return report](../rageship/assets/workspace/work/_unit/output/report.md) | Identify the affected rule, evidence, effect and distinguishing check. The coordinator resolves the conflict. |
+| An older camera change returns | [Work contract](../rageship/assets/workspace/work/_unit/CONTEXT.md) and [checks](../rageship/assets/workspace/state/checks.md) | Compare revisions and what they touch. Hold stale work, preserve unrelated changes and issue updated inputs. |
 | The new candidate is ready | Technical results and a matched preview | Replay the same steering input, check timing, speed and horizon stability. Ask the creator to judge the weight. |
 
-Store a short sanitized phrase, scope and basis for meaningful corrections. Pair a helpful professional term with the phrase in the brief or feature map. Record what a rejection rules out only when the evidence isolates that attribute. A preference is provisional until explicitly stated or clearly isolated by a choice. Keep saves a version without endorsing every attribute. A later correction supersedes the earlier reading only within its scope.
+Store a short sanitized phrase, scope and basis for meaningful corrections. Pair a helpful professional term with the phrase in the notes or feature map. Record what a rejection rules out only when the evidence isolates that attribute. A preference is provisional until explicitly stated or clearly isolated by a choice. Keep saves a version without endorsing every attribute. A later correction supersedes the earlier reading only within its scope.
 
-Follow the changed IDs through guides, decisions, assignments, judging cases and checks. Look for implicit dependencies too. Retain prior results with their revisions. Retire a case only for a justified change of goal or rule. Recheck affected behavior on the new candidate. Cite sources without copying private records, transcripts or credentials.
+Follow the change through the README, notes, guides, decisions, assignments and checks. Look for implicit dependencies too. Retain prior results with their revisions. Retire a case only for a justified change of goal or rule. Recheck affected behavior on the new candidate. Cite sources without copying private records, transcripts or credentials.
 
 ## Records written in the creator's project
 
-The installed folder holds the reusable instructions. Each project keeps its research, decisions and work records in `.rageship/`. A task folder tells the agent which files to read, what to do and where to write the result.
+The installed folder holds the reusable instructions. A first version usually leaves two records.
+
+| Record | For | Holds |
+| --- | --- | --- |
+| `README.md` in the project root | Whoever changes the code next | How to open and check it, the parts and what each owns, every business rule in plain words with where it lives, and why the main choices were made |
+| `.rageship/CONTEXT.md` | The next session | What the creator asked for and decided, what was assumed, what was checked, what's risky and what comes next |
+
+A personal product may need only the README. A part moves into its own file when it outgrows a screen, a helper needs it alone or its trigger below arrives. This is the full layout.
 
 ```text
 .rageship/
-├── CONTEXT.md             route: what this is, where things are, what to read for which job
+├── CONTEXT.md             project notes, and links to any records below
 ├── product/
-│   ├── brief.md           audience, intent, preservation and the feature map for maintained products
-│   └── domain.md          how the work is really done, as rules D1, D2...
+│   ├── brief.md           audience, requests, choices and the feature map
+│   └── domain.md          how the work is really done, as rules
 ├── scenarios/
-│   ├── CONTEXT.md         the validator's contract
-│   └── scenarios.md       end-to-end stories SC1, SC2... in the creator's words, held back from builders
+│   ├── CONTEXT.md         the judge's contract
+│   └── scenarios.md       stories in the creator's words, held back from builders
 ├── aspects/
-│   ├── CONTEXT.md         the map: every aspect, its exposure, decisions and research status
-│   ├── security/          standing
-│   ├── performance/       standing
-│   ├── architecture/      standing
-│   ├── code-design/       standing
-│   ├── verification/      standing, plus strategy.md (test strategy and definition of done)
-│   ├── interface/         when people see or touch the product
-│   ├── operations/        from the first launch decision, plus environments.md, release.md, runbook.md
-│   └── <product-aspect>/  one per consequential aspect, each holding:
+│   ├── architecture/      overview.md, and contracts.md for parts that change separately
+│   ├── verification/      strategy.md, when someone else builds part of it
+│   ├── operations/        from the first launch decision: environments.md, release.md, runbook.md
+│   └── <aspect>/          when a helper owns a specialty, or a launch needs a security guide:
 │       ├── CONTEXT.md     the expert's contract: Inputs, Process, Outputs
-│       ├── guide.md       sourced practices with IDs, mechanism and checks
+│       ├── guide.md       sourced practices, mechanism and checks
 │       ├── sources.md     what was read, version, date, what was taken
 │       └── findings.md    what was found wrong, open and closed
 ├── decisions/             numbered choices that are costly to reverse
 ├── work/
 │   └── <NNN-outcome>/     one folder per assignment
 │       ├── CONTEXT.md     the work contract: Inputs, Process, Outputs
-│       └── output/report.md   results by ID, gaps, challenges
+│       └── output/report.md   results, gaps, challenges
 └── state/
-    ├── now.md             how to resume, last kept version, candidate
-    ├── checks.md          every active ID, its check and its result on the candidate
+    ├── now.md             how to resume, last kept version, current version
+    ├── checks.md          each check and its result on the current version
     └── risks.md           what could go wrong and what was knowingly left undone
 ```
 
@@ -272,32 +280,29 @@ For continuing projects, when permitted, the coordinator adds one pointer block 
 
 ### Standard records
 
-A reversible solo experiment can stay in session. A clear edit needs only updates to durable facts it changes. For continuing work, start with the route, brief and current state. Reuse existing records and IDs. No conversion is needed. Add the remaining records at their triggers below. Apply these triggers to the affected work, including valuable data on a personal device.
+A reversible experiment can stay in the conversation. A small edit updates only the facts it changes. Projects that already have these records, or documents of their own, keep using them. No conversion is needed.
 
 | A team would call it | Record | Created | Kept by |
 | --- | --- | --- | --- |
-| Entry point for agents | `.rageship/CONTEXT.md` | First writable checkpoint | Coordinator |
-| Product brief | `product/brief.md` | First writable checkpoint | Coordinator |
-| Current state | `state/now.md` | First writable checkpoint | Coordinator |
-| Requirements and obligations | `product/domain.md` | Lasting workflow rule | Coordinator |
-| Acceptance scenarios | `scenarios/` | Before shared or consequential work or separate judging | Verification |
-| Aspect map | `aspects/CONTEXT.md` | Coordinated or shared work | Coordinator |
-| Aspect contract, guide and source log | `aspects/<aspect>/` | Dedicated work or consequential risk | That aspect's expert |
-| How it is built | `aspects/architecture/overview.md` | Several parts, or saved data someone will rely on | Architecture |
+| README, architecture overview and business rules | `README.md` in the project root | First version | Coordinator |
+| Entry point for agents | `.rageship/CONTEXT.md` | First version | Coordinator |
+| Product brief and feature map | `product/brief.md` | Requests, choices or the feature map outgrow the notes | Coordinator |
+| Current state | `state/now.md` | Several versions or people are in play | Coordinator |
+| Requirements and obligations | `product/domain.md` | The rules outgrow a table | Coordinator |
+| How it is built | `aspects/architecture/overview.md`, or an existing `guide.md` | It outgrows the README | Architecture |
 | Interface contract register | `aspects/architecture/contracts.md` | Independently changing parts or an outside consumer | Architecture |
-| Coding and contribution rules | `aspects/code-design/guide.md` | Dedicated work on project conventions | Code design |
-| Security requirements and threat list | `aspects/security/guide.md` | Technology chosen for a trust boundary | Security |
-| Test strategy and definition of done | `aspects/verification/strategy.md` | Before shared or consequential work | Verification |
-| Decision log | `decisions/` | Each choice that is costly to reverse | Coordinator |
-| Task and its result | `work/NNN-outcome/` | Contract before dispatch, report on return | Coordinator, then the worker |
-| Test results | `state/checks.md` | First candidate | Verification |
-| Review findings | `aspects/<aspect>/findings.md` | First finding | That aspect's expert |
-| Risk register and deferred work | `state/risks.md` | First known risk | Coordinator |
+| Acceptance scenarios | `scenarios/` | Someone who didn't build it will judge it | Verification |
+| Test strategy and definition of done | `aspects/verification/strategy.md` | Someone else will build part of it | Verification |
+| Specialist contract, guide, sources and findings | `aspects/<aspect>/` | A helper owns that specialty | That expert |
+| Security requirements and threat list | `aspects/security/guide.md` | Real sign-in, or real information a second device can reach | Security |
+| Decision log | `decisions/` | A choice is costly to reverse and needs its reasons kept | Coordinator |
+| Task and its result | `work/NNN-outcome/` | Before a helper starts building, report on return | Coordinator, then the worker |
+| Test results | `state/checks.md` | Others will use it for real, or results are compared across versions | Verification |
+| Risk register and deferred work | `state/risks.md` | Others will use it for real | Coordinator |
 | Environment map | `aspects/operations/environments.md` | First launch decision | Operations |
 | Release and rollback process | `aspects/operations/release.md` | Once the steps have worked | Operations |
 | Runbook | `aspects/operations/runbook.md` | First live signal | Operations |
 | Incident report | `work/NNN-outcome/output/incident.md` | After anything breaks for real users | Operations |
-| README and setup guide | `README.md` in the project root | First kept version | Coordinator |
 | Handoff index | `HANDOFF.md` in the project root | On transfer | Coordinator |
 
 To pick up a project, start with its route and current state. Use the handoff index if present. If a check couldn't run or a preview used simulated data, record that limitation next to the result or list it as an open risk. There's no separate onboarding checklist or log of process deviations.
@@ -306,10 +311,10 @@ To pick up a project, start with its route and current state. Use the handoff in
 
 On maintained projects the coordinator adds each journey it changes to the [brief's feature map](../rageship/assets/workspace/product/brief.md#feature-map), or links to an existing index. In the next session, look up the creator's phrase and try the route in the current product. Update any steps that changed. Existing projects can start with one row. A color tweak usually leaves the map alone.
 
-| Creator's words | Where to start and what to do | Expected effect and ID | Check or replay location |
+| Creator's words | Where to start and what to do | Expected effect | Check or replay location |
 | --- | --- | --- | --- |
-| “The picture I copied” | Open a frame, duplicate it and draw on the copy | Original stays unchanged (I2) | Project test `I2_draw_on_copy` |
-| “The last print” | Record a sale at the fair, then reopen the shop | Availability reflects both channels (D1) | Shop guide, shared edition replay |
+| “The picture I copied” | Open a frame, duplicate it and draw on the copy | Original stays unchanged | Project test “drawing on a copy leaves the original alone” |
+| “The last print” | Record a sale at the fair, then reopen the shop | Availability reflects both channels | Shop guide, shared edition replay |
 
 Reuse project automation. If setup is expensive to repeat, keep a small driver with the product. The map can link ordinary actions and tests. Keep held-back stories and judging notes out of the brief. The [scenario contract](../rageship/assets/workspace/scenarios/CONTEXT.md) still governs independent judging.
 
@@ -343,7 +348,7 @@ Read only the inputs the contract names. A reviewer judging the product from out
 | Rule | Effect |
 | --- | --- |
 | A folder scopes a role | `aspects/security/` supplies the evidence, limits and tasks for security work. |
-| One home for each fact | A rule, practice or decision lives in one file and is cited elsewhere by path and ID. |
+| One home for each fact | A rule, practice or decision lives in one file. Others point to it. |
 | Record dependencies | Work references decisions and aspect guides. Both trace to scoped product outcomes and rules. |
 | Files stay small | A `CONTEXT.md` stays under 80 lines, any other record under 200. Larger files are split by topic. |
 | Read the current file | A person or another agent may have changed it since the last session. |
@@ -352,7 +357,7 @@ Read only the inputs the contract names. A reviewer judging the product from out
 | Scenarios are held back | `scenarios/` never appears in a builder's Inputs. Verification judges the running candidate. Actual isolation depends on the host. |
 | One unit at a time | An agent holds one work folder and records its result before opening the next. |
 | Write before you work | The coordinator saves the contract and status before dispatch, so the next session can reconcile interrupted work. |
-| Unknowns are marked in place | `OPEN:` plus the question and who can answer it. The route points to unresolved decisions. A release waits on any it depends on. |
+| Open questions stay visible | The notes hold the question, who can answer it and the default in use. A release waits on any it depends on. |
 | Reconcile after change | The coordinator identifies affected records, pauses dependent work and rechecks the combined result. |
 | Depth follows exposure | A simple edit can skip new records. Local data loss still deserves full checks. |
 
@@ -360,29 +365,27 @@ Exclude credentials, customer data, raw chat and unsanitized output. A past appr
 
 ### How the coordinator chooses expertise
 
-Consider the standing responsibilities while following the task. Use an aspect map for shared or coordinated work.
-
-For work a team, customers or another business relies on, start with the solution playbook. It supplies the people, surroundings and essentials the other experts work from.
+A first version takes its experts from the five steps. For work a team, customers or another business relies on, start with the solution playbook. It supplies the people, surroundings and essentials the other experts work from.
 
 1. Derive responsibilities from outcomes and exceptions. Consider perception, motion, sound, trust, money, identity, shared state, devices, access, regulation and recovery where relevant. Add a specialty when it changes a decision or covers a distinct risk.
-2. For each consequential aspect, create a folder, research current practice in primary sources, log those sources in `sources.md` and write `guide.md`.
+2. Give a specialty its own folder when a helper owns it or a launch depends on it. Research current practice in primary sources, log them in `sources.md` and write `guide.md`.
 3. The coordinator assigns a role by pointing an agent at the relevant guide. Each worker's contract names the aspect folders it needs. Without workers, one agent covers the roles in sequence. A role assignment alone supplies no independent expertise.
-4. A reviewer opens the same aspect folder plus the work unit's report, traces each ID to its enforcement and its check, and writes to `findings.md`.
+4. A reviewer opens the same aspect folder plus the work unit's report, traces each practice to its enforcement and its check, and writes to `findings.md`.
 
 For instance, a game may need a specialist in motion and a store may need one in shared inventory. Both use the same folder structure.
 
 ### Standing experts
 
-Every project covers the first five areas. One agent can handle them together. Load the relevant playbook at the trigger above. Routine responsibilities can share a short record. Reserve dedicated guides for consequential risks and specialist work.
+One agent can handle these together. Load the relevant playbook at its trigger. Dedicated guides are for specialist work and launches.
 
-| Expert | On the map | Baseline in its playbook | What research adds to its folder |
+| Expert | When | Baseline in its playbook | What research adds to its folder |
 | --- | --- | --- | --- |
 | Solution architecture | When a team, customers or another business relies on the product | Ten questions to settle, from joining and authority to continuity and growth | What established products in this field share, sorted into essential, worth offering and set aside |
-| Security | Always | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
-| Performance | Always | Measure before and after, under the same conditions | Targets from the constraints, the platform's own measurement tools, its known costly patterns |
-| Software architecture | Always | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register for independently changing parts or external consumers |
-| Low-level design and code quality | Always | One reason to change per unit, each rule in one place, explicit interfaces, enforced tools and a separate review | The language's and framework's style guide, formatter, linter, idioms and layout |
-| Verification | Always | Predefined criteria, separate verification, real failure detection and creator judgment of taste | How this technology is tested, written as the test strategy and the definition of done |
+| Security | Real sign-in, or real information a second device can reach | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
+| Performance | Something feels slow, or a list will reach thousands | Measure before and after, under the same conditions | Targets from the constraints, the platform's own measurement tools, its known costly patterns |
+| Software architecture | It saves work or is shared | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register for independently changing parts or external consumers |
+| Code design and review | Every build of its own | One reason to change per unit, each rule in one place, explicit interfaces, enforced tools and a separate review | The language's and framework's style guide, formatter, linter, idioms and layout |
+| Verification | A rule, saved data or access changes in an existing product | Predefined criteria, separate verification, real failure detection and creator judgment of taste | How this technology is tested, written as the test strategy and the definition of done |
 | Interface | When people see or touch the product | Hierarchy, contrast, focused controls, failure and retry | The platform's interface conventions and the accessibility standard that applies |
 | Operations | From the first launch decision | Seven requirements any route must meet | The chosen route, then the environment map, release steps and runbook written from what has worked |
 
@@ -424,10 +427,10 @@ Check the rule separately from the software. A test can tell you whether the sho
 
 ### Tracing a rule to a check
 
-1. New tests carry the rule or practice ID in their name. Existing tests are linked from the rule by exact name and location. A manual check records starting state, action and expected result.
+1. Tests are named in plain words. The rule links to its test by name and location. A manual check records starting state, action and expected result.
 2. The agent confirms the assertion would catch the mistake the rule exists to prevent.
 3. Before release, pair each active objective outcome, behavior to preserve, rule and practice with the revision tested, the check and its result (passed, failed or unchecked).
-4. Skipped, stale and absent results are unchecked. Simulated results leave the corresponding live behavior unchecked. A green build with a matching ID does not count as a pass.
+4. Skipped, stale and absent results are unchecked. Simulated results leave the corresponding live behavior unchecked. A green build does not count as a pass by itself.
 5. A failed or unchecked required check holds the release. A smaller candidate can proceed only after isolating the affected operation, verifying the remaining build and explaining its limits before approval.
 
 #### Worked example from the print shop
@@ -438,7 +441,7 @@ The [first prompt](../README.md#try-it-in-an-empty-folder) reserves two of 25 pr
 | --- | --- |
 | [`product/domain.md`](../rageship/assets/workspace/product/domain.md) | Record the photographer's decision as D1. For this edition, completed online and fair sales together cannot exceed 23. The two gallery copies stay reserved. |
 | [Aspect guides](../rageship/assets/workspace/aspects/_aspect/guide.md) | Identify where both channels claim stock. Check that the chosen storage mechanism makes the last claim indivisible and that retrying an order cannot claim a second copy. |
-| Project test, for example `D1_last_print_shared_between_shop_and_fair` | Start with 22 sales and no holds. Attempt an online order and a fair sale concurrently. Expect one success and one sold-out response. Retry the winning request with the same order ID. Reload both views and verify 23 sales, zero available and two reserved. |
+| Project test, for example “the last print goes to the shop or the fair, never both” | Start with 22 sales and no holds. Attempt an online order and a fair sale concurrently. Expect one success and one sold-out response. Retry the winning request with the same order ID. Reload both views and verify 23 sales, zero available and two reserved. |
 | [`state/checks.md`](../rageship/assets/workspace/state/checks.md) | Link D1 to the actual test and candidate revision. Record the observed result. A stock check with simulated payments leaves live payment behavior unchecked. |
 
 If the photographer instead takes a separate allocation to each fair, revise D1 before writing the test. The shared-stock assumption would give the wrong expected result.

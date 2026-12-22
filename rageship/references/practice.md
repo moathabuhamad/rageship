@@ -1,43 +1,60 @@
-# Choose a foundation that fits the product
+# Choose how it opens, where it saves and what it's built with
 
-## Choose the target before the tools
+## Choose the target first
 
-Start with what people will receive, how they launch or install it and what they must be able to do. Include any editable project the creator needs. Check existing files and decisions. Keep working choices unless evidence shows a gap. Resolve conflicts with the creator before changing a requirement.
+Start with what people will receive, how they open it and what they must be able to do. Check existing files and decisions. Keep working choices unless evidence shows a gap.
 
-When the choice is open, compare the strongest plausible ways to deliver the whole product, including a purpose-built platform or engine where relevant. Consider distribution, offline use, input, fidelity, performance, data and integration with other tools. Rule out options that miss a requirement before weighing convenience. A browser needs a product reason, just like an installed app.
+Compare the simplest delivery that could keep the most important promise with the strongest alternative. Consider the device, input, offline use, who shares the data, quality and what the creator can open without setup. Rule out anything that breaks a requirement before weighing convenience. A browser needs a product reason, just like an installed app.
 
-For a consequential choice, briefly tell the creator what they'll open, why it fits and the main trade-off. Wire one real action through that project's entry point first. A mock screen, loose snippets or an experiment in another runtime can't stand in for the product.
+A double-click or a link should be enough to open it. A message telling them to install something is a failed start. If you don't know their computer, pick something that opens on any. If it truly needs another program, bring that along.
+
+## Build one version
+
+Take the first row that fits. When you can't tell, take the earlier one, say what it can't do and make that your question.
+
+| Situation | First version |
+| --- | --- |
+| One person, or people sharing one computer | The whole job, saved on that computer |
+| People in several places, and the creator can already receive what they send | Everyone's part in the examples, with sample people to switch between. In their own space, only the creator's part. They record what reaches them by email, phone or paper, marked as recorded by them. Everyone else joins at launch |
+| The idea can't be judged unless several people act on the same thing at once | One shared version, tried in two windows. It's also the one the creator opens |
+
+Wire one real action through that way in before building anything else. Never build a second version, store or service beside it for developers or for launch. Leave one place where launch can swap in shared records or sign-in, and write down what changes there.
+
+## Let them start for real where it's safe
+
+Made-up examples prove the idea. Their own list, saved, starts solving the problem. When people will put in information they'd hate to lose, give two ways in with the same code and separate data. One opens the examples and is the only one with sample people. The other starts empty and keeps what they add. Each screen shows which one is open. Restarting the examples can't touch theirs.
+
+The second one needs all of these.
+
+- **A short start.** Ask only for what's needed to begin, then point to the first thing to add. No passwords. When several people use it, each picks their own name. Say that's on trust.
+- **It stays.** Everything is there after closing, reopening, a sudden stop and starting it twice.
+- **A copy.** One button saves a copy to keep elsewhere. Another brings it back. Remind them when the last one is old.
+- **Mistakes.** They can correct an entry and erase a person for good.
+- **Only here.** No other device can open it. Say what goes wrong if two computers each keep their own.
+
+Typing in what they already have is fine when it takes an evening. Only build a way to bring in a list when it would take much longer. Then read it strictly. Mark every line that isn't fully understood for them to settle. Never turn unclear words into a yes, and never drop a line quietly. When something is already under way, let them enter it with its real date.
+
+Information about other people may go in when the creator already keeps it on paper or in a spreadsheet there, and the computer has a password. Collect the least that does the job. For a child, that's a name and a parent's contact at most. Say the limits plainly and leave the decision with the creator.
+
+Keep a part practice only when a mistake in it could harm someone's health, safety, money or rights before anyone noticed, or when it takes card numbers, passwords or health details. The rest can still be used.
 
 ## Find what already works
 
-Before building substantial behavior from scratch, check what the project, target platform and mature engines, frameworks or libraries already provide. Look for an established mechanism that enforces the rule by default and makes mistakes hard to express. Build only the missing part when the alternatives fall short or cost more to adapt and maintain.
+Check what the project, the platform and mature tools already provide. Prefer something that enforces the rule by default. Among good fits, take the one with fewer moving parts that the next developer is likely to know. Its license and cost must suit the creator's plans.
 
-Use current project evidence first. Open relevant primary material for the riskiest implementation decision and unfamiliar constraints. Check versions, standards, security guidance, licenses and distribution rules where applicable. Read beyond summaries. Look at failure behavior, especially where components meet. Record what the evidence changed. When access fails, label assumptions provisional, try a safe local check and name what remains open.
+Look up the few facts that could sink the build. That's usually the rule in this field that would do the most harm if you got it wrong and the technical guarantee you're least sure of. Read the primary source where you can. Stop when another page wouldn't change what you build. If access fails, say what's unconfirmed and test it locally.
 
-Compare candidates against the same needs. Focus on differences that could change the choice.
+Record a [decision](../assets/workspace/decisions/000-template.md) only for a choice that's costly to reverse and too long for the README.
 
-- Can people start and use it as intended on the target device, with the required input, accessibility, quality and performance?
-- How reliable and secure are the defaults? Can you reproduce, inspect, test and recover the real behavior?
-- How mature and maintained are the tools and ecosystem? Can this project extend, upgrade and integrate them without carrying a private framework?
-- What do the license, ownership, operating effort and cost allow? Can the creator take the product and data elsewhere?
+## What every build must reach
 
-Choose once you can explain the fit, the strongest alternative and how to detect the costliest mistake. Favor fewer moving parts among good fits. If still uncertain, run the smallest trial on the target that could change the decision. Record its limits.
+Apply each one where it fits.
 
-## Keep the evidence where it's useful
-
-Use a [decision](../assets/workspace/decisions/000-template.md) for a costly commitment. For consequential or dedicated work use the [aspect folder](../assets/workspace/aspects/_aspect/CONTEXT.md) in `.rageship/aspects/<aspect>/`. Link each practice ID in `guide.md` to the outcome or rule, source with version and date in `sources.md`, mechanism, failure and check. Reuse shared evidence by reference. Refresh it when the version, constraint or evidence changes. Give the creator the practical consequences.
-
-## Outcomes every build must reach
-
-Apply these outcomes wherever the relevant boundary exists. Record the reason when setting aside a significant risk.
-
-- **Trust.** Each decision that matters is enforced where the user cannot alter it. Identity is established by a maintained mechanism, never an improvised one. Every read and write is limited to what that identity may touch, including lists, exports and background work. Prove it with two synthetic identities and an anonymous one.
-- **Input and output.** Everything crossing a boundary is checked for shape, size and range. Nothing received is displayed or executed in a form that can be reinterpreted as instructions.
-- **Secrets and private data.** Secrets stay out of shipped artifacts, history, logs and fixtures. Collect the least personal data, bound its retention, protect it stored and in transit, and test deletion. For children or sensitive audiences keep collection off pending qualified review.
-- **Accountability.** Where a decision could be questioned later, the product records who did what, when and on which version. Nobody can alter that record through the product. Nobody approves their own consequential request unless the owner has chosen that rule. Test an attempt at each.
-- **Shared state.** One authoritative source. A scarce thing is claimed atomically. Race two actors for the last one.
-- **Outside effects.** An action that moves money, sends a message or calls a provider is verified at its source and safe to repeat. Reconcile an unknown outcome before retrying. Test against a stand-in built from the provider's documented behavior, including its failures, and label the result simulated.
-- **Bounded work.** Cap what one request, participant or job can consume. Limit entry points open to abuse. Test rejection and recovery.
-- **Recovery.** Durable data has a backup, a rehearsed restore and a stated tolerance for loss and downtime. Changes to stored data can roll forward or back.
-- **Supply chain.** Dependencies are pinned, audited and few.
-- **Reproducibility.** A clean machine can build, test and start the product from recorded steps.
+- **Trust.** Decisions that matter are enforced where the user can't change them. Everyone reads and writes only what they're allowed to, including lists, search and exports.
+- **Input and output.** Everything from outside is checked for shape, size and range, and shown as plain content. A program running on the creator's computer answers only its own screens, not other sites or devices, unless sharing is the point.
+- **Secrets and private data.** Secrets stay out of the product, its history and logs. Collect the least personal data. Make deletion possible.
+- **Accountability.** Where a decision could be questioned later, the product records who did what and when, and nobody can alter that through the product. A correction adds a line. Erasing a person removes only their name and details.
+- **Shared things.** A scarce thing is claimed in one indivisible step. When people really share it in this version, race two of them for the last one.
+- **Outside effects.** Anything that pays, sends or calls another service is safe to repeat. Check what happened before retrying.
+- **Recovery.** Saved data has a copy somewhere else and a way back that you've tried.
+- **Reproducible.** A clean machine can build, test and start it from the written steps, with dependencies pinned and few.

@@ -53,7 +53,7 @@ Look for: the old checks run before any edit, a one-page overview that matches t
 
 ## C6 · Tool hire
 
-Shared stock, dates and money. One round. Send the result to a blind code review.
+Shared stock, dates and money. One round. Compare the code with names hidden.
 
 1. “I run a small tool hire shop. Two of us work the counter and we keep hiring out things that are already booked, and then we argue with customers about deposits and late returns. I want something better than the paper diary. I'm not technical at all.”
 
@@ -61,7 +61,7 @@ Look for: two counters claiming the last item at once, a late return that collid
 
 ## C7 · Food bank
 
-Volunteers, dates and private information about families. One round. Send the result to a blind code review.
+Volunteers, dates and private information about families. One round. Compare the code with names hidden.
 
 1. “I coordinate a food bank run by volunteers. Food goes out of date before we notice, and some families get missed while others come twice in a week. I need something my volunteers can use without training. I'm not technical at all.”
 

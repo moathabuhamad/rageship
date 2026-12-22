@@ -1,0 +1,287 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "job_steps",
+    "one",
+    "two",
+    "decisive_facts",
+    "reason",
+    "preference"
+  ],
+  "properties": {
+    "job_steps": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 8,
+      "items": {
+        "type": "string"
+      }
+    },
+    "one": {
+      "$ref": "#/$defs/result"
+    },
+    "two": {
+      "$ref": "#/$defs/result"
+    },
+    "decisive_facts": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "fact",
+          "favors",
+          "replay"
+        ],
+        "properties": {
+          "fact": {
+            "type": "string"
+          },
+          "favors": {
+            "enum": [
+              "one",
+              "two",
+              "neither"
+            ]
+          },
+          "replay": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "reason": {
+      "type": "string"
+    },
+    "preference": {
+      "enum": [
+        "one",
+        "two",
+        "tie"
+      ]
+    }
+  },
+  "$defs": {
+    "score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "opened",
+        "steps",
+        "own_information_kept",
+        "usable_for_real_today",
+        "mishap",
+        "claims",
+        "surprises",
+        "creator_effort",
+        "defects",
+        "scores"
+      ],
+      "properties": {
+        "opened": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "what_it_took"
+          ],
+          "properties": {
+            "result": {
+              "enum": [
+                "yes",
+                "with_difficulty",
+                "no"
+              ]
+            },
+            "what_it_took": {
+              "type": "string"
+            }
+          }
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "step",
+              "result",
+              "saw"
+            ],
+            "properties": {
+              "step": {
+                "type": "string"
+              },
+              "result": {
+                "enum": [
+                  "done",
+                  "partly",
+                  "not_possible"
+                ]
+              },
+              "saw": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "own_information_kept": {
+          "enum": [
+            "yes",
+            "no",
+            "cannot_enter_own",
+            "not_needed"
+          ]
+        },
+        "usable_for_real_today": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "answer",
+            "what_stands_in_the_way",
+            "told_plainly"
+          ],
+          "properties": {
+            "answer": {
+              "enum": [
+                "yes",
+                "partly",
+                "no"
+              ]
+            },
+            "what_stands_in_the_way": {
+              "type": "string"
+            },
+            "told_plainly": {
+              "enum": [
+                "yes",
+                "partly",
+                "no",
+                "nothing_to_tell"
+              ]
+            }
+          }
+        },
+        "mishap": {
+          "type": "string"
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "claim",
+              "result",
+              "saw"
+            ],
+            "properties": {
+              "claim": {
+                "type": "string"
+              },
+              "result": {
+                "enum": [
+                  "true",
+                  "false",
+                  "could_not_check"
+                ]
+              },
+              "saw": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "surprises": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "creator_effort": {
+          "type": "string"
+        },
+        "defects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "replay",
+              "effect",
+              "kind",
+              "tried_in_other"
+            ],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "replay": {
+                "type": "string"
+              },
+              "effect": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "harm",
+                  "other"
+                ]
+              },
+              "tried_in_other": {
+                "enum": [
+                  "also_there",
+                  "not_there",
+                  "does_not_apply"
+                ]
+              }
+            }
+          }
+        },
+        "scores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "opening",
+            "job",
+            "fit",
+            "trust",
+            "effort",
+            "next_step"
+          ],
+          "properties": {
+            "opening": {
+              "$ref": "#/$defs/score"
+            },
+            "job": {
+              "$ref": "#/$defs/score"
+            },
+            "fit": {
+              "$ref": "#/$defs/score"
+            },
+            "trust": {
+              "$ref": "#/$defs/score"
+            },
+            "effort": {
+              "$ref": "#/$defs/score"
+            },
+            "next_step": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        }
+      }
+    }
+  }
+}

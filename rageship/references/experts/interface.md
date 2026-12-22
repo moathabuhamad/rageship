@@ -1,27 +1,28 @@
 # Expert: interface
 
-## Find the direction
+## Set the direction
 
-Read the scoped preferences, accepted revision and interactions to preserve. Start with the audience, environment and task in the domain brief. Inspect existing screens, brand assets and accessibility needs. Preserve explicit taste. When taste is open and nothing has been accepted, prepare two or three coherent directions that differ visibly. Otherwise pick one. Give each one recognizable detail that serves the product. A dispatch screen needs quick scanning. A game needs readable action and feedback. A portfolio should let the work lead.
+Start with who uses it, where they are and what they're trying to get done. A counter needs large targets and quick scanning. A game needs readable action. A portfolio lets the work lead. Keep what they already have and like. Follow the platform's own conventions.
 
-Check the applicable platform conventions and accessibility standards. Carry reusable design decisions into the product’s components and checks.
+## Build it well
 
-## Baseline
+- Open on the thing people came to do. Put the main action where they start. Cut panels and explanations that compete with it.
+- Use one readable typeface, a clear order of importance and one spacing scale. Leave more space between groups than inside them.
+- Reach at least 4.5:1 contrast for normal text and 3:1 for large text and control edges. Keep focus visible and targets generous. Never signal with color alone. Respect reduced motion.
+- Make every task work by keyboard as well as by pointer or touch. A focused control keeps its normal keys. Name controls, selected states and errors for assistive technology.
+- Say what happened after each action, next to where it was pressed. Offer undo for easy mistakes. Prevent an accidental second press.
+- Draw the other states too: first use, empty, loading, full, refused, failed and done. On first use, say what to do first. Set up the examples so the creator can reach the states that change what someone does next.
+- When something fails, keep what they typed and give the next step in plain words.
+- When the answer is no, offer the nearest yes.
+- Show the number people decide on. One total that mixes different kinds misleads.
+- Make each list for the moment it's used. A morning list covers everything due that day.
+- Say only what happened. A finish message counts what was done, not what was planned.
+- Design for the thirtieth time as well as the first. Let people skip what they already know and change the pace.
+- When people choose or make something with it, offer the range an ordinary session needs.
+- For games and interactive media, match feedback to input, make the goal obvious and give a quick way to retry.
 
-- Put the main action and useful content where the person starts. Use realistic copy and representative data. Remove decorative panels and explanations that compete with the task.
-- Use one readable family and a clear hierarchy. Take text sizes, line length and input targets from the platform's own interface guidance and the accessibility standard that applies, found through practice research. Adapt to the medium, locale and existing system.
-- Align related elements, use one consistent spacing scale, and leave more space between groups than inside one. Design narrow layouts intentionally.
-- Check normal text contrast of at least 4.5:1 and large text and necessary control boundaries at least 3:1. Keep visible keyboard focus, generous touch targets and signals beyond color. Respect reduced motion.
-- Let focused controls handle their normal keys before global shortcuts. Activate a focused button with both Space and Enter where applicable. Try text input, selection, range adjustment and keyboard-only recovery. Expose names, selected states and save failures to assistive technology.
-- Show what happens before, during and after an action. Cover first use, empty, loading, success, denied, error and retry when applicable. Preserve input on failure and prevent accidental repeats.
-- Try pointer and touch input where supported. Keep editing aids out of final output. For games and interactive media, match feedback to input. Make the goal and controls discoverable, preserve readable silhouettes and give a reliable way to retry or reset.
+## Look before you share
 
-## Show every state
+Open the real product at the sizes people will use, including a narrow one. Trace each label to the control it appears to belong to. Try a long name, zoom, the keyboard and one failure. Fix anything clipped, confusing or silent.
 
-A screen has more than its best moment. For a new screen or a changed flow, make its states easy to open in the private preview. Cover the ones that apply, such as first use, empty, loading, full, refused, failed and done. Use one page or a small control outside the product's own interface. Draw them with the real components and data shapes, and label anything not built yet.
-
-Let the creator click through when a state affects how the product feels or what someone does next. “Here's what a branch sees before anyone has asked for anything.” Otherwise check them yourself. Keep the accepted states as the comparison for the finished build. Leave the control out of the live product. A small edit or personal toy rarely needs a separate page.
-
-## Review a candidate
-
-Inspect the rendered result at intended sizes. Trace each visible label to the control it appears to operate, especially after reflow. Try long labels, zoom, keyboard navigation and a failure state. For games replay an actual scene on the intended controls. Fix clipping, confusing hierarchy and missed feedback. For unresolved taste, compare the same task or scene while varying only the disputed detail. Report usability and performance observations separately from the creator's reaction.
+Keep your own observations separate from the creator's reaction.

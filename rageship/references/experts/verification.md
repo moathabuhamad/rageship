@@ -4,14 +4,7 @@ Own the strategy, judging cases and results. Establish observable criteria befor
 
 ## Plan the checks
 
-Choose checks that could catch the likely mistake. Start from known synthetic data, isolate runs, control time and outside effects where relevant and wait for observable readiness. Capture enough sanitized evidence to reproduce a failure. For shared or consequential work, agree on the [strategy and definition of done](../../assets/workspace/aspects/verification/strategy.md) before implementation. For a reversible trial, exercise the path and its likely failure directly.
-
-Keep the evidence distinct.
-
-1. Is the interpretation grounded? Challenge the rule or assumption against an applicable source, practitioner example or creator decision. A test cannot establish its own premise.
-2. Does the product work? Check observable outcomes, important failures, obligations and preserved behavior on the actual candidate.
-3. Does it feel right? Present a meaningful preview for the creator. Compare the same activity with only the disputed variable changed when practical. Record a preference only from clear evidence. Skip alternatives for a clear direction.
-4. Does it help? When a practical outcome matters, compare the real task with the prior workflow. A successful demonstration alone cannot prove lasting improvement.
+Choose checks that could catch the likely mistake. Start from known synthetic data, isolate runs, control time and outside effects where relevant and wait for observable readiness. Capture enough sanitized evidence to reproduce a failure. When someone else will build part of it, agree on the [strategy and definition of done](../../assets/workspace/aspects/verification/strategy.md) first.
 
 ## Before changing an existing product
 
@@ -26,7 +19,7 @@ Tell the creator only what matters to them. “Two old checks were already faili
 
 Check the delivered artifact. Open it in the required host or install and launch a private build as intended. Replay the defining moment with the expected input on the target device. Distinguish source checks, editor previews and tested builds. Report missing evidence at each relevant step. A substitute cannot pass a target check.
 
-Choose a realistic counterexample before implementation. For substantial work start from the edge-case sweep. A passing routine path alone leaves the promise unchecked. Prefer two genuinely independent actors for contention. If you have only one agent it can still open separate sessions on the same safe test data. Use the actual product surface and inspect the persisted result.
+Choose a realistic counterexample before implementation. Start from the action list in the edge-case playbook when there is one. A passing routine path alone leaves the promise unchecked. Prefer two genuinely independent actors for contention. If you have only one agent it can still open separate sessions on the same safe test data. Use the actual product surface and inspect the persisted result.
 
 - For saved work, start with recognizable content, restart the application and compare it. Open a second copy before editing the first. Try stale navigation and competing edits. Reopen to check which changes survived. Verify that pending work can be recovered after conflict, interruption or storage failure.
 - For replacement and history, make two changes, undo one, reject a damaged input and redo. Compare both content and settings. Try a successful restore in a fresh environment.
@@ -34,7 +27,7 @@ Choose a realistic counterexample before implementation. For substantial work st
 
 ## When order matters
 
-Name what must stay true across actions. If examples leave meaningful combinations unexplored, generate bounded sequences of valid actions and likely failures on disposable data. Check each step against an independent expectation or a small model. For drawing, duplicating a frame then drawing on the copy must preserve the original. Undo must restore the exact prior content. Include retries and interruptions when relevant. Save the seed or action trace, reduce a failure to a short replay and retain it as a regression check.
+Generate bounded sequences of the listed actions on disposable data and check what must stay true after each step, against a small model written from what the creator asked for. Include undo of every kind of record, retries and screens opened several steps earlier. A sequence that always reads the latest screen can't find an old one. Save the seed, reduce a failure to a short replay and keep it.
 
 For high-consequence rules with many competing transitions, consider model checking or a proof when ordinary tests leave a specific risk unresolved. State the assumptions, bounds and property covered. Replay counterexamples on the product. A model result alone cannot verify the running implementation.
 
@@ -51,8 +44,8 @@ Repeat the highest-risk check from its instructions in a clean session or isolat
 Delegated builders stop at returned. Prefer a verifier who did not build the change. In one session, switch explicitly from building to a separate verification pass. Use the criteria fixed before work and report self-review. This can satisfy tiers 1 and 2 where policy allows. Tier 3 live use still requires independent review and qualified human sign-off.
 
 1. Compare the actual change and its input revisions with the current brief, decisions and rules. Look for unintended behavior, lost constraints and optional features added without authority. Challenge a mismatch before accepting.
-2. Trace each applicable objective outcome, preservation constraint, rule and practice ID to a test or replay. Name IDs in new tests or link existing checks by location and name. For manual checks record starting state, action and expected result.
-3. Run on the integrated candidate. Record the observed result and revision in [checks](../../assets/workspace/state/checks.md) or existing results. Treat stale, skipped, missing and simulated-only coverage of live behavior as unchecked. Preserve prior evidence when replacing a check. Fix failures, rebuild and rerun affected checks. Hold live use on missing required evidence.
+2. Trace each outcome, what must stay and each separate part of every rule to a test or replay. One passing test doesn't cover a rule with several numbers, people or exceptions. Name tests in plain words. For manual checks record starting state, action and expected result.
+3. Run on the integrated candidate. Record the observed result and revision in the project notes, or in [checks](../../assets/workspace/state/checks.md) once that file exists. Treat stale, skipped, missing and simulated-only coverage of live behavior as unchecked. Preserve prior evidence when replacing a check. Fix failures, rebuild and rerun affected checks. Hold live use on missing required evidence.
 4. For a changed intent or rule, confirm the new basis with the coordinator. Retire obsolete cases with the reason and replacement before the next build. Never weaken a check to fit a candidate.
 
 ## Judge the result from outside

@@ -17,10 +17,24 @@ Steps from a clean copy. Every step was run before it was written here.
 
 - How to run the checks and what a clean result looks like
 
-## Where things are
+## How it's built
 
-- Main folders and what each holds
-- Working notes for agents and developers: `.rageship/CONTEXT.md`
+| Part | Where | Owns | Must not do |
+| --- | --- | --- | --- |
+| | | | |
+
+- One main action followed through the real files, from the press to the saved data
+- Why the main choices were made, and what would change them
+- Where a usual change goes, with an existing one to copy
+- What launch would swap out, and the one place where that happens
+
+## Rules
+
+| Rule in plain words | Where it lives | Its check |
+| --- | --- | --- |
+| | | |
+
+Working notes: `.rageship/CONTEXT.md`
 
 ## Releasing
 

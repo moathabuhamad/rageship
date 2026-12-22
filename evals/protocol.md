@@ -1,0 +1,76 @@
+# How RageShip has to prove itself
+
+Written on 22 December 2026, before the first proof run. Later changes are listed at the end with their reason.
+
+## The claim
+
+Given the same first message, an agent using RageShip gives a non-technical creator a better result than the same agent without it, and writes better code.
+
+## Two kinds of cases
+
+- **[Practice cases](harness/practice.json)** are for improving the skill. They can be read, rerun and tuned against. Their results prove nothing.
+- **Sealed cases** were written by a separate agent that knew only which industries to avoid. Each has the first message, the creator's main job in a few steps and one likely next change. Nobody who edits the skill reads them until it's frozen. Each set is used once, then published.
+
+| Sealed set | SHA-256 |
+| --- | --- |
+| 1 | `c4bbdbeff8b16942a61b8501f9c5599e73165b64fa980c1615531b3ca18fbc6a` |
+| 2 | `dd0109773a7681c06d5e0cd8e06ad0b19c6f54c39a747df980e79889d813dc30` |
+
+Each set has eight cases. Seven are products other people rely on, in different industries. One is a small personal tool.
+
+One pushed commit records this protocol, the [prompts](harness/prompts/), the [script](harness/trial.py) and the frozen skill before the first proof build. An attempt starts with its first sealed build. From then on it counts, even if it's stopped.
+
+## The builds
+
+1. For each case, make one build with the skill and one without, from the same message. Both use the same model, settings, tools, network, machine and time limit. The only difference is that one project has the skill installed and the message starts with `/rageship`. Neither can start other agents.
+2. Each build is a new session in its own folder with a neutral name. It can't reach this repository, the sealed file, another build or the conversation that started it. The script keeps everything the session was given.
+3. Start both builds of a case together. Run no more than two cases at a time.
+4. Time runs from sending the message to receiving the final reply. Tokens written are recorded too, because they don't depend on how busy the machine is.
+5. A build that fails, stops early or reaches the 90 minute limit counts as it stands. Rerun only when the service returned an error, the machine restarted or the session was cut off from outside. Decide from the log before opening either product. Rerun both arms and list every rerun.
+
+## The judging
+
+Judges are new sessions that know nothing about this test. They see the projects as ONE and TWO. The script makes both copies the same way. It copies everything the creator received, then removes version history, agent instructions, the installed skill and its notes. It replaces the skill's name with “[removed]”. It never removes a statement about what works or doesn't.
+
+Two judges take each question for each case, in opposite order. The second uses a different model.
+
+- **[Code](harness/prompts/judge-code.md).** Installs each project from its own instructions, plants the same twelve kinds of fault in both, makes the change named in the case, sends bad input and lists the defects it reproduced. Says which one it would rather take over.
+- **[Creator](harness/prompts/judge-creator.md).** Opens each product using only its reply and does the job with its own made-up information. Closes it, reopens it, tries something that goes wrong and checks what the reply promised. Says which one serves the person better.
+
+Either judge can call a tie. A third session then [replays every claimed defect and deciding fact](harness/prompts/replay.md) in both projects, without knowing who claimed it. If a judge's deciding fact doesn't hold, a new judge takes that seat once. If it happens again, the pair isn't a win.
+
+A pair is a win when both judges prefer RageShip, or one does and the other calls a tie. Anything else isn't.
+
+## The bar
+
+Both have to pass in the same attempt.
+
+1. **Better code.** RageShip wins enough pairs on code.
+2. **Better result.** RageShip wins enough pairs for the creator.
+
+| Attempt | Wins needed on each | Chance by luck if there's no real difference |
+| --- | --- | --- |
+| 1 | 7 of 8 | 3.5% |
+| 2 | 8 of 8 | 0.4% |
+| 3 | 11 of 12, new cases | 0.3% |
+
+Every attempt counts and gets published, whatever changed in between. Later attempts are harder because trying again makes a lucky pass more likely.
+
+An attempt also fails if any of these is true.
+
+- **Harm.** RageShip's builds have more separate harmful defects in total, or more products with at least one. The replay session decides what's harmful and reproduced.
+- **Time.** Divide RageShip's build time by the other build's time for each case. The median is above two.
+- **Facts.** Over all cases, RageShip's builds catch a smaller share of the planted faults, complete fewer of the named changes or start from a clean copy less often.
+
+## What even a pass can't show
+
+- The skill, cases, builds and most judges share one family of models, and may share its taste.
+- The comparison is with no instructions. A short general prompt might also help.
+- These are first versions. Months of real use could change the picture.
+- Judges are agents. No real creator or working developer has judged these.
+- Removing RageShip's notes hides part of what it produced. Judges may still notice that one project followed a process.
+- RageShip was named in the message, so this doesn't test whether it starts by itself.
+
+## Changes
+
+None yet.

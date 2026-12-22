@@ -11,7 +11,7 @@
 - Keep a one-page overview of how the product is built, for the next developer or agent. Set up a formatter and linter when a project of several files has none.
 - Review the code before offering a version of several files. Start from a clean copy, read it as the next developer, rehearse a likely change, plant faults and send bad input. Use a reviewer who didn't write it when helpers are available and other people will rely on the product.
 - Save only what a person changed, so an edit from an old screen can't undo someone else's. Mark saved data with its format version.
-- Add three-round trials, builds in two more industries and [blind code reviews](evals/results/0.23.0.md), including where RageShip did worse.
+- Add three-round trials, builds in two more industries and [code reviews with names hidden](evals/results/0.23.0.md), including where RageShip did worse and what the test got wrong.
 - Write down the project's code conventions once, so every agent follows the same ones.
 
 ## 0.22.0
