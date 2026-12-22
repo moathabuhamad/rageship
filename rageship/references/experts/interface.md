@@ -12,11 +12,13 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - Make every task work by keyboard as well as by pointer or touch. A focused control keeps its normal keys. Name controls, selected states and errors for assistive technology.
 - Show what can be done. An action hidden behind a click that nothing points to might as well be missing.
 - Let people act on the thing where they see it. Swapping two people starts from one of them, not from a form with three lists. What's done most takes the fewest presses, and the usual case needs no extra one. Something just added is ready to use.
+- When the people using it aren't used to computers, a form asks only what the job can't go on without. The rest can be added later.
 - What happens in one moment belongs on one screen, such as taking something back, what's owed and the payment.
 - Say what happened after each action, next to where it was pressed. Offer undo for easy mistakes. Prevent an accidental second press, including one that lands on the next item when a list moves up.
 - Draw the other states too: first use, empty, loading, full, refused, failed and done. On first use, say what to do first. Set up the examples so the creator can reach the states that change what someone does next.
 - When something fails, keep what they typed and give the next step in plain words. A half-filled form is still there after they've gone to look something up.
 - When the answer is no, offer the nearest yes and let them take it from there. That goes for changing something as well as adding it. If moving something else would make room, offer that too.
+- A problem stays marked where people will look until it's solved, such as someone put on their day off or money still owed. A note that passes isn't enough.
 - Show the number people decide on. One total that mixes different kinds misleads.
 - When something already sent out changes, show what changed on the new one.
 - Make each list for the moment it's used. A morning list covers everything due that day.

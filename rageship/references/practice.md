@@ -28,6 +28,7 @@ Use this only for the second row. Many people already have an account that can k
 
 - Use the same screens and rules. Only the storage is different, and it refuses a save from an old screen.
 - If something must not be missed, a reminder such as a calendar alarm covers it today. After the move the account sends it instead, even when the product is closed.
+- Pick the way in with the fewest and least alarming steps, even if the screens are plainer there. Bringing in one ready-made file beats pasting code.
 - Write one page that walks them through each click, including any warning they'll meet. Aim for six steps or fewer.
 - Try it against a stand-in. Say it hasn't run on the real service, and give them a made-up entry to test it with before they move their list.
 - Check on the stand-in that someone who wasn't let in can't open, read or change anything.
