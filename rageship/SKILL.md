@@ -68,7 +68,7 @@ Open [workspace](references/workspace.md) and write the README and the short not
 1. What they have and the one thing to open.
 2. Two things to try, one sentence each, with what they'll see.
 3. How to start with their own information, and what they can rely on it for today.
-4. What that takes, such as one computer with a password and a weekly copy. If the device they named can't open it yet, say what getting it there takes and costs, who could then see it and what you'd check together first. Say what isn't safe to do with it yet.
+4. What that takes, such as one computer with a password and a weekly copy. If the device they named can't open a file, give the steps to put it there themselves, what that costs and who could then see it. Say what isn't safe to do with it yet.
 5. The rules you guessed that would cost most if wrong, three at most, each with a short example. Then name one or two useful features they didn't mention and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
 6. What's pretend or unchecked, once.
 7. One question, the one whose answer would change the product most. Say what each answer leads to.

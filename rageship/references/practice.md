@@ -6,7 +6,7 @@ Start with what people will receive, how they open it and what they must be able
 
 Compare the simplest delivery that could keep the most important promise with the strongest alternative. Consider the device, input, offline use, who shares the data, quality and what the creator can open without setup. Rule out anything that breaks a requirement before weighing convenience. A browser needs a product reason, just like an installed app.
 
-A double-click or a link should be enough to open it. A message telling them to install something is a failed start. If you don't know their computer, pick something that opens on any. Something for a phone has to work in the hand, where they'll use it. Prefer the kind that needs no store, unless they named one or it needs something only an installed app can do. If it truly needs another program, bring that along.
+A double-click or a link should be enough to open it. A message telling them to install something is a failed start. If you don't know their computer, pick something that opens on any. When they named a device that can't open a file, such as a tablet, have a copy ready for it with nothing private inside. It keeps working without a connection if they'd use it that way. Putting it there is their decision. Something for a phone has to work in the hand, where they'll use it. Prefer the kind that needs no store, unless they named one or it needs something only an installed app can do. If it truly needs another program, bring that along.
 
 ## Build one version
 
