@@ -26,6 +26,8 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - Say only what happened. A finish message counts what was done, not what was planned.
 - Design for the thirtieth time as well as the first. Let people skip what they already know and change the pace.
 - When people make or choose something with it, what it makes matters most. Make that convincing before anything else, start them from several finished examples and offer the range an ordinary session needs.
+- When they ask for a moment to be special, such as a winner or a goodbye, make it the best thing in the product. Give it a build-up, the whole screen and, where it fits, sound.
+- When one person runs it while others watch another screen, show that person what the others see. Make it work when the second screen only copies the first.
 - For games and interactive media, match feedback to input, make the goal obvious and give a quick way to retry.
 
 ## Look before you share
