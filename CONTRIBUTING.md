@@ -15,4 +15,6 @@ The `rageship/` folder contains one self-contained [Agent Skill](https://agentsk
 
 Run `python3 scripts/validate.py` with Python 3.9+ and PyYAML to check packaging, metadata, the changelog version, local links and playbook routing. Use direct inline Markdown links in the entry point. Update the technical reference when you change what the skill loads, writes or requires.
 
+When you change how the agent behaves, run the affected [trials](evals/README.md) and record what happened, including results that don't favor RageShip. Keep industry examples out of the playbooks unless they illustrate a rule that applies anywhere.
+
 Contributions use the [MIT license](LICENSE). Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).

@@ -12,6 +12,7 @@ The index of what this product must get right. Each active folder has a row. Use
 | `architecture/` | Standing | | | | |
 | `code-design/` | Standing | | | | |
 | `verification/` | Standing | | | | |
+| `solution/` | When a team, customers or another business relies on the product | | | | |
 | `interface/` | When people see or touch the product | | | | |
 | `operations/` | From the first launch decision | | | | |
 | `<product-aspect>/` | Why it matters and applicable outcome, preference and rule IDs | | | | |

@@ -93,6 +93,18 @@ Your agent [learns how you work](rageship/references/discovery.md) and [chooses 
 
 Your agent keeps building after the first preview. It saves important decisions [in your project](docs/technical-reference.md#records-written-in-the-creators-project) so you can pick up where you left off.
 
+### When you don't know what you want
+
+Say so. Your agent can [show you choices](rageship/references/choices.md) and let you react. Suppose your team emails you whenever they need to buy something.
+
+- **Looks.** The same screen in two or three styles. “B, with A's colors” is a complete answer.
+- **Features you might not have thought of.** “When a manager is on holiday, someone else can answer for them.” Pick it, or leave it out.
+- **Rules only you can settle.** See what happens to the same order if big purchases need a second yes.
+
+For something other people will rely on, your agent also [thinks through the whole situation](rageship/references/experts/solution.md). Who joins and leaves? What happens to the spreadsheet you use now? Who can show what was approved six months later?
+
+You can point at things too. Send a rough drawing, a photo of the form you use today or a recording of how it should move.
+
 ## You decide what ships
 
 - **Try.** Open a private preview. Ask for changes, compare versions or undo an edit.

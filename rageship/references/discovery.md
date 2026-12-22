@@ -12,6 +12,8 @@ Compare that evidence with the local workflow. A practitioner can explain practi
 
 Choose a short task that lets someone experience the uncertain part in context. Include enough real interaction and feedback to distinguish the alternatives. Simulate unrelated effects safely. If the uncertainty is whether two people can claim the last place, a single scripted success cannot settle it. If the request is already small, build it whole.
 
+Listen for what the creator takes for granted as well as what they ask for. People who do a job every day rarely mention the exceptions. Offer what you find as choices.
+
 ## Decide how to tell
 
 Before building, define an observable result, what must stay and the costliest ordinary failure with recovery. For shared or consequential work, or separate judging, prepare the [held-back scenarios](../assets/workspace/scenarios/CONTEXT.md) before the affected implementation. Give builders outcomes and constraints only.

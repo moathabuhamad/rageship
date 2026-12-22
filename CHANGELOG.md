@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.22.0
+
+- Show choices when the creator doesn't know what they want. A choice board puts looks, features they may not have thought of and undecided business rules side by side, each with an everyday example. Suggested features stay unbuilt until picked.
+- Think like a solution architect before the software architect starts. For anything a team, customers or another business relies on, work out who takes part, what it joins or replaces and what happens when someone leaves, disagrees or is away. The questions name no industry or technology.
+- Require a record of who did what wherever a decision could be questioned later.
+- Raise assumed business decisions with the creator. An open question that lives only in the notes hasn't been asked.
+- Accept sketches, photos, screenshots and recordings. Give “swarm it”, “zerg it”, “mega cook” and “fire yourself” safe meanings.
+- Limit parallel work. Start with three workers, expand after a clean batch and ask before a larger or paid run.
+- Bring back [behavioral trials](evals/README.md) outside the installed skill, with several rounds of feedback in each case. Only first rounds have run so far.
+
 ## 0.21.0
 
 - Start with a working part of the idea that the creator can judge. Show it as soon as it’s safe to try, then continue through the full request.

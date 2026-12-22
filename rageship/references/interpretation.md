@@ -10,7 +10,7 @@ Distinguish these in reasoning. Save only what affects future work.
 
 - **Creator direction.** Separate explicit requests, confirmed preferences, intended outcomes and behavior to preserve. Keep an explicitly requested technique in scope. If it conflicts with a constraint, explain the consequence before substituting anything.
 - **Evidence.** Identify existing constraints, applicable obligations and what is still assumed. A professional interpretation is a hypothesis about their meaning. Look for an observation that could disprove it.
-- **Means.** Ask what breaks without the proposed change. Require it only for an agreed outcome, a necessary engineering safeguard or a binding constraint. Compare feasible techniques within those limits. Leave unrelated enhancements out. Surface an open decision only if it affects the creator.
+- **Means.** Ask what breaks without the proposed change. Require it only for an agreed outcome, a necessary engineering safeguard or a binding constraint. Compare feasible techniques within those limits. Keep unrelated enhancements out of the build and offer worthwhile ones as choices. Surface every open decision that affects the creator or the people using the product.
 
 ## Check the experience before choosing a medium
 

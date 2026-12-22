@@ -8,7 +8,7 @@ For example, “heavier” might involve handling, sound or animation. Replay on
 
 ## Scale the work
 
-- Cover security, performance, architecture, code quality and verification on every product. Include interface when people use it and operations from the first launch decision. One agent can cover these while building and reviewing.
+- Cover security, performance, architecture, code quality and verification on every product. Include solution architecture when a team, customers or another business relies on it, interface when people use it and operations from the first launch decision. One agent can cover these while building and reviewing.
 - For coordinated or shared work keep the [aspect map](../assets/workspace/aspects/CONTEXT.md) in `.rageship/aspects/`. Tie each active responsibility to the relevant outcomes, preferences, rules, exposure and gaps. Track routine responsibilities inline.
 - For dedicated work and consequential risks, including local data loss, use the [contract](../assets/workspace/aspects/_aspect/CONTEXT.md) and a sourced guide as described in the practice playbook. Route sanitized findings to the affected aspect. When a finding reveals a missing safeguard, change the design or check and update the guidance it affects.
 - Reuse applicable project research. Treat installed skills as leads, verify consequential claims and seek practitioner judgment where needed. A role label supplies no expertise or authority.

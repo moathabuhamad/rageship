@@ -2,7 +2,7 @@
 
 ## Find the direction
 
-Read the scoped preferences, accepted revision and interactions to preserve. Start with the audience, environment and task in the domain brief. Inspect existing screens, brand assets and accessibility needs. Preserve explicit taste. Pick a coherent visual direction and one recognizable detail that serves the product. A dispatch screen needs quick scanning. A game needs readable action and feedback. A portfolio should let the work lead.
+Read the scoped preferences, accepted revision and interactions to preserve. Start with the audience, environment and task in the domain brief. Inspect existing screens, brand assets and accessibility needs. Preserve explicit taste. When taste is open and nothing has been accepted, prepare two or three coherent directions that differ visibly. Otherwise pick one. Give each one recognizable detail that serves the product. A dispatch screen needs quick scanning. A game needs readable action and feedback. A portfolio should let the work lead.
 
 Check the applicable platform conventions and accessibility standards. Carry reusable design decisions into the product’s components and checks.
 

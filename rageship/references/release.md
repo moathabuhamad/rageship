@@ -12,7 +12,7 @@ Hosting a payment page elsewhere does not remove other risks. Reassess when the 
 
 ## Before asking to release
 
-Trace required outcomes, preserved behavior, rules and practices to candidate checks. Judge the integrated experience separately against the held-back scenarios. Show the exact version for any unresolved creative decision that affects release. A technical pass cannot settle taste. Optional ideas outside the agreed scope never become release gates. Every required scenario must be satisfied before a tier 2 or tier 3 release. Hold the release while a required check is failed or unchecked, or while an `OPEN:` marker remains on anything it depends on.
+Trace required outcomes, preserved behavior, rules and practices to candidate checks. Judge the integrated experience separately against the held-back scenarios. Show the exact version for any unresolved creative decision that affects release. A technical pass cannot settle taste. Optional ideas outside the agreed scope never become release gates. Every required scenario must be satisfied before a tier 2 or tier 3 release. Raise every open business decision with the creator before asking to release. Hold the release while a required check is failed or unchecked, or while an `OPEN:` marker remains on anything it depends on.
 
 Review recorded risks, including `.rageship/state/risks.md` when present. With the release question, tell the creator each open risk or deferred item that could affect the people using the product, in plain words. A risk they accept is recorded with the date.
 

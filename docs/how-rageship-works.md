@@ -62,6 +62,16 @@ The agent's [first guess](../rageship/references/interpretation.md) was lighting
 
 That tells the agent you like this light and want the view steady on foot. It still has to find out which other details make a scene feel cinematic to you. The trailer can still have sweeping camera moves. The agent can measure how quickly the controls respond, but only you can say whether the walk feels right.
 
+### When you can't picture it yet
+
+> **You** — Our branches email me when they need to buy something. I honestly don't know what I want it to look like.
+>
+> **RageShip** — Here's the same to-do list in three styles. Below it are two things you didn't mention. Someone can answer for a manager who's away, and a price that goes up after approval can go back for another yes. Which would you want before your team uses this?
+
+People often know what they want when they see it. The [choice board](../rageship/references/choices.md) shows looks, features and undecided rules with an everyday example of each. A suggested feature can be a picture or a worked example. The agent builds it once you pick it.
+
+A rough drawing, a photo of a paper form or a recording works as well as a description. The agent should say what it took from it and what it left open.
+
 ### Where will you play it?
 
 Imagine starting that game from an empty folder. “I want to walk through an island at sunset and see the shadows move in the wind.” Before the agent starts building, it needs to know how you picture playing it.
@@ -144,6 +154,17 @@ A museum asks for "a way to find our objects." If the team follows [Collections 
 - **Specialist work.** A collections workflow specialist checks terminology and exceptions. The data specialist preserves history. The designer makes recording a move simple at the point of handoff.
 - **Integrated check.** Move a sample object from its shelf to photography and back. Search for it again. The shelf should be current and both dated moves should still be visible.
 
+### Looking past the software
+
+Someone asks for a way to approve purchases. The screens are the easy part. What happens to a request when the manager leaves the company? If the final price is higher, does the old approval still count? Can finance prove who said yes last spring?
+
+For anything a team, customers or another business relies on, the agent takes on two jobs behind the scenes.
+
+- **As [solution architect](../rageship/references/experts/solution.md)** it looks at the whole situation. Who takes part, what the product replaces or joins, how people get in and what happens on a bad day.
+- **As [software architect](../rageship/references/experts/architecture.md)** it decides how the parts fit, where each rule is enforced and how work survives a failure.
+
+The questions stay the same for a clinic, a warehouse or a studio. The answers come from research into that field and from you. What a promise needs gets built. Anything else worth having goes on the choice board. A cartoon maker for one person can skip most of this.
+
 ### Did it help?
 
 Suppose a theatre director wants fewer messages about rehearsal changes. Try moving a scene with two actors who also appear in other scenes. Can the director find everyone affected without checking three group chats? Can the actors tell where to go? Compare it with the last time a rehearsal moved.
@@ -178,7 +199,7 @@ Each aspect and work folder says what to read, what to do and where to report ba
 
 You can try the running product yourself. For shared products or work where a mistake could be costly, the agent writes scenarios before building and reports how many worked. If it built and tested the product alone, it tells you. A small project may need only a few sections of notes. A simple tweak needs no new paperwork. See [the workspace rules](../rageship/references/workspace.md) and [full folder layout](technical-reference.md#records-written-in-the-creators-project).
 
-The [coordinator](../rageship/references/aspects.md) works out which expertise is missing even when it works alone. It uses the [assignment guidance](../rageship/references/delegation.md) when handing work to another agent. If a specialist finds evidence that contradicts a rule, the coordinator resolves the conflict, updates the rule at its source and reopens the work that depends on it. The same records support [review](../rageship/references/experts/security.md) and [handoff](../rageship/references/handoff.md).
+The [coordinator](../rageship/references/aspects.md) works out which expertise is missing even when it works alone. It uses the [assignment guidance](../rageship/references/delegation.md) when handing work to another agent. “Swarm it” starts with up to three workers on independent parts. The agent asks before a larger run. If a specialist finds evidence that contradicts a rule, the coordinator resolves the conflict, updates the rule at its source and reopens the work that depends on it. The same records support [review](../rageship/references/experts/security.md) and [handoff](../rageship/references/handoff.md).
 
 ## From an empty folder to a live product
 

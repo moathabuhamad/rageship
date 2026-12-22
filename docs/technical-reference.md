@@ -1,6 +1,6 @@
 # Technical reference
 
-RageShip 0.21.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
+RageShip 0.22.0 · [Setup and troubleshooting](#install-update-and-remove) · [Load order](#what-loads-when) · [Intent and corrections](#how-intent-travels) · [Workspace](#records-written-in-the-creators-project) · [Rule to test](#tracing-a-rule-to-a-check) · [Release controls](#release-controls) · [Host limits](#what-depends-on-the-host)
 
 For the reasoning behind the design, read [How RageShip works](how-rageship-works.md). For the instructions themselves, read [`SKILL.md`](../rageship/SKILL.md).
 
@@ -25,20 +25,22 @@ rageship/
 ├── SKILL.md                  kernel
 ├── references/               phase playbooks
 │   ├── interpretation.md     infer intent, test readings and learn scoped vocabulary
-│   ├── creator.md            advise, ask, show options, undo, spoken input
+│   ├── choices.md            show looks, features and undecided rules side by side
+│   ├── creator.md            advise, ask, undo, spoken and shown input, rageprompt phrases
 │   ├── foundations.md        check the environment, set up an empty project, root README
 │   ├── workspace.md          records, corrections, resume and Keep
 │   ├── discovery.md          learn the real workflow, write rules and scenarios
 │   ├── aspects.md            map what the product must get right and which experts it needs
 │   ├── practice.md           research an aspect, choose technology, the fixed outcomes
-│   ├── delegation.md         work contracts for separate workers
+│   ├── delegation.md         worker limits and work contracts
 │   ├── release.md            exposure tiers and the release sequence
 │   ├── repair.md             recurring or consequential defects and incidents
 │   ├── handoff.md            pass the project to a team
 │   └── experts/              expert playbooks, which double as worker briefs
+│       ├── solution.md       the whole situation around a product people rely on
 │       ├── security.md
 │       ├── performance.md
-│       ├── architecture.md
+│       ├── architecture.md   software architecture and saved work
 │       ├── code-design.md
 │       ├── verification.md   test strategy, tracing rules to checks, judging from outside
 │       ├── interface.md      when people see or touch the product
@@ -69,11 +71,13 @@ When the host activates RageShip, it loads [`SKILL.md`](../rageship/SKILL.md). T
 | Ambiguity, creative direction, new feedback or conflicting evidence | `interpretation.md` |
 | First use in a project, or the environment changed | `foundations.md` |
 | Continuing or maintained work, reconciliation, resume or Keep | `workspace.md` with the project route, current state and relevant contracts |
-| Comparison, a creator decision, undo or spoken input | `creator.md` |
+| Open taste, “I don't know”, features worth offering or business rules to settle | `choices.md` |
+| Comparing or undoing versions, spoken or shown input, rageprompt phrases | `creator.md` |
 | New product, substantial feature, changed workflow, audience or automation | `discovery.md` |
+| Anything a team, customers or another business will rely on, or work that joins existing systems | `experts/solution.md` |
 | Before starting a product, choosing technology, changing platform or making a consequential engineering decision | `practice.md` |
 | Multiple specialties or a change in exposure | `aspects.md` |
-| Work handed to separate workers | `delegation.md`. Each worker reads one expert playbook and one project folder |
+| Work handed to separate workers, “swarm it” or “zerg it” | `delegation.md`. Each worker reads one expert playbook and one project folder |
 | Saved work, imports, shared state or boundaries between components | `experts/architecture.md` |
 | Substantial implementation or safeguards in code | `experts/code-design.md` |
 | Designing or reviewing interactions and presentation | `experts/interface.md` |
@@ -94,6 +98,18 @@ Ask which observation could most change the next decision. Build enough of the r
 Protect data, authority and costly delivery decisions first. Keep disposable experiments isolated and identify the assumptions they tested. Retain the requested scope and continue building after the preview. Record the revision the creator saw when their feedback affects later work.
 
 Separate the technical result, the creator's reaction and any practical outcome. A faster checkout might still generate just as many calls about pickup. Use an existing baseline or observe the same task before and after if that would help. Adding analytics requires a reason and authority. A personal project can succeed on the creator's own terms.
+
+### Choices and essentials
+
+The [solution playbook](../rageship/references/experts/solution.md) derives what products of this kind normally need and sorts each capability for the project at hand.
+
+| Sorted as | What happens | Example for purchase approvals |
+| --- | --- | --- |
+| Essential | Built, because a promise the creator made fails without it | A history finance can search and nobody can edit |
+| Worth offering | Shown on the [choice board](../rageship/references/choices.md) and built if picked | Someone answers for a manager who is away |
+| Set aside | Left out, with a reason if the risk matters | Tax filing |
+
+The [brief](../rageship/assets/workspace/product/brief.md#choices) records what the creator saw and what they decided. [Current state](../rageship/assets/workspace/state/now.md) records whether each open decision has been raised. The list is derived again for each product, so the skill holds questions and no industry feature lists.
 
 ### From a promise to a failure test
 
@@ -309,6 +325,8 @@ Exclude credentials, customer data, raw chat and unsanitized output. A past appr
 
 Consider the standing responsibilities while following the task. Use an aspect map for shared or coordinated work.
 
+For work a team, customers or another business relies on, start with the solution playbook. It supplies the people, surroundings and essentials the other experts work from.
+
 1. Derive responsibilities from outcomes and exceptions. Consider perception, motion, sound, trust, money, identity, shared state, devices, access, regulation and recovery where relevant. Add a specialty when it changes a decision or covers a distinct risk.
 2. For each consequential aspect, create a folder, research current practice in primary sources, log those sources in `sources.md` and write `guide.md`.
 3. The coordinator assigns a role by pointing an agent at the relevant guide. Each worker's contract names the aspect folders it needs. Without workers, one agent covers the roles in sequence. A role assignment alone supplies no independent expertise.
@@ -322,9 +340,10 @@ Every project covers the first five areas. One agent can handle them together. L
 
 | Expert | On the map | Baseline in its playbook | What research adds to its folder |
 | --- | --- | --- | --- |
+| Solution architecture | When a team, customers or another business relies on the product | Ten questions to settle, from joining and authority to continuity and growth | What established products in this field share, sorted into essential, worth offering and set aside |
 | Security | Always | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
 | Performance | Always | Measure before and after, under the same conditions | Targets from the constraints, the platform's own measurement tools, its known costly patterns |
-| Architecture | Always | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register for independently changing parts or external consumers |
+| Software architecture | Always | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register for independently changing parts or external consumers |
 | Low-level design and code quality | Always | One reason to change per unit, each rule in one place, explicit interfaces, clean tools | The language's and framework's style guide, formatter, linter, idioms and layout |
 | Verification | Always | Predefined criteria, separate verification, real failure detection and creator judgment of taste | How this technology is tested, written as the test strategy and the definition of done |
 | Interface | When people see or touch the product | Hierarchy, contrast, focused controls, failure and retry | The platform's interface conventions and the accessibility standard that applies |
@@ -457,13 +476,14 @@ Distinguish product automation from repeatable engineering checks. A small test 
 
 ### Fixed outcomes
 
-Apply the nine outcomes wherever the relevant boundary exists. Record the reason when setting aside a significant risk.
+Apply the ten outcomes wherever the relevant boundary exists. Record the reason when setting aside a significant risk.
 
 | Outcome | What must be true |
 | --- | --- |
 | Trust | Decisions that matter are enforced where the user cannot alter them. Every read and write is limited to what the identity may touch. Proven with two synthetic identities and an anonymous one. |
 | Input and output | Everything crossing a boundary is checked, and nothing received can be reinterpreted as instructions. |
 | Secrets and private data | Secrets stay out of artifacts, history, logs and fixtures. Personal data is minimal, bounded in retention, protected and deletable. |
+| Accountability | Where a decision could be questioned later, the product records who did what, when and on which version. The record can't be altered through the product. |
 | Shared state | One authoritative source. A scarce thing is claimed atomically, tested by racing two actors. |
 | Outside effects | Anything that moves money, sends a message or calls a provider is verified at its source and safe to repeat. |
 | Bounded work | Caps on what one request, participant or job can consume. |
@@ -481,6 +501,7 @@ On first use the agent checks which tools it has. For continuing work it records
 | --- | --- |
 | Web access | Work from project evidence and the creator's account. Mark uncertain rules provisional. |
 | Separate workers | Cover each responsibility in sequence. Report review as self-review. |
+| Usage reporting or a spending cap | Stay at three workers and say so. Ask before going further. |
 | Browser or target device | Run logic and integration checks. Leave visual and device checks marked unchecked. |
 | Git | Take a recoverable private snapshot before editing. Check parent directories before initializing a repository. |
 | Required engine, runtime or build tools | Try compatible tools or authorized setup. Continue on the intended project, describe what still needs to run and leave build and launch steps. |
@@ -500,6 +521,8 @@ Use project and host controls to enforce policy. [The foundations playbook](../r
 - For tier 3 work, give the human reviewer the diff, the rule IDs and the check results the skill prepares, and make their approval a required step in the pipeline.
 
 ## What this repository checks
+
+[Behavioral trials](../evals/README.md) compare what an agent does with and without the skill. They run by hand and sit outside the installed package. Read their limits before quoting a result.
 
 CI runs [`scripts/validate.py`](../scripts/validate.py) on every push and pull request. It checks the single entry point, metadata, matching changelog version, Markdown-only package and local inline Markdown links. The entry point must be under 500 lines including frontmatter. Every playbook under `references/` needs a direct link from the entry point. Other installed files cannot route to playbooks. External URLs and heading fragments are outside these checks.
 
