@@ -14,12 +14,23 @@ Take the first row that fits. When you can't tell, take the earlier one, say wha
 
 | Situation | First version |
 | --- | --- |
-| One person, or people sharing one computer | The whole job, saved on that computer |
+| One person on one device, or people sharing one computer | The whole job, saved on that computer |
+| One person who said they use two devices, such as a phone and a laptop. Or a few people who each need it in their hands as they work, such as when a customer rings | The whole job on one computer today, and the same product prepared for an account they probably own already. See below |
 | People in several places, and the creator can already receive what they send | The creator's part, in the examples and in their own space. They record what reaches them by email, phone or paper, marked as recorded by them. Add another person's part to the examples, with sample people to switch between, when the creator said that person would use it. Everyone else joins at launch. If everyone does the same thing, build that one part and put other people's entries in the examples |
 | The idea can't be judged unless several people act on the same thing at once | One shared version, tried in two windows. It's also the one the creator opens |
 | People only read or look at it, such as a public page | Every page, opened on the creator's computer. Use only facts they gave or you confirmed, and mark each missing one where it belongs. Keep what changes often, such as opening hours, in one place and show them how to change it |
 
-Wire one real action through that way in before building anything else. Never build a second version, store or service beside it for developers or for launch. Leave one place where launch can swap in shared records or sign-in, and write down what changes there.
+Wire one real action through that way in before building anything else. Never build another version, store or service beside it for developers or for launch. Leave one place where launch can swap in shared records or sign-in, and write down what changes there.
+
+### Prepare it for an account they own
+
+Use this only for the second row. Many people already have an account that can keep a private file, show a page to the people they choose and send a message on time. Let that account hold the one record and decide who gets in. Then nothing is public, and there's no sign-in to build.
+
+- Use the same screens and rules. Only the place that saves changes, and it refuses two saves that clash.
+- If something must not be missed, have the account send the reminder. It arrives even when the product is closed.
+- Write one page that walks them through each click, including any warning they'll meet. Aim for six steps or fewer.
+- Try it against a stand-in. Say it hasn't run on the real service, and give them a made-up entry to test it with before they move their list.
+- Say who could see it and what it costs. Other people's details need the checks in the security playbook first. Moving is their decision. Until then the copy on the computer does the whole job.
 
 ## Let them start for real where it's safe
 
