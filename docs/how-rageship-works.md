@@ -169,7 +169,7 @@ The questions stay the same for a clinic, a warehouse or a studio. The answers c
 
 You can try the screens yourself. The code behind them is harder to judge, so the agent has to show it holds up.
 
-Each [business rule lives in one place](../rageship/references/experts/code-design.md), and automatic checks keep the code tidy. Then the agent [reviews what it built](../rageship/references/experts/code-review.md), with a second agent when your coding tool allows one. It removes what nobody needs, presses every button and breaks things on purpose to see whether the checks notice. The project's [README](../rageship/assets/project/README.md) explains the parts, the rules and the reasons to whoever works on it next.
+Each [business rule lives in one place](../rageship/references/experts/code-design.md), and automatic checks keep the code tidy. Then the agent [reviews what it built](../rageship/references/experts/code-review.md), with a second agent when your coding tool allows one. It removes what nobody needs, tries each action on its own screen and breaks things on purpose to see whether the checks notice. The project's [README](../rageship/assets/project/README.md) explains the parts, the rules and the reasons to whoever works on it next.
 
 You hear only what it means for you. “I found a way to order more than was approved, and fixed it before you tried it.”
 

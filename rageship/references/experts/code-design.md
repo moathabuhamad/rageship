@@ -1,10 +1,10 @@
 # Expert: code design
 
-Good code makes the next change small, safe and easy to find. Write the least code that keeps the promises. A first version usually fits in about two thousand lines, checks included. When it's heading past that, find what the job doesn't need or what's written twice.
+Good code makes the next change small, safe and easy to find. Write the least code that keeps the promises. Aim for under three thousand lines, styles and checks included. Count them when the main action works and again when the screens do. If it's heading past that, cut an action or merge two forms before writing more.
 
 ## Set the standard first
 
-Follow the project's own conventions. For a new project of several files, set up the usual formatter and linter for the language before writing most of the code. Turn on a limit for complexity. Add type checking when the language has it. One command formats, lints, builds and tests. Declare every tool it needs. Look up the maintainers' current guidance for whatever you're least sure of.
+Follow the project's own conventions. For a new project of several files, set up the usual formatter and linter for the language before writing most of the code. Use its recommended rules and run it on the first file you write. Let it warn about complexity, and read those warnings once in the review. Never let a tool change logic by itself. Add type checking when the language has it. One command formats, lints, builds and tests. Declare every tool it needs. Look up the maintainers' current guidance for whatever you're least sure of.
 
 ## Put each thing in one place
 
@@ -16,7 +16,7 @@ Rules, storage and screens are usually enough parts for a first version. Add ano
 - **Think one change ahead.** Picture a rule that needs something it doesn't use yet, such as what happened last week or who is asking. It should touch the rule, the call that hands it the facts and the words on screen. If storage would change too, fix the shape now.
 - **Work out the current state from recorded facts,** in one function that returns one named state. Flags that several places must reset will drift apart.
 - **Every change has one way in.** The shared safeguards live there: who may do it, whether the screen was old, whether it was sent before and whether anything is damaged. Each action holds only its own rule. A safeguard copied into each action gets forgotten in some.
-- **One undo for everything.** Keep what was saved before the last change and offer to go back to it. That replaces a reversing action for each kind of change. When several people share the data, put back only what that change touched.
+- **One undo for everything.** Keep the whole record from before the last change and offer to put it back, unless something has been saved since. The ordinary edit form fixes a mistake noticed later. Don't add an opposite for each action. Erasing a person clears them from undo too. Only when several devices share the data, put back just what that change touched.
 - **One form for adding and correcting** the same thing.
 - **Say each thing once.** That covers the list of operations, each kind of input such as money or dates, and each limit. Screens take limits and their wording from the rule.
 - **Keep practice things together.** Sample people, sample data, looks and the choices page sit in one folder. Delete it and the product still runs.
@@ -38,5 +38,6 @@ Keep two sets. The quick one covers rules, saving and requests, and finishes in 
 - Try each number in a rule at its limit and one step past it, each kind of person and each exception.
 - For anything shared, booked or counted, run random valid actions from a saved seed, including undo and screens opened several steps ago. After each one, check that the main promise still holds.
 - After a save, reopen and compare.
-- Wait for what a person would see, never for a fixed time. Give every wait an end.
+- Wait for what a person would see, never for a fixed time. Give every wait an end, and the whole run one too.
+- Start each check from its own small saved data, on the screen it tests. None may depend on an earlier one passing. Go through the whole job once.
 - A test that can't fail isn't a check. One that fails at random soon gets ignored.

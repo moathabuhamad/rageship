@@ -107,7 +107,7 @@ While you're deciding, you can switch between sample people to see what each one
 
 Often you don't have to wait for launch. When a mistake couldn't hurt anyone, you can start with your own list on your own computer the same day. Your agent says what that takes, such as a password and a weekly copy.
 
-The code matters too, even if you never open it. Your agent keeps [each business rule in one place](rageship/references/experts/code-design.md) and writes down how the product is built. Then it [reviews the code](rageship/references/experts/code-review.md), presses every button and breaks things on purpose. In [three early comparisons](evals/results/0.23.0.md), reviewers preferred the code built with RageShip. It took longer and still had bugs, and the test itself had flaws. A [stricter one](evals/protocol.md) comes next.
+The code matters too, even if you never open it. Your agent keeps [each business rule in one place](rageship/references/experts/code-design.md) and writes down how the product is built. Then it [reviews the code](rageship/references/experts/code-review.md), uses the product on a busy day and breaks things on purpose. In [three early comparisons](evals/results/0.23.0.md), reviewers preferred the code built with RageShip. It took longer and still had bugs, and the test itself had flaws. A [stricter one](evals/protocol.md) comes next.
 
 You can point at things too. Send a rough drawing, a photo of the form you use today or a recording of how it should move.
 

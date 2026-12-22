@@ -1,6 +1,6 @@
 # Settle what each action does on a bad day
 
-Most surprises come from an ordinary action meeting an ordinary disruption. People rarely mention these. A sweep done in your head gets forgotten in some of the actions, so write it down before the code. Never show the creator the list.
+Most surprises come from an ordinary action meeting an ordinary disruption. People rarely mention these. A sweep done in your head gets forgotten in some of the actions, so write it down once the main action works and before you build the rest. Never show the creator the list.
 
 ## List the actions
 
@@ -8,7 +8,7 @@ Skip this for a toy that saves nothing. For a personal product, list only the ac
 
 Write one row for each action that changes something, as a table at the top of one test file. Include the quiet ones, such as undo, cancel, edit, settings and import. If a row serves nothing the creator asked for and no promise needs it, leave that action out of the product.
 
-For each row, settle who may do it, every number in its rule and what happens in these situations. Where one can't occur, say why.
+For each row, settle who may do it and every number in its rule. Then settle what happens in these situations. Most answers are the same for every row, because every change has one way in. Write those once at the top, and in each row only what differs.
 
 - **Old screen.** They opened it, someone did something else to the same thing, then they saved.
 - **Sent twice.** The answer got lost, so they sent it again.

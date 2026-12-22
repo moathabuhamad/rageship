@@ -30,6 +30,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPOSITORY = HERE.parent.parent
 SKILL = REPOSITORY / "rageship"
 ARMS = ("none", "skill")
+QUESTIONS = ("code", "creator")
 TOOLS = "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch,Skill"
 BUILD_LIMIT = 90 * 60
 JUDGE_LIMIT = 60 * 60
@@ -43,6 +44,7 @@ HIDDEN_VARIABLES = (
     "CLAUDE_CODE_MESSAGING_TOKEN",
     "CLAUDE_ADDITIONAL_DIRECTORIES",
     "CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD",
+    "TRIAL_SECOND_JUDGE",
 )
 HIDDEN_FOLDERS = ("/home/user", "/root/.claude/projects", "/root/.claude/file-history")
 # The judges' second seat uses another model, so one model's taste can't decide a pair.
@@ -389,6 +391,7 @@ def main():
     parser.add_argument("runs", type=pathlib.Path)
     parser.add_argument("only", nargs="*")
     parser.add_argument("--arm", choices=ARMS)
+    parser.add_argument("--question", choices=QUESTIONS)
     parser.add_argument("--jobs", type=int, default=4)
     options = parser.parse_args()
     if options.action == "judge" and not os.environ.get(SECOND_JUDGE):
@@ -405,7 +408,7 @@ def main():
             for arm in ARMS:
                 clean_copy(case, arm, runs)
         # One seat across all cases before the next, so judges running together rarely share a product.
-        chairs = [(question, seat) for seat in (0, 1) for question in ("code", "creator")]
+        chairs = [(question, seat) for seat in (0, 1) for question in QUESTIONS if options.question in (None, question)]
         work = [(judge, case, *chair, runs) for chair in chairs for case in cases]
         if options.action == "replay":
             work = [(replay, case, runs) for case in cases]

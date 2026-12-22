@@ -146,13 +146,13 @@ The same file lists what the product states as fact, such as a warning or a tota
 Passing tests show that the tested things work. They don't show that the next change will be safe. The [code review playbook](../rageship/references/experts/code-review.md) adds one pass of six steps before a first version is offered.
 
 1. Read every file as the next developer, and remove what nobody needs.
-2. Press every control, saving buttons twice.
+2. Press everything that changes something, saving buttons twice. Reopen and look for the effect.
 3. Spoil a save. Use two windows, a refusal and a lost answer.
 4. Follow each rule past the moment it is first applied.
-5. Plant six faults in the least considered actions. The checks should notice.
+5. Plant six faults in the least considered actions, in the background. The checks should notice.
 6. Install and check one clean copy using only what the project wrote down.
 
-A worker who built none of it does this when the host and limits allow. Otherwise the agent makes a separate pass and says it reviewed its own work. Known harm is always fixed, or the part that causes it comes out, before anyone tries the version. Formatting, lint and a complexity limit run in the project's own check command, because written advice alone drifts.
+A worker who built none of it does this when the host and limits allow. Otherwise the agent makes a separate pass and says it reviewed its own work. Known harm is always fixed, or the part that causes it comes out, before anyone tries the version. Formatting and lint run in the project's own check command, because written advice alone drifts.
 
 ### From a promise to a failure test
 

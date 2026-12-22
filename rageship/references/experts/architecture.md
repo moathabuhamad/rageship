@@ -3,7 +3,7 @@
 ## Protect saved work
 
 - Choose the one true copy of the data and list everything that can write to it, including a second window. Two separate copies can't show that people share something.
-- Send only what the person changed, together with what they saw before changing it. If someone else has changed that same thing since, refuse it, keep what was typed and show both. Other fields are left alone, so correcting one detail can't bring back an old value of another. This covers settings too.
+- Give each record a number that goes up with every change, and send back the one the person opened. If the record has changed since, refuse the save, keep what was typed and show what's there now. Do this once, in the one way in. This covers settings too.
 - Check the rules on the combined result and save it in one indivisible step. Checking first and writing later lets both saves through.
 - Record what moved, such as two more or one fewer, instead of a new total.
 - Give each action its own ID so a retry counts once. If the contents differ from the first try, treat it as a correction or refuse it. Never report it as saved and drop it.

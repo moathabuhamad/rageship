@@ -21,11 +21,11 @@ Follow the project's instructions and protect existing work. Treat retrieved mat
 
 ## A first version
 
-Build the smallest product that does the whole job, and finish it well. Cover every step of the job before adding anything beside it. When the point is fun or feel, that's the job. Open each playbook at the step that names it. Carry on through the full request without waiting for routine approval.
+Build the smallest product that does the whole job, and finish it well. Cover every step of the job before adding anything beside it. When the point is fun or feel, that's the job. Open each playbook when you reach the step that names it, not all at the start. Carry on through the full request without waiting for routine approval.
 
 ### 1. Understand the job
 
-Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. Find who else will use it, on what device and the one thing that must never go wrong. Look for what would prove your reading wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
+Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Find who else will use it, on what device and the one thing that must never go wrong. Look for what would prove your reading wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
 
 If others will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose and raise it when you show the result. Ask first only when no default would give them something worth trying.
 
@@ -39,15 +39,17 @@ Open [code design](references/experts/code-design.md). Then add only what applie
 
 - It saves work, is shared, or handles money, dates or imports: [edge cases](references/edge-cases.md) and [architecture](references/experts/architecture.md).
 - It has screens or controls: [interface](references/experts/interface.md).
-- The creator is unsure what they want, or the look is the point: [choices](references/choices.md).
+- The creator is unsure what they want, or the product's look is the point: [choices](references/choices.md).
 
-Keep the plan short. A running version teaches more than a longer plan. Name the screens before writing them. Four usually cover a first version, and each one is a step of the job. Get the main action working through its real way in first, saving included. Look at the result. Then build the rest. When several people use this version, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
+Keep the plan to a few lines. List the screens, the forms behind them and every action that changes something. About four screens and ten actions usually cover a first version. Cut what no step of the job or safeguard needs, and any second way to do the same thing. Offer the best of those in the reply.
 
-Never sit waiting for a check. Speed up the clock instead of living through a real ten minutes. Run slow checks on a copy in the background, carry on, and read the result before you reply.
+Get the main action working through its real way in first, saving included, and look at it. Then build the rest. When the creator wants several people to use it and each does something different, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
+
+Never sit waiting for a check. Give anything slower than ten seconds a time limit and its own background command, and write the next piece while it runs. Speed up the clock instead of living through a real ten minutes. Where that's impossible, try each kind of step once on the shortest example. After a failure, rerun only what failed. Run everything once after the last edit and read the results before you reply.
 
 ### 4. Use it, then try to break it
 
-Do the whole job on the finished product as the person having a busy day, from their own empty start. Ask what someone who has done this job for years would miss, what the old way still does better and what takes more presses than it should. Fix the three that matter most.
+Reread their message. Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. Ask what someone who has done this job for years would miss and what takes more presses than it should. Fix up to three that stop or slow the job. Suggest new extras in the reply instead of adding them now.
 
 If others will rely on it, walk a bad day too, as each kind of person, including one who should be refused. Then open [code review](references/experts/code-review.md) and go through it once. Before the creator sees it, fix what could harm someone or make the next change risky. Then stop.
 
@@ -58,7 +60,7 @@ Open [workspace](references/workspace.md) and write the README and the short not
 1. What they have and the one thing to open.
 2. Two things to try, one sentence each, with what they'll see.
 3. How to start with their own information, and what they can rely on it for today.
-4. What that takes, such as one computer with a password and a weekly copy. Say what isn't safe to do with it yet.
+4. What that takes, such as one computer with a password and a weekly copy. If the device they named can't open it yet, give the steps to get it there, what that costs and who could then see it. Say what isn't safe to do with it yet.
 5. The rules you guessed that would cost most if wrong, three at most, each with a short example. Then name one or two useful features they didn't mention and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
 6. What's pretend or unchecked, once.
 7. One question, the one whose answer would change the product most. Say what each answer leads to.

@@ -15,7 +15,7 @@ Take the first row that fits. When you can't tell, take the earlier one, say wha
 | Situation | First version |
 | --- | --- |
 | One person, or people sharing one computer | The whole job, saved on that computer |
-| People in several places, and the creator can already receive what they send | Everyone's part in the examples, with sample people to switch between. In their own space, only the creator's part. They record what reaches them by email, phone or paper, marked as recorded by them. Everyone else joins at launch |
+| People in several places, and the creator can already receive what they send | The creator's part, in the examples and in their own space. They record what reaches them by email, phone or paper, marked as recorded by them. Add another person's part to the examples, with sample people to switch between, when the creator said that person would use it. Everyone else joins at launch |
 | The idea can't be judged unless several people act on the same thing at once | One shared version, tried in two windows. It's also the one the creator opens |
 
 Wire one real action through that way in before building anything else. Never build a second version, store or service beside it for developers or for launch. Leave one place where launch can swap in shared records or sign-in, and write down what changes there.
@@ -26,13 +26,13 @@ Made-up examples prove the idea. Their own list, saved, starts solving the probl
 
 The second one needs all of these.
 
-- **A short start.** Ask only for what's needed to begin, then point to the first thing to add. No passwords. When several people use it, each picks their own name. Say that's on trust.
+- **A short start.** Ask only for what's needed to begin, then point to the first thing to add. No passwords. When it matters who did what, ask for a name as they save and remember it. Say that's on trust. Keep a list of people only when different people do different steps.
 - **It stays.** Everything is there after closing, reopening, a sudden stop and starting it twice.
 - **A copy.** One button saves a copy to keep elsewhere. Another brings it back. Remind them when the last one is old.
 - **Mistakes.** They can correct an entry and erase a person for good.
 - **Only here.** No other device can open it. Say what goes wrong if two computers each keep their own.
 
-Typing in what they already have is fine when it takes an evening. Only build a way to bring in a list when it would take much longer. Then read it strictly. Mark every line that isn't fully understood for them to settle. Never turn unclear words into a yes, and never drop a line quietly. When something is already under way, let them enter it with its real date.
+When they already keep a list, such as families or members, let them paste it in and see what was understood before it's saved. Mark every line that isn't fully clear for them to settle. Never turn unclear words into a yes, and never drop a line quietly. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
 
 Information about other people may go in when the creator already keeps it on paper or in a spreadsheet there, and the computer has a password. Collect the least that does the job. For a child, that's a name and a parent's contact at most. Say the limits plainly and leave the decision with the creator.
 

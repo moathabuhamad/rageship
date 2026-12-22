@@ -6,19 +6,19 @@ Start with who uses it, where they are and what they're trying to get done. A co
 
 ## Build it well
 
-- Open on the thing people came to do. Put the main action where they start. Cut panels and explanations that compete with it.
+- Open on the thing people came to do. Someone who has never seen it should manage the main task from there, with nothing in the way, such as being asked who they are. Say the answer large, then what to do next. Cut panels and explanations that compete with it.
 - Use one readable typeface, a clear order of importance and one spacing scale. Leave more space between groups than inside them.
 - Reach at least 4.5:1 contrast for normal text and 3:1 for large text and control edges. Keep focus visible and targets generous. Never signal with color alone. Respect reduced motion.
 - Make every task work by keyboard as well as by pointer or touch. A focused control keeps its normal keys. Name controls, selected states and errors for assistive technology.
 - Say what happened after each action, next to where it was pressed. Offer undo for easy mistakes. Prevent an accidental second press.
 - Draw the other states too: first use, empty, loading, full, refused, failed and done. On first use, say what to do first. Set up the examples so the creator can reach the states that change what someone does next.
 - When something fails, keep what they typed and give the next step in plain words.
-- When the answer is no, offer the nearest yes.
+- When the answer is no, offer the nearest yes and let them take it from there. That goes for changing something as well as adding it.
 - Show the number people decide on. One total that mixes different kinds misleads.
 - Make each list for the moment it's used. A morning list covers everything due that day.
 - Say only what happened. A finish message counts what was done, not what was planned.
 - Design for the thirtieth time as well as the first. Let people skip what they already know and change the pace.
-- When people choose or make something with it, offer the range an ordinary session needs.
+- When people make or choose something with it, what it makes matters most. Make that convincing before anything else, start them from several finished examples and offer the range an ordinary session needs.
 - For games and interactive media, match feedback to input, make the goal obvious and give a quick way to retry.
 
 ## Look before you share
