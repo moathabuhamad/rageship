@@ -11,7 +11,7 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - Reach at least 4.5:1 contrast for normal text and 3:1 for large text and control edges. Keep focus visible and targets generous. Never signal with color alone. Respect reduced motion.
 - Make every task work by keyboard as well as by pointer or touch. A focused control keeps its normal keys. Name controls, selected states and errors for assistive technology.
 - Show what can be done. An action hidden behind a click that nothing points to might as well be missing.
-- Let people act on the thing where they see it. Swapping two people starts from one of them, not from a form with three lists. What's done most takes the fewest presses, and the usual case needs no extra one. Something just added is ready to use.
+- Let people act on the thing where they see it. Swapping two people starts from one of them, not from a form with three lists. What's done most takes the fewest presses, and the usual case needs no extra one. Something just added is ready to use, and the next one can be typed straight away.
 - When the people using it aren't used to computers, a form asks only what the job can't go on without. The rest can be added later.
 - What happens in one moment belongs on one screen, such as taking something back, what's owed and the payment.
 - Say what happened after each action, next to where it was pressed. Offer undo for easy mistakes. Prevent an accidental second press, including one that lands on the next item when a list moves up.
