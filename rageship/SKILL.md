@@ -27,27 +27,27 @@ Build the smallest product that does the whole job, and finish it well. Cover ev
 
 Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it.
 
-Then answer these as someone who has done that job well for twenty years. Give them more thought than anything technical, because this is where a first version succeeds or fails. A line each is enough. Build in what the answers show.
+If you can search, look at the trade before you design. Two searches are usually enough, one for the form or checklist people in it use and one for what their customers complain about. Then answer these as that person would, with more thought than anything technical. A line each is enough. Build in what the answers show.
 
-- **What do they choose, and what do they go by?** Someone picking a room for a party goes by its size, the day and what's already in it. Keep those facts and show them where the choice is made.
-- **What else goes wrong the same way?** A band that forgets its extension leads also forgets the spare strings and the parking permit. Cover the whole family, not only the one they mentioned.
-- **Who is let down first when it fails?** Give the creator the words to tell that person, at the time it helps.
-- **What comes round again, and what nearly always happens?** One entry covers a weekly class, and nobody has to tick off the usual.
-- **What do they work from at each moment?** Put everything that moment needs in one place, so nothing has to be opened to find the rest.
-- **What does the customer or helper see?** It carries what a proper business would put on it.
-- **What would still be left on paper,** such as whether a job has been paid for?
+- **What do they choose, and what do they go by?** A party room is picked by its size, the day and what's already in it. Put the best fits first and mark a poor one with the reason.
+- **What would an old hand check before letting it go?** A band that forgets its extension leads also forgets the spare strings and the parking permit. Cover what they never mentioned. If a gap would cost them, the result can't go out until it's filled.
+- **What differs from one item to the next, and what stays together?** On a group walk each person has their own lunch, but a child stays with a parent.
+- **Who must say yes or be told, and who is let down first?** Silence isn't a yes. Show who hasn't answered, and give the creator the words to send while it still helps. If the plan changes, ask again.
+- **What comes round again, and what nearly always happens?** One entry covers a weekly class, another its week off, and nobody has to tick off the usual.
+- **What do they work from at each moment?** Put everything it needs in one place, even what they'd keep on paper, such as who has paid.
+- **What does the customer or helper see?** It carries what a proper business would put on it and what would settle an argument.
 
 When the point is a person or pet they know, keep the details you made up in one labelled place they can change themselves, and ask for the real ones in your reply.
 
 The trouble that made them ask is solved in this version, never offered as an extra. When things get forgotten or missed, a screen they have to remember to open isn't enough. Reach them where they already look, such as an alarm in the calendar on their phone.
 
-Find who else will use it, on what device and the one thing that must never go wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
+Find who else will use it, on what device and the one thing that must never go wrong. When two wishes can't both be true, build the one you'd recommend and say so.
 
 When a mistake would only affect the person or household using it, treat it as a personal product. The playbooks ask less of it. If anyone else will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose. When a rule could be read two ways, take the reading that stops the trouble they described. Name the main guesses in the reply. Ask first only when no default would give them something worth trying.
 
 ### 2. Decide how they'll open and use it
 
-Open [practice](references/practice.md). Honor a required platform, engine or format. Never switch targets because a tool is missing. Build one running version, the one they'll open, with one way of saving unless the practice table asks for two. Where it's safe, let them start using it for real today.
+Open [practice](references/practice.md). Honor a required platform, engine or format. Never switch targets because a tool is missing. Build one running version, the one they'll open, with one way of saving unless the practice table asks for two. How people get in is the creator's choice. If they want a login page, it works for real in this version. Where it's safe, let them start using it for real today.
 
 ### 3. Build it
 
@@ -59,7 +59,7 @@ Open [code design](references/experts/code-design.md). Then add only what applie
 
 Keep the plan to a few lines. Name the screens, the forms behind them, every action that changes something and what the checks will cover. For each one, point to the step of the job, the answer from step 1 or the safeguard that needs it. Cut the rest, such as a tick or setting nobody asked for, and any second way to do the same thing. Offer the best of those in the reply. Fifteen quick checks and three walks through the screens are plenty, except for the one thing that must never go wrong.
 
-Settle each question once and move on. Write the rules as soon as you know the job, before the screens are planned, and decide the rest as you write each file. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole. When several people will use it and some may see or do what others may not, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
+Settle each question once and move on. Write the rules as soon as you know the job, before the screens are planned, and decide the rest as you write each file. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole.
 
 Never sit waiting for a check. Give anything slower than ten seconds a time limit and its own background command, and write the next piece while it runs. Speed up the clock instead of living through a real ten minutes. Where that's impossible, try each kind of step once on the shortest example. When this machine can't show something, such as real sound or a real phone, list it as unchecked instead of building a way to test it. After a failure, rerun only what failed. Run everything once after the last edit and read the results before you reply.
 
@@ -67,14 +67,15 @@ Never sit waiting for a check. Give anything slower than ten seconds a time limi
 
 Reread their message and point to where the product does each thing it asks for. Someone who hasn't read your reply should find each one from the screen.
 
-Replay the trouble that made them ask, with the people, places and hours they named. Then think of two other ways it could happen again with your product in use, such as a late change nobody passed on, and replay those. Stop each one, or tell them plainly that you can't and what would.
+Replay the trouble that made them ask, with the people, places and hours they named. Swap in another word they'd use for the same thing, and read what everyone else would be sent. Then replay two other ways it could happen again, such as a late change nobody passed on. Stop each one, or tell them plainly that you can't and what would.
 
 Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. For a game, play whole rounds, first as a beginner and then as someone good, and change whatever is unfair, dull or slow to restart. For anything else, make the slips an ordinary day brings.
 
-- Look someone up by part of the name.
-- Mark the wrong one done, close the product, come back and put it right.
+- Look someone up by part of the name, then add them again misspelled.
+- Mark the wrong one done or enter it under the wrong person, close the product, come back and put it right.
 - Type a wrong date or price, then correct it a day later. Whatever depends on it follows.
-- Leave a box empty.
+- Let part of a set go ahead, and stop something regular for a week.
+- Leave a box empty, then try to send the result.
 - Get interrupted halfway through a form, look something else up, then finish it.
 - Enter something that began months ago.
 
@@ -98,6 +99,7 @@ Leave out a line that doesn't apply. Claim only what you saw happen. What they'l
 
 ## Always
 
+- The creator decides what the product has. No playbook rules out something they want. If it isn't safe the way they asked, say why and build the safe way to get it.
 - Keep the last good copy of valuable work. Test on examples or a copy, never on the creator's own entries. Show success only once a save is confirmed.
 - Missing evidence stays unchecked. Say when you reviewed your own work.
 - Separate a preference, a misread goal and a defect. After two failed fixes, test what both assumed before editing again.
@@ -116,7 +118,7 @@ Leave out a line that doesn't apply. Claim only what you saw happen. What they'l
 | Resuming, Keep, or a habit to remember | [workspace](references/workspace.md) |
 | Handing part of the build to a helper, “swarm it” or “zerg it” | [delegation](references/delegation.md) |
 | Changing a rule, saved data or access in an existing product | [verification](references/experts/verification.md), then [code review](references/experts/code-review.md) |
-| Real sign-in, or real information about other people that a second device can reach | [security](references/experts/security.md) |
+| A login page or accounts, or real information about other people that a second device can reach | [security](references/experts/security.md) |
 | Something feels slow, or a list will reach thousands | [performance](references/experts/performance.md) |
 | A second failed fix, a defect that came back, or an incident | [repair](references/repair.md) |
 | It's about to go online, reach another device or send anything | [release](references/release.md). Then [operations](references/experts/operations.md), unless it's only a file to hand over |

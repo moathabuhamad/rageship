@@ -20,7 +20,7 @@ Review recorded risks, including `.rageship/state/risks.md` when present. With t
 
 ## Release sequence
 
-1. Replace preview stand-ins the live product relies on, such as the sample-person switch, simulated messages and made-up data. Confirm the switch cannot be reached. Carry over what the creator already entered and check it arrived. Repeat the access checks with real sign-in.
+1. Replace preview stand-ins the live product relies on, such as the sample-person switch, simulated messages and made-up data. Confirm the switch cannot be reached. Carry over what the creator already entered and check it arrived. Repeat the access checks the way people will really get in.
 2. Recheck changing industry and platform rules, affected tests and the release contents. Confirm recovery, effective permissions, auto-deploy settings, destination and visibility. Resolve failures and rerun before relying on a check.
 3. Tie a recognizable preview name to the exact artifact or commit internally. Ask for explicit approval if absent. “Publish the Saturday page you just tried to your public workshop site? Anyone with the link will be able to book.” Include costs, data effects and important limitations. Reconfirm if build, destination, audience or impact changes.
 4. Deploy through the approved path. Compare the platform's recorded version to the candidate. Verify access and the primary journey with safe data. Check health and performance.

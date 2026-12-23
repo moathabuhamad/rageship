@@ -103,7 +103,7 @@ Say so. Your agent can [show you choices](rageship/references/choices.md) and le
 
 For something other people will rely on, your agent also [thinks through the whole situation](rageship/references/experts/solution.md). Who joins and leaves? What happens to the spreadsheet you use now? Who can show what was approved six months later?
 
-While you're deciding, you can switch between sample people to see what each one sees. Real sign-in comes at launch, unless signing in is what you want to try.
+How people get in is up to you. If you want a login page, it can be there from the first version. If you don't, you can switch between sample people to see what each one sees.
 
 Often you don't have to wait for launch. When a mistake couldn't hurt anyone, you can start with your own list on your own computer the same day. Your agent says what that takes, such as a password and a weekly copy.
 

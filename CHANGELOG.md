@@ -15,6 +15,8 @@
 - Reply in about 300 words. Say how the product stops the trouble they described, what to do next, what it can't do and what would lose their information. Ask one question at the end.
 - Show the choices page when the creator is unsure or the look is the point. Otherwise suggest a feature or two in the reply.
 - Leave a README for the next developer and one short notes file. Open a playbook only at the step that needs it.
+- Leave the login page to the creator. If they want one, it's in the first version and works for real. Earlier versions kept it for launch.
+- Look at the trade before designing, starting with the forms its people use and what their customers complain about. When a website refuses to open, try four other honest ways to get the answer and say what stays unconfirmed.
 - Correct the published 0.23.0 comparison and add a [stricter trial](evals/protocol.md) with its bar set in advance.
 
 ## 0.23.0

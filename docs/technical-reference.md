@@ -81,7 +81,7 @@ When the host activates RageShip, it loads [`SKILL.md`](../rageship/SKILL.md). T
 | Resume, Keep or a habit to remember | `workspace.md` |
 | Work handed to separate workers, “swarm it” or “zerg it” | `delegation.md`. Each worker reads one expert playbook and one project folder |
 | Changing a rule, saved data or access in an existing product | `experts/verification.md` |
-| Real sign-in, or real information about other people that a second device can reach | `experts/security.md` |
+| A login page or accounts, or real information about other people that a second device can reach | `experts/security.md` |
 | Something feels slow, or a list will reach thousands | `experts/performance.md` |
 | Recurring defect, two failed fixes or breakage for users | `repair.md` |
 | It will go online, reach another device or send anything | `release.md`, then `experts/operations.md` |
@@ -109,11 +109,11 @@ The [solution playbook](../rageship/references/experts/solution.md) derives what
 
 The [project notes](../rageship/assets/workspace/CONTEXT.md) record what the creator decided, what was assumed and whether they were told. The list is derived again for each product, so the skill holds questions and no industry feature lists.
 
-### What stays out of the preview
+### How people get in
 
-Previews exist for the conversation between the creator and the agent. A creator can switch between a few sample people and see what each one may do. Building real sign-in and account management at that point slows them down without teaching anyone about the idea. The exception is a creator who wants to try signing in.
+The creator decides. If they want a login page or accounts, the first version has them, built with a maintained service or library and checked against the [security playbook](../rageship/references/experts/security.md). If they haven't said, the agent builds the least that lets people do the job and offers a login when it would help. A creator can also switch between a few sample people and see what each one may do.
 
-Access rules are still enforced in the preview, separately from how a person is identified, so real sign-in can replace the switch at launch. The [release sequence](../rageship/references/release.md) starts by removing the switch and other stand-ins, then repeats the access checks.
+Access rules are enforced either way, separately from how a person is identified, so a login can replace the switch at any point. The [release sequence](../rageship/references/release.md) starts by removing the switch and other stand-ins, then repeats the access checks.
 
 ### Using it for real before launch
 
@@ -160,7 +160,7 @@ A personal product, where a mistake would only affect the person or household us
 
 ### From a promise to a failure test
 
-Before designing a new build, the agent should check the relevant playbooks and primary sources. Record a rule that matters to the product, where it came from and any exception. Reuse up-to-date project sources when they apply. If the agent can't access a source, flag the assumption for review.
+Before designing a new build, the agent should check the relevant playbooks and primary sources. Record a rule that matters to the product, where it came from and any exception. Reuse up-to-date project sources when they apply. If a page won't open, the [practice playbook](../rageship/references/practice.md) says what to try next. The agent reports what it read, what came only from search results and what's unconfirmed.
 
 “I want to finish this tomorrow.” To check that promise, start with a drawing you can recognize after a restart.
 
@@ -298,7 +298,7 @@ A reversible experiment can stay in the conversation. A small edit updates only 
 | Acceptance scenarios | `scenarios/` | Someone who didn't build it will judge it | Verification |
 | Test strategy and definition of done | `aspects/verification/strategy.md` | Someone else will build part of it | Verification |
 | Specialist contract, guide, sources and findings | `aspects/<aspect>/` | A helper owns that specialty | That expert |
-| Security requirements and threat list | `aspects/security/guide.md` | Real sign-in, or real information a second device can reach | Security |
+| Security requirements and threat list | `aspects/security/guide.md` | A login page or accounts, or real information a second device can reach | Security |
 | Decision log | `decisions/` | A choice is costly to reverse and needs its reasons kept | Coordinator |
 | Task and its result | `work/NNN-outcome/` | Before a helper starts building, report on return | Coordinator, then the worker |
 | Test results | `state/checks.md` | Others will use it for real, or results are compared across versions | Verification |
@@ -385,7 +385,7 @@ One agent can handle these together. Load the relevant playbook at its trigger. 
 | Expert | When | Baseline in its playbook | What research adds to its folder |
 | --- | --- | --- | --- |
 | Solution architecture | When a team, customers or another business relies on the product | Eight questions to settle, from authority to obligations | What established products in this field share, sorted into essential, worth offering and set aside |
-| Security | Real sign-in, or real information a second device can reach | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
+| Security | A login page or accounts, or real information a second device can reach | The fixed outcomes and the review procedure | Who could misuse the product. Every named attack class for this kind of product and the chosen technology, each with its mechanism, whether it is on by default and a test that attempts it |
 | Performance | Something feels slow, or a list will reach thousands | Measure before and after, under the same conditions | Targets from the constraints, the platform's own measurement tools, its known costly patterns |
 | Software architecture | It saves work or is shared | Trace the journey, agree on boundaries, protect saved work across failures and concurrent edits | How products with these constraints are structured and how those structures fail. The contract register for independently changing parts or external consumers |
 | Code design and review | Every build of its own | One reason to change per unit, each rule in one place, explicit interfaces, enforced tools and a separate review | The language's and framework's style guide, formatter, linter, idioms and layout |

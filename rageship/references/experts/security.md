@@ -2,7 +2,7 @@
 
 ## Build the guide
 
-The fixed outcomes (practice playbook) say what must be true. This skill names no attack by technology, so the security expert has to. Do this before real sign-in, or before a second device can reach real information about other people. For a private first version, the outcomes in the practice playbook are enough. Repeat it when the technology changes. Real sign-in uses a maintained service or library, never your own.
+The fixed outcomes (practice playbook) say what must be true. This skill names no attack by technology, so the security expert has to. Do this before building a login page or accounts, or before a second device can reach real information about other people. For a private first version, the outcomes in the practice playbook are enough. Repeat it when the technology changes. A login uses a maintained service or library, never your own.
 
 1. Sketch who could misuse the product, what they want and which entry points they reach. Include an outsider, another customer, an insider and an automated caller.
 2. From the recognized security standard for this kind of product and the security documentation of each chosen technology, list every attack class that applies. Use their names. Record version and date.

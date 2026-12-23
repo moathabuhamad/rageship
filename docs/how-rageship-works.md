@@ -193,7 +193,7 @@ A racing game and a print shop have different reasons to care about timing. The 
 
 Before writing its own solution, the agent checks what your project and established tools already handle well. For instance, can the shop's existing software reserve the last copy safely when two orders arrive together? If it can, the agent can use that and test it. If it can't, the agent needs to explain the gap before you take orders.
 
-Every first version gets a code review before you see it. Other reviews depend on the risks. When a product saves or shares work, the agent plans how to protect it from failures and clashing edits. Real sign-in, or real information about other people that a second device can reach, calls for a security review. That review names the threats to the chosen technology, records a defense and a test for each, and checks the candidate against that list. Performance gets a closer look when something feels slow or a list will reach thousands.
+Every first version gets a code review before you see it. Other reviews depend on the risks. When a product saves or shares work, the agent plans how to protect it from failures and clashing edits. A login page, or real information about other people that a second device can reach, calls for a security review. That review names the threats to the chosen technology, records a defense and a test for each, and checks the candidate against that list. Performance gets a closer look when something feels slow or a list will reach thousands.
 
 Some requirements hold across projects. Users shouldn't be able to grant themselves access. Two sellers need one reliable stock count. Saved work needs a way to recover it. The [technical reference](technical-reference.md#how-technology-gets-chosen) lists the checks.
 
