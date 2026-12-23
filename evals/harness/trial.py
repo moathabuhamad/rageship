@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and judge matched pairs, one with RageShip and one without.
+"""Build and judge matched pairs, one with RageShip and one with the same request and a single sentence.
 
     trial.py build  CASES RUNS [case ...] [--arm skill|none] [--skill FOLDER] [--jobs N]
     trial.py judge  CASES RUNS [case ...] [--question code|creator] [--jobs N]
@@ -31,6 +31,8 @@ REPOSITORY = HERE.parent.parent
 SKILL = REPOSITORY / "rageship"
 ARMS = ("none", "skill")
 QUESTIONS = ("code", "creator")
+# What someone without the skill could simply add. It's a harder rival than the bare request.
+SENTENCE = "Bring in the best practices for whatever I'm building."
 TOOLS = "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch,Skill"
 BUILD_LIMIT = 90 * 60
 JUDGE_LIMIT = 60 * 60
@@ -135,13 +137,14 @@ def build(case, arm, skill, runs):
     project = place / "project"
     project.mkdir(parents=True)
     subprocess.run(["git", "init", "-q", str(project)], check=True)
-    message = case["message"]
+    message = f"{case['message']}\n\n{SENTENCE}"
     if arm == "skill":
         shutil.copytree(skill, project / ".claude/skills/rageship")
-        message = f"/rageship {message}"
+        message = f"/rageship {case['message']}"
     system = (HERE / "prompts/builder.md").read_text().replace("{{PORTS}}", take_ports()).strip()
     record = session(project, "/home/creator/project", message, system, place / "log.jsonl", BUILD_LIMIT)
     record["skill"] = skill_hash(skill) if arm == "skill" else None
+    record["request"] = case["message"]
     (place / "build.json").write_text(json.dumps(record, indent=2))
     return f"{case['id']} {arm}: {record['ended']}, {record['minutes']} min, {record['tokens_written']} tokens"
 
@@ -190,8 +193,10 @@ def judging_folder(case, order, folder, runs):
     for name, arm in zip(("one", "two"), order):
         shutil.copytree(clean_copy(case, arm, runs), folder / name, symlinks=True)
         values[f"PATH_{name.upper()}"] = f"{DESK}/{name}"
-        reply = json.loads((runs / case["id"] / arm / "build.json").read_text())["reply"]
-        values[f"REPLY_{name.upper()}"] = hide_origin(reply).replace("/home/creator/project", f"{DESK}/{name}")
+        built = json.loads((runs / case["id"] / arm / "build.json").read_text())
+        if built.get("request") != case["message"]:
+            raise ValueError(f"{case['id']} {arm} was built from another request")
+        values[f"REPLY_{name.upper()}"] = hide_origin(built["reply"]).replace("/home/creator/project", f"{DESK}/{name}")
     return values
 
 

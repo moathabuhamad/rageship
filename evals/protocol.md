@@ -4,7 +4,7 @@ Written on 22 December 2026, before the first proof run. Later changes are liste
 
 ## The claim
 
-Given the same first message, an agent using RageShip gives a non-technical creator a better result than the same agent without it, and writes better code.
+Given the same first message, an agent using RageShip gives a non-technical creator a better result than the same agent told “Bring in the best practices for whatever I'm building”, and writes better code.
 
 ## Two kinds of cases
 
@@ -22,7 +22,7 @@ One pushed commit records this protocol, the [prompts](harness/prompts/), the [s
 
 ## The builds
 
-1. For each case, make one build with the skill and one without, from the same message. Both use the same model, settings, tools, network, machine and time limit. The only difference is that one project has the skill installed and the message starts with `/rageship`. Neither can start other agents.
+1. For each case, make one build with the skill and one without, from the same message. Both use the same model, settings, tools, network, machine and time limit. One project has the skill installed and its message starts with `/rageship`. The other message ends with “Bring in the best practices for whatever I'm building.” Nothing else differs. Neither can start other agents.
 2. Each build is a new session in its own folder with a neutral name. It can't reach this repository, the sealed file, another build or the conversation that started it. The script keeps everything the session was given.
 3. Start both builds of a case together. Run no more than two cases at a time.
 4. Time runs from sending the message to receiving the final reply. Tokens written are recorded too, because they don't depend on how busy the machine is.
@@ -65,7 +65,7 @@ An attempt also fails if any of these is true.
 ## What even a pass can't show
 
 - The skill, cases, builds and most judges share one family of models, and may share its taste.
-- The comparison is with no instructions. A short general prompt might also help.
+- The rival is one sentence. Another prompt might do better than that one.
 - These are first versions. Months of real use could change the picture.
 - Judges are agents. No real creator or working developer has judged these.
 - Removing RageShip's notes hides part of what it produced. Judges may still notice that one project followed a process.
@@ -75,5 +75,6 @@ An attempt also fails if any of these is true.
 
 All of these were made before the first proof build.
 
+- **23 December 2026. A harder rival.** The other build used to get the bare request. It now also gets one sentence asking for best practices, because anyone could add that without installing a skill. In practice an earlier RageShip that beat the bare request on fit only drew level with the sentence. Builds with the sentence also take longer than the bare request, so a limit of twice their time allows more than it did. The time limit will be settled again before the freeze.
 - **23 December 2026. Sixteen pairs instead of eight.** Attempt 1 needed 7 of 8 wins, with set 2 kept for a second attempt. It now uses both sets and needs 13 of 16. In practice the judges sometimes split on products that were close. With only eight pairs, a real advantage of eight wins in ten would have failed half the time. Sixteen pairs test twice as many products, and a lucky pass gets harder, from 3.5% to 1.1%. The share of wins needed drops from 88% to 81%. Later attempts need new sealed cases.
 - **22 December 2026. Each session's first process clears away finished programs and takes everything with it when it ends.** Finished browsers had been piling up and slowing the machine.
