@@ -30,7 +30,7 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - When people make or choose something with it, what it makes matters most. Make that convincing before anything else, start them from several finished examples and offer the range an ordinary session needs.
 - When they ask for a moment to be special, such as a winner or a goodbye, make it the best thing in the product. Give it a build-up, the whole screen and, where it fits, sound.
 - When one person runs it while others watch another screen, show that person what the others see. Make it work when the second screen only copies the first.
-- For games and interactive media, match feedback to input, make the goal obvious and give a quick way to retry.
+- For games and interactive media, match feedback to input, make the goal obvious and give a quick way to retry. Start with one press. Put the fun, the jokes and the surprises in what people see and do as they play, not in text to read between goes. Someone with ordinary reactions should sometimes lose.
 
 ## Look before you share
 
