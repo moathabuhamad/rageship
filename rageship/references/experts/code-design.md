@@ -32,7 +32,7 @@ Rules, storage and screens are usually enough parts for a first version. Add ano
 
 ## Test what people rely on
 
-Keep two sets. The quick one covers rules, saving and requests, in about twenty checks that finish in under ten seconds. Put similar cases in one table instead of one check each. The first time it's slow, make the slowest check faster or move it to the other set. Never drop the only check of a rule or a save. Run it after each change. The screen one is about three walks. Do the whole job from an empty start, replay the trouble that made them ask, and put a mistake right and reopen. Run it when the screens settle and once more after the last edit, as part of the review's clean start.
+Keep two sets. The quick one covers rules, saving and requests, in about fifteen checks that finish in under ten seconds. Put similar cases in one table instead of one check each. The first time it's slow, make the slowest check faster or move it to the other set. Never drop the only check of a rule or a save. Run it after each change. The screen one is about three walks. Do the whole job from an empty start, replay the trouble that made them ask, and put a mistake right and reopen. Run it when the screens settle and once more after the last edit, as part of the review's clean start.
 
 - Take the expected result from what the creator asked for, never from the code.
 - Try each number in a rule at its limit and one step past it, each kind of person and each exception.

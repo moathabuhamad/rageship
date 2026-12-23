@@ -23,9 +23,21 @@ Follow the project's instructions and protect existing work. Treat retrieved mat
 
 Build the smallest product that does the whole job, and finish it well. Cover every step of the job before adding anything beside it. When the point is fun or feel, that's the job. Open each playbook when you reach the step that names it, not all at the start. Carry on through the full request without waiting for routine approval.
 
-### 1. Understand the job
+### 1. Know the job like someone who's done it for years
 
-Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Add what they'd otherwise still have to keep on paper, such as whether a job has been paid for. When the same thing comes round again, such as a weekly lesson, one entry covers it. When the point is a person or pet they know, keep the details you made up in one labelled place they can change themselves, and ask for the real ones in your reply.
+Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it.
+
+Then answer these as someone who has done that job well for twenty years. Give them more thought than anything technical, because this is where a first version succeeds or fails. A line each is enough. Build in what the answers show.
+
+- **What do they choose, and what do they go by?** Someone picking a room for a party goes by its size, the day and what's already in it. Keep those facts and show them where the choice is made.
+- **What else goes wrong the same way?** A band that forgets its extension leads also forgets the spare strings and the parking permit. Cover the whole family, not only the one they mentioned.
+- **Who is let down first when it fails?** Give the creator the words to tell that person, at the time it helps.
+- **What comes round again, and what nearly always happens?** One entry covers a weekly class, and nobody has to tick off the usual.
+- **What do they work from at each moment?** Put everything that moment needs in one place, so nothing has to be opened to find the rest.
+- **What does the customer or helper see?** It carries what a proper business would put on it.
+- **What would still be left on paper,** such as whether a job has been paid for?
+
+When the point is a person or pet they know, keep the details you made up in one labelled place they can change themselves, and ask for the real ones in your reply.
 
 The trouble that made them ask is solved in this version, never offered as an extra. When things get forgotten or missed, a screen they have to remember to open isn't enough. Reach them where they already look, such as an alarm in the calendar on their phone.
 
@@ -45,9 +57,9 @@ Open [code design](references/experts/code-design.md). Then add only what applie
 - It has screens or controls: [interface](references/experts/interface.md).
 - The creator is unsure what they want, or the product's look is the point: [choices](references/choices.md).
 
-Keep the plan to a few lines. Name the screens, the forms behind them, every action that changes something and what the checks will cover. For each one, point to the step of the job or the safeguard that needs it. Cut the rest, such as a tick or setting nobody asked for, and any second way to do the same thing. Offer the best of those in the reply. Twenty quick checks and three walks through the screens are plenty, except for the one thing that must never go wrong.
+Keep the plan to a few lines. Name the screens, the forms behind them, every action that changes something and what the checks will cover. For each one, point to the step of the job, the answer from step 1 or the safeguard that needs it. Cut the rest, such as a tick or setting nobody asked for, and any second way to do the same thing. Offer the best of those in the reply. Fifteen quick checks and three walks through the screens are plenty, except for the one thing that must never go wrong.
 
-Settle each question once and move on. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole. When several people will use it and some may see or do what others may not, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
+Settle each question once and move on. Write the rules as soon as you know the job, before the screens are planned, and decide the rest as you write each file. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole. When several people will use it and some may see or do what others may not, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
 
 Never sit waiting for a check. Give anything slower than ten seconds a time limit and its own background command, and write the next piece while it runs. Speed up the clock instead of living through a real ten minutes. Where that's impossible, try each kind of step once on the shortest example. When this machine can't show something, such as real sound or a real phone, list it as unchecked instead of building a way to test it. After a failure, rerun only what failed. Run everything once after the last edit and read the results before you reply.
 
