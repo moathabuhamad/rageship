@@ -31,7 +31,7 @@ The trouble that made them ask is solved in this version, never offered as an ex
 
 Find who else will use it, on what device and the one thing that must never go wrong. When two wishes can't both be true, build the one you'd recommend and show both on one example in your reply.
 
-If others will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose. When a rule could be read two ways, take the reading that stops the trouble they described. Name the main guesses in the reply. Ask first only when no default would give them something worth trying.
+When a mistake would only affect the person or household using it, treat it as a personal product. The playbooks ask less of it. If anyone else will rely on it, open [solution](references/experts/solution.md). When something's unclear, take the default most people in that field would choose. When a rule could be read two ways, take the reading that stops the trouble they described. Name the main guesses in the reply. Ask first only when no default would give them something worth trying.
 
 ### 2. Decide how they'll open and use it
 
@@ -68,7 +68,7 @@ Then do the whole job on the finished product as the person having a busy day, f
 
 Fix whatever stops or slows the job. Suggest new extras in the reply instead of adding them now.
 
-If others will use it too, do each person's part and try what each should be refused. Whoever it's for, open [code review](references/experts/code-review.md) and go through it once. It has a shorter pass for a small personal product. Before the creator sees it, fix what could harm someone or make the next change risky. Then stop.
+If others will use it too, do each person's part and try what each should be refused. Whoever it's for, open [code review](references/experts/code-review.md) and go through it once. It has a shorter pass for a personal product. Before the creator sees it, fix what could harm someone or make the next change risky. Then stop.
 
 ### 5. Show it
 
@@ -82,7 +82,7 @@ Open [workspace](references/workspace.md) and write the README and the short not
 6. What's pretend or unchecked, once.
 7. One question, the one whose answer would change the product most. Say what each answer leads to.
 
-Leave out a line that doesn't apply. Claim only what you saw happen from their own empty start, not in the examples. A promise with “only”, “always” or “never” in it needs its own try, corrections included. Give a link only if you opened it. Leave out tools and tests unless they ask. An open decision that lives only in the notes hasn't been asked.
+Leave out a line that doesn't apply. Claim only what you saw happen. What they'll do with their own information must have worked from their own empty start, not only in the examples. A promise with “only”, “always” or “never” in it needs its own try, corrections included. Give a link only if you opened it. Leave out tools and tests unless they ask. An open decision that lives only in the notes hasn't been asked.
 
 ## Always
 

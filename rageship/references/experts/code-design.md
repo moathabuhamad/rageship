@@ -19,7 +19,7 @@ Rules, storage and screens are usually enough parts for a first version. Add ano
 - **One undo for everything.** Keep the whole record from before the last change and offer to put it back, unless something has been saved since. A mistake noticed later is fixed from the thing's own page. Its state can be set back there, so anything marked done by mistake can be reopened, even weeks later. If that would break a main promise, such as giving the same thing to two people, say why and what to do instead. Don't add a separate opposite for each action. Only when several devices share the data, put back just what that change touched.
 - **One form for adding and correcting** the same thing.
 - **Say each thing once.** That covers the list of operations, each kind of input such as money or dates, and each limit. Screens take limits and their wording from the rule.
-- **Keep practice things together.** Sample people, sample data, looks and the choices page sit in one folder. Delete it and the product still runs.
+- **Keep practice things together.** Sample people, sample data and looks sit in one folder. Delete it and the product still runs.
 
 ## Write it to be read
 
@@ -36,7 +36,7 @@ Keep two sets. The quick one covers rules, saving and requests, in about twenty 
 
 - Take the expected result from what the creator asked for, never from the code.
 - Try each number in a rule at its limit and one step past it, each kind of person and each exception.
-- When several people can claim the same thing, or two bookings can clash, run a fixed number of random valid actions from a saved seed, few enough to take a second or two, including undo and screens opened several steps ago. After each one, check that the main promise still holds.
+- When people claim the same thing from different devices, or a clash is the trouble that made them ask, run a fixed number of random valid actions from a saved seed, few enough to take a second or two, including undo and screens opened several steps ago. After each one, check that the main promise still holds.
 - After a save, reopen and compare.
 - Wait for what a person would see, never for a fixed time. Give every wait an end, and the whole run one too.
 - Start each check from its own small saved data, on the screen it tests. None may depend on an earlier one passing.

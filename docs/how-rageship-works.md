@@ -28,7 +28,7 @@ flowchart TD
     Idea["Describe an idea or a change"] --> Lead["Find the experience and what must stay"]
     Lead -->|Unfamiliar or consequential| Learn["Check real practice and exceptions"]
     Learn -->|Revise the interpretation| Lead
-    Lead -->|Ready| Build["Build the part that answers the biggest question"]
+    Lead -->|Ready| Build["Build the smallest version that does the whole job"]
     Lead -->|Clear small edit| Edit["Make the change"]
     Edit --> Check["Check what changed and what should stay"]
     Build --> Check
@@ -193,7 +193,7 @@ A racing game and a print shop have different reasons to care about timing. The 
 
 Before writing its own solution, the agent checks what your project and established tools already handle well. For instance, can the shop's existing software reserve the last copy safely when two orders arrive together? If it can, the agent can use that and test it. If it can't, the agent needs to explain the gap before you take orders.
 
-Every project gets attention to security, performance, architecture, code quality and verification. The depth depends on the risks. For instance, the security review identifies threats specific to the chosen technology, records a defense and a test for each, and checks the candidate against that list.
+Every first version gets a code review before you see it. Other reviews depend on the risks. When a product saves or shares work, the agent plans how to protect it from failures and clashing edits. Real sign-in, or real information about other people that a second device can reach, calls for a security review. That review names the threats to the chosen technology, records a defense and a test for each, and checks the candidate against that list. Performance gets a closer look when something feels slow or a list will reach thousands.
 
 Some requirements hold across projects. Users shouldn't be able to grant themselves access. Two sellers need one reliable stock count. Saved work needs a way to recover it. The [technical reference](technical-reference.md#how-technology-gets-chosen) lists the checks.
 
@@ -203,7 +203,7 @@ A quick experiment can stay in the conversation. When work needs to carry over, 
 
 | Folder in `.rageship/` | Holds |
 | --- | --- |
-| [`CONTEXT.md`](../rageship/assets/workspace/CONTEXT.md) | The route: what the product is and which folder to open for which job. |
+| [`CONTEXT.md`](../rageship/assets/workspace/CONTEXT.md) | The project notes: what you asked for and decided, what was assumed, what was checked and what comes next, with links to any other records. |
 | [`product/`](../rageship/assets/workspace/product/domain.md) | The brief, and how the work is really done as rules with IDs. |
 | [`scenarios/`](../rageship/assets/workspace/scenarios/CONTEXT.md) | What a real person does with the product from start to finish. Written first and kept away from whoever builds, so the result is judged from outside. |
 | [`aspects/`](../rageship/assets/workspace/aspects/_aspect/CONTEXT.md) | Separate guides for specialist work and consequential risks. |
@@ -219,7 +219,7 @@ The coordinator works out which expertise is missing even when it works alone. I
 
 ## From an empty folder to a live product
 
-- **Start locally.** [Check what the environment supports](../rageship/references/foundations.md) and set up version history, builds and tests that fit the product. RageShip ships only Markdown and names no technology. The agent [researches current practice for each aspect](../rageship/references/practice.md), chooses the technology from the product's constraints and records why. A private trial can use sample data before the creator has a hosting account.
+- **Start locally.** [Check what the environment supports](../rageship/references/foundations.md) and set up version history, builds and tests that fit the product. RageShip ships only Markdown and names no technology. The agent [looks up the few facts that could sink the build](../rageship/references/practice.md), chooses the technology from the product's constraints and records why. A private trial can use sample data before the creator has a hosting account.
 - **Check the experience.** Try the complete task, including failures and retries. Check access, data handling and [performance](../rageship/references/experts/performance.md) where they apply.
 - **Launch deliberately.** Apply the [release criteria](../rageship/references/release.md) for the actual risk. Explain any unresolved limits, guide the creator through personal sign-in or billing steps and obtain specific approval. Follow the [deployment guide](../rageship/references/experts/operations.md) to check the live version, audience and recovery path.
 - **Change what already works.** Before editing an existing product, the agent [runs its checks and traces what the change could reach](../rageship/references/experts/verification.md). It repeats the same checks afterwards, so a new problem stands out from an old one.

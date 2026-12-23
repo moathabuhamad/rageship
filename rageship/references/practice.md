@@ -10,7 +10,7 @@ A double-click or a link should be enough to open it. A message telling them to 
 
 ## Build one version
 
-At the top of the project, keep only what the creator opens, any page of steps and the README. The code and its tools go in one folder beside them, unless the project already has its own layout.
+At the top of the project, keep only what the creator opens, any page of steps and the README. The code and its tools go in one folder beside them, unless the project already has its own layout. If it saves to files, those go in a second folder that a new version never replaces.
 
 Take the first row that fits. When you can't tell, take the earlier one, say what it can't do and make that your question.
 
@@ -34,11 +34,11 @@ Use this only for the second row. Many people already have an account that can k
 - Write one page that walks them through each click, including any warning they'll meet. Aim for six steps or fewer.
 - Try it against a stand-in. Say it hasn't run on the real service, and give them a made-up entry to test it with before they move their list.
 - Check on the stand-in that someone who wasn't let in can't open, read or change anything.
-- Say who could see it, what it costs and what they can't do away from the computer until they move. Moving is their decision.
+- Say who could see it, what it costs and what they can't do away from the computer until they move. Moving is their decision, and they can do it without you. If it holds details of other people, follow the security playbook before you give them the page.
 
 ## Let them start for real where it's safe
 
-Made-up examples prove the idea. Their own list, saved, starts solving the problem. When people will put in information they'd hate to lose, give two ways in from the one thing they open, with separate data. One opens the examples, a few entries that show each answer, and is the only one with sample people. The other starts empty and keeps what they add. Each screen shows which one is open. Restarting the examples can't touch theirs.
+Made-up examples prove the idea. Their own list, saved, starts solving the problem. When people will put in information they'd hate to lose, give two ways in from the one thing they open, with separate data. One opens the examples, a few entries that show each answer, and is the only one with sample people. The other starts empty and keeps what they add. Each screen shows which one is open. Once they have entries of their own, it opens on those, with the examples one press away. Restarting the examples can't touch theirs.
 
 The second one needs all of these.
 
@@ -48,7 +48,7 @@ The second one needs all of these.
 - **Mistakes.** They can correct an entry and delete one.
 - **Only here.** No other device can open it. Say what goes wrong if two computers each keep their own.
 
-When their list is on a computer or runs past about twenty entries, give them one box that takes a line each, in one plain form or as their own file is laid out. Before saving, say how many will go in and leave unclear lines in the box to fix. Never turn unclear words into a yes. A shorter list goes in through the ordinary form. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
+When their list is already typed up, such as in a spreadsheet, or is too long to type into a form, give them one box that takes a line each. Use the layout of the file they gave you, or one plain form shown beside the box. Before saving, say how many will go in, show the first few as they were read and leave unclear lines in the box to fix. Never turn unclear words into a yes. Any other list goes in through the ordinary form. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
 
 Information about other people may go in when the creator already keeps it on paper or in a spreadsheet there, and the computer has a password. Collect the least that does the job. For a child, that's a name and a parent's contact at most. Say the limits plainly and leave the decision with the creator.
 
@@ -69,7 +69,7 @@ Apply each one where it fits.
 - **Trust.** Decisions that matter are enforced where the user can't change them. Everyone reads and writes only what they're allowed to, including lists, search and exports.
 - **Input and output.** Everything from outside is checked for shape, size and range, and shown as plain content. A program running on the creator's computer answers only its own screens, not other sites or devices, unless sharing is the point.
 - **Secrets and private data.** Secrets stay out of the product, its history and logs. Collect the least personal data. Make deletion possible.
-- **Accountability.** When several people use it and a decision could be questioned later, the product records who did what and when, and nobody can alter that through the product. A correction adds a line. Erasing a person removes only their name and details.
+- **Accountability.** When several people use it and a decision could be questioned later, the product records who did what and when, and nobody can alter that through the product. A correction or deletion adds a line. Deleting a person removes only their name and details.
 - **Shared things.** A scarce thing is claimed in one indivisible step. When people really share it in this version, race two of them for the last one.
 - **Outside effects.** Anything that pays, sends or calls another service is safe to repeat. Check what happened before retrying.
 - **Recovery.** Saved data has a copy somewhere else and a way back that you've tried.

@@ -3,11 +3,11 @@
 ## 0.24.0
 
 - Solve the trouble that made the creator ask in the first version. If something keeps getting forgotten, remind them where they already look, such as an alarm in their calendar.
-- Work on the devices people named. When a job needs a phone and a laptop, prepare the same product for an account the creator probably owns already, with a page for each step. Moving there is their decision.
+- Work on the devices people named. When others only need to know the result, have a message ready to send them. When people have to look things up or change them on both a phone and a laptop, prepare the same product for an account the creator probably owns already, with one page that covers each step. Moving there is their decision.
 - Let the creator start with their own information the same day, privately on one computer, when a mistake couldn't hurt anyone before it was noticed. Earlier versions kept other people's details out until launch. Health details, card numbers and passwords still wait.
 - Read the request closely. What the creator wants to know at a glance, each difference they mention and what they say about the people using it all shape the product.
 - Build smaller. Each screen, action and setting points to the step of the job that needs it, and the rest waits as an offer in the reply. Keep one form for adding and correcting, and one undo for everything.
-- Finish the whole job, then use the product on an ordinary bad day. Misspell a name, mark the wrong thing done, correct a price later and get interrupted halfway through a form.
+- Finish the whole job, then use the product on an ordinary bad day. Look someone up by part of a name, mark the wrong thing done, correct a price later and get interrupted halfway through a form.
 - Put each business rule in one place that gets the facts it needs. Give every change one way in, where the shared safeguards live. Refuse a save from an old screen when someone has changed the record since, and keep what was typed.
 - Replay the trouble that made the creator ask, with their own people and places, then two other ways it could happen again.
 - Settle what each action does on a bad day in one table that also runs as a test. This replaces the long sweep. Test a shared safeguard once instead of once for each action.

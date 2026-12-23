@@ -19,8 +19,8 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - When something fails, keep what they typed and give the next step in plain words. A half-filled form is still there after they've gone to look something up.
 - When the answer is no, offer the nearest yes and let them take it from there. That goes for changing something as well as adding it. If moving something else would make room, offer that too.
 - A problem stays marked where people will look until it's solved, such as someone put on their day off or money still owed. A note that passes isn't enough. What touches today or tomorrow stands out, and says so if a message may come too late.
-- Show the number people decide on. One total that mixes different kinds misleads. If it adds up what people type, it takes amounts the way they'd say them, such as “6 roses and 2 lilies”, and marks whatever it couldn't read beside the total.
-- When someone else acts on a list, follow it to them. Printed, copied or sent, it says which version it is and what changed since the last one. The creator can see who hasn't had the latest.
+- Show the number people decide on. One total that mixes different kinds misleads. If it adds up what people type, give each thing its own line with a number box, so no amount has to be read out of a sentence.
+- When someone else acts on a list, printed, copied or sent, it says when it was made. If acting on an old one would cost someone, it also says what changed since the last one, and the creator can see who hasn't had the latest.
 - Make each list for the moment it's used. A morning list covers everything due that day, with what's needed to do each one. A shopping list adds up as many days as they choose.
 - In a new entry, carry over what they just typed or searched for. Never fill in an amount, a date or a yes they didn't give.
 - If the product asks for a detail, it uses it. A tick or an “all clear” never hides something they typed.

@@ -127,13 +127,13 @@ Made-up examples show whether the idea works. The creator's own list, saved on t
 
 The agent says plainly what that takes, such as a password on the computer and a weekly copy. The decision stays with the creator.
 
-Some jobs don't fit on one computer. A florist takes orders on a phone and makes them up beside a laptop. For someone who uses two devices, or a few people who each need the product in their hands, the agent also prepares the same product for an account the creator probably owns already. That account keeps the one record, decides who gets in and can send a reminder. The creator gets a page with each step and decides whether to move.
+When one person puts things in and others only need to know the result, that person's device holds the whole job. They send everyone else a ready message or a printed sheet. Some jobs don't fit on one device. A florist takes orders on a phone and makes them up beside a laptop. When one or two people each have to look things up or change them on two devices, or a few people each need the product in their hands, the agent also prepares the same product for an account the creator probably owns already. That account keeps the one record, decides who gets in and can send a reminder. The creator gets a page with each step and decides whether to move.
 
 The agent can only try this against a stand-in, because it doesn't have the creator's account. The reply says so. Moving other people's details there still needs the security checks.
 
 ### Settling each action
 
-The [edge-case playbook](../rageship/references/edge-cases.md) starts from what people can do in the product. Each action that changes something gets one row in a table at the top of a test file, including quiet ones such as undo and settings. The test does each row once, reopens the product, takes it back and compares. The situations below are tried on one action, because every change has one way in, and again only where an action differs.
+The [edge-case playbook](../rageship/references/edge-cases.md) starts from what people can do in the product. Each action that changes something gets one row in a table at the top of a test file, including quiet ones such as undo and settings. The test does each row once, reopens the product, takes it back and compares. The situations below are tried on one action, because every change has one way in, and again only where an action differs. A personal product lists only the actions that could lose work. When everything saves only on the computer it runs on, no answer can get lost, so the row about sending twice is skipped.
 
 | Situation | What the row settles |
 | --- | --- |
@@ -150,13 +150,13 @@ The same file lists what the product states as fact, such as a warning or a tota
 Passing tests show that the tested things work. They don't show that the next change will be safe. The [code review playbook](../rageship/references/experts/code-review.md) adds one pass of six steps before a first version is offered.
 
 1. Read every file as the next developer, and remove what nobody needs.
-2. Press everything that changes something and the main saving button twice. Reopen and look for the effect.
-3. Spoil a save. Use two windows, a refusal and a lost answer.
+2. Press each action that no walk through the screens has covered, then the main saving button twice. Reopen and look for the effect.
+3. Spoil a save. Use two windows and a refusal. Lose an answer too when saves travel to another computer.
 4. Follow each rule past the moment it is first applied.
 5. Plant six faults in the least considered actions, in the background. The checks should notice.
 6. Install and check one clean copy using only what the project wrote down.
 
-A small personal product needs only steps 1, 2 and 6. A worker who built none of it does this when the host and limits allow. Otherwise the agent makes a separate pass and says it reviewed its own work. Known harm is always fixed, or the part that causes it comes out, before anyone tries the version. Formatting and lint run in the project's own check command, because written advice alone drifts.
+A personal product, where a mistake would only affect the person or household using it, needs only steps 1, 2 and 6. When others will rely on the product and the host allows helpers, a worker who built none of it does steps 1 to 5 and the builder does step 6. Otherwise the agent makes a separate pass and says it reviewed its own work. Known harm is always fixed, or the part that causes it comes out, before anyone tries the version. Formatting and lint run in the project's own check command, because written advice alone drifts.
 
 ### From a promise to a failure test
 
@@ -225,7 +225,7 @@ Revisit the [interpretation](../rageship/references/interpretation.md) whenever 
 
 For “it floats in turns,” replay the same steering input on the accepted and current versions. As the wheel returns to center, watch the car and the camera separately. If the car straightens out but the view keeps turning, try changing the camera first. If the car keeps turning, investigate the steering. Show one change at a time so the creator can judge the feel.
 
-If a business decision remains, keep the conversation on that choice. For example, an offline job request can be saved on a phone, but the office might already have booked the slot. Find out whether the crew must guarantee the time before choosing a reservation policy. Continue independent work while the affected design stays open.
+If a business decision remains, keep the conversation on that choice. For example, an offline job request can be saved on a phone, but the office might already have booked the slot. Build the answer you'd recommend, such as penciling the booking in until the phone reconnects. In the reply, say which one you built, show both on one example and ask which they'd keep. Ask first only when no default would give them something worth trying.
 
 | Example | Where it goes | How it affects the work |
 | --- | --- | --- |
@@ -459,7 +459,7 @@ Choose the highest tier that applies to the operation, taking account of what it
 | Tier | Applies to | Bar before live use | Who can finish |
 | --- | --- | --- | --- |
 | 1 | Local toy or static content with no sensitive data, tracking or accounts | Exercise the requested path, inspect the exact files, check rights, links and secrets, know the removal path | A solo builder |
-| 2 | Ordinary shared product, managed sign-in with basic contact data, provider-hosted checkout with no direct card handling | Build, regression and journey checks including failure, retry and access isolation. Dependency, secret, workload and recovery checks. Rehearsal on an isolated equivalent with rollback and restore verified | A solo builder after a separate self-review pass where policy allows. Use another reviewer when available |
+| 2 | Ordinary shared product, managed sign-in with basic contact data, everyday requests approved inside a team when the product itself moves no money, or provider-hosted checkout with no direct card handling | Build, regression and journey checks including failure, retry and access isolation. Dependency, secret, workload and recovery checks. Rehearsal on an isolated equivalent with rollback and restore verified | A solo builder after a separate self-review pass where policy allows. Use another reviewer when available |
 | 3 | Direct card handling, sensitive health or financial records, decisions affecting safety or financial rights, children's data, privileged control over others' private data, irreversible high-impact actions | Tier 2, plus independent review and sign-off by a qualified human on the specific boundary. Until then the product ships as a sandbox with the live operation disabled | A qualified human |
 
 The tiers are engineering defaults. The skill says they are not legal determinations.
@@ -507,8 +507,8 @@ These are examples. A reference to a game's lighting leaves the platform open. L
 
 1. **Constraints.** Describe the devices, expected load and response time. Identify what people share, what must survive a restart and what happens when two people act at once. Account for private data, money, rights, distribution rules, running costs and who will maintain the product.
 2. **Research.** Check official documentation for the platforms, engines, frameworks and providers under consideration. Read applicable standards, security guidance and distribution rules. Record versions and dates. Look closely at where components interact. Keep to the few facts that could sink the build, and stop when another page wouldn't change it.
-3. **Choice.** Rule out options that fail a requirement. Compare the remaining candidates on usability, accessibility, performance, reliability, safe defaults, maintenance, ecosystem, extensibility, cost and operational effort. Check licensing, ownership, portability, exit and the ability to diagnose and test failures. Investigate existing support before building a custom component. When several options fit equally well, prefer fewer moving parts.
-4. **Record.** Keep consequential safeguards in the guide and costly commitments in a [decision](../rageship/assets/workspace/decisions/000-template.md). State which constraints ruled out alternatives and what the preview can demonstrate. Carry any remaining target checks into verification.
+3. **Choice.** Rule out options that fail a requirement. Take the simplest delivery that keeps the most important promise on the device people will use. Check what the project, the platform and mature tools already provide before building a custom part. Prefer something that enforces the rule by default. Among good fits, take the one with fewer moving parts that the next developer is likely to know. Its license and cost must suit the creator's plans.
+4. **Record.** Put the main choices and their reasons in the README. Write a [decision](../rageship/assets/workspace/decisions/000-template.md) only for a choice that's costly to reverse and too long for the README. Carry any remaining target checks into verification.
 
 For a costly unresolved choice, identify the observation that would change the recommendation before running a trial. A [walk at sunset](how-rageship-works.md#where-will-you-play-it) might use a quick visual study to compare lighting. If offline play matters, try a cold launch on the target machine without a connection first. A route that cannot start offline needs a remedy or a different delivery choice. Then check controller navigation, reconnect mid-walk and measure frame timing through the densest trees. A lighting preference can stand even if that delivery route fails.
 
@@ -524,16 +524,16 @@ Apply the eight outcomes wherever the relevant boundary exists. Record the reaso
 
 | Outcome | What must be true |
 | --- | --- |
-| Trust | Decisions that matter are enforced where the user cannot alter them. Every read and write is limited to what the identity may touch. Proven with two synthetic identities and an anonymous one. |
-| Input and output | Everything crossing a boundary is checked, and nothing received can be reinterpreted as instructions. |
-| Secrets and private data | Secrets stay out of artifacts, history, logs and fixtures. Personal data is minimal, bounded in retention, protected and deletable. |
-| Accountability | Where a decision could be questioned later, the product records who did what, when and on which version. The record can't be altered through the product. |
-| Shared state | One authoritative source. A scarce thing is claimed atomically, tested by racing two actors. |
-| Outside effects | Anything that moves money, sends a message or calls a provider is verified at its source and safe to repeat. |
-| Recovery | Backup, rehearsed restore, stated tolerance for loss and downtime. |
+| Trust | Decisions that matter are enforced where the user cannot alter them. Everyone reads and writes only what they're allowed to, including lists, search and exports. |
+| Input and output | Everything from outside is checked for shape, size and range, and shown as plain content. A program on the creator's computer answers only its own screens, unless sharing is the point. |
+| Secrets and private data | Secrets stay out of the product, its history and logs. Personal data is the least the job needs and can be deleted. |
+| Accountability | When several people use the product and a decision could be questioned later, it records who did what and when. The record can't be altered through the product. A correction adds a line. |
+| Shared state | One authoritative source. A scarce thing is claimed in one indivisible step. When people really share it in this version, two of them are raced for the last one. |
+| Outside effects | Anything that pays, sends or calls another service is safe to repeat. What happened is checked before a retry. |
+| Recovery | Saved data has a copy somewhere else and a way back that has been tried. |
 | Reproducibility | A clean machine can build, test and start the product from recorded steps, with dependencies pinned and few. |
 
-Two agents can choose different tools for the same idea. Check the decision records to see why. Without a built-in stack, research quality matters. Offline records distinguish what the project already establishes from what the agent recalls.
+Two agents can choose different tools for the same idea. The README says why, and a decision record covers any choice too long for it. Without a built-in stack, research quality matters. Offline records distinguish what the project already establishes from what the agent recalls.
 
 ## What depends on the host
 

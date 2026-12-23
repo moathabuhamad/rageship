@@ -4,7 +4,7 @@ People recognize what they want faster than they can describe it. Use this when 
 
 ## What to show
 
-- **Rules.** Show what happens to the same example under each answer. “A $4,000 order goes through on one yes today. With a second yes above a limit, it would wait for finance.” Let them change the few numbers most likely to be wrong on a screen in the product.
+- **Rules.** Show what happens to the same example under each answer. “A $4,000 order goes through on one yes today. With a second yes above a limit, it would wait for finance.” Give a number a setting only when they're likely to change it.
 - **Features.** Useful things people in this field usually need that they didn't mention. For each, give one ordinary moment when it matters and what it costs. “When a manager is on holiday, someone else can answer for them. I'd add this before your team uses it.”
 - **Looks.** Pick one good look when they haven't raised taste, and say it can change. When people will use the product to make or choose something, give it one look and put the effort into what it makes. When the creator doesn't know what the product should look like, or its look is the point, show two or three directions anyone can tell apart by layout, density and mood. Use the same real screen and data. Make each one a short set of layout, colors, type and spacing, so no screen mentions a look. After a version is accepted, vary one thing.
 
