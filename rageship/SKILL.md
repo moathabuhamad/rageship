@@ -68,15 +68,14 @@ If others will use it too, do each person's part and try what each should be ref
 
 ### 5. Show it
 
-Open [workspace](references/workspace.md) and write the README and the short notes. If the choices playbook calls for a page, make it from the finished product. After that, do the review's clean start. Then reply in under about 300 words, in this order.
+Open [workspace](references/workspace.md) and write the README and the short notes. If the choices playbook calls for a page, make it from the finished product. After that, do the review's clean start. Then reply in under about 220 words, in this order. Someone tired should know what to do next after one look. Cut every sentence they wouldn't act on or be misled without.
 
 1. What they have and the one thing to open.
-2. Two things to try, one sentence each, with what they'll see. Say where to find anything else they asked for.
-3. How to start with their own information, and what they can rely on it for today.
-4. What that takes, such as one computer with a password and a weekly copy. If they'll give it to someone, or the device they named can't open a file, give them the steps to get the product there, what that costs and who could then see it. Say what isn't safe to do with it yet.
-5. The rules you guessed that would cost most if wrong, three at most, each with a short example. Then name one or two useful features they didn't mention and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
-6. What's pretend or unchecked, once.
-7. One question, the one whose answer would change the product most. Say what each answer leads to.
+2. What to do next, as two to four short numbered steps. Try one thing in the examples, start with their own information, then get it onto another device if they need that. Lead with the route you'd take yourself and leave any other to the page that explains it. If they'll give it to someone, or the device they named can't open a file, say how to get the product there, what that costs and who could then see it.
+3. What they can rely on it for today, what that takes, such as a password on the computer and a weekly copy, and what isn't safe to do with it yet.
+4. The rules you guessed that would cost most if wrong, two or three, each with a short example. Then the one or two useful features they didn't mention that would help most, and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
+5. What's pretend or unchecked, once.
+6. One question, the one whose answer would change the product most. Say what each answer leads to.
 
 Leave out a line that doesn't apply. Claim only what you saw happen, and give a link only if you opened it. Leave out tools and tests unless they ask. An open decision that lives only in the notes hasn't been asked.
 
