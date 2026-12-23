@@ -25,7 +25,7 @@ Build the smallest product that does the whole job, and finish it well. Cover ev
 
 ### 1. Understand the job
 
-Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Add what anyone in that trade writes down for every job, such as the price and whether it's paid. When the point is a person or pet they know, keep the details you made up in one place and ask for the real ones in your reply.
+Write the job down as a few steps, from what sets it off to what someone walks away with, such as an answer, a printed sheet or a picture to send. Note what the old way does well, such as a month at a glance, and keep it. From their message, list what they want to know at a glance, every difference they mention, such as two sizes, and what they say about the people who'll use it. Each one shapes the product. Add what they'd otherwise still have to keep on paper, such as whether a job has been paid for. When the same thing comes round again, such as a weekly lesson, one entry covers it. When the point is a person or pet they know, keep the details you made up in one labelled place they can change themselves, and ask for the real ones in your reply.
 
 The trouble that made them ask is solved in this version, never offered as an extra. When things get forgotten or missed, a screen they have to remember to open isn't enough. Reach them where they already look, such as an alarm in the calendar on their phone.
 
@@ -72,16 +72,17 @@ If others will use it too, do each person's part and try what each should be ref
 
 ### 5. Show it
 
-Open [workspace](references/workspace.md) and write the README and the short notes. If the choices playbook calls for a page, make it from the finished product. After that, do the review's clean start. Then reply in under about 220 words, in this order. Someone tired should know what to do next after one look. Cut every sentence they wouldn't act on or be misled without.
+Open [workspace](references/workspace.md) and write the README and the short notes. If the choices playbook calls for a page, make it from the finished product. After that, do the review's clean start. Then reply in about 300 words, in this order, with a few short headings in their words. Someone tired should know what to do next after one look. Cut every sentence they wouldn't act on or be misled without.
 
 1. What they have and the one thing to open.
-2. What to do next, as two to four short numbered steps. Try one thing in the examples, start with their own information, then get it onto another device if they need that. Lead with the route you'd take yourself and leave any other to the page that explains it. If they'll give it to someone, or the device they named can't open a file, say how to get the product there, what that costs and who could then see it.
-3. What they can rely on it for today, what that takes, such as a password on the computer and a weekly copy, and what isn't safe to do with it yet.
-4. The rules you guessed that would cost most if wrong, two or three, each with a short example. Then the one or two useful features they didn't mention that would help most, and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
-5. What's pretend or unchecked, once.
-6. One question, the one whose answer would change the product most. Say what each answer leads to.
+2. How it stops the trouble they described, in two to four lines. Say where to find anything else they asked for.
+3. What to do next, as two to four short numbered steps. Try one thing in the examples, start with their own information, then get it onto another device if they need that. Lead with the route you'd take yourself and leave any other to the page that explains it. If they'll give it to someone, or the device they named can't open a file, say how to get the product there, what that costs and who could then see it. If they'll use it daily, say what they do each day.
+4. What it can't do. Say what it can't see or send by itself. Say where their information sits, what would lose it and what to do about that, such as using one browser on one computer with a password and saving a weekly copy. Say what isn't safe to do with it yet.
+5. The rules you guessed that would cost most if wrong, two or three, each with a short example. Then the one or two useful features they didn't mention that would help most, and what each costs. Offer to show any of these side by side, or point to the choices page if you made one.
+6. What's pretend or unchecked, once.
+7. One question, the one whose answer would change the product most. Say what each answer leads to.
 
-Leave out a line that doesn't apply. Claim only what you saw happen. A promise with “only”, “always” or “never” in it needs its own try, corrections included. Give a link only if you opened it. Leave out tools and tests unless they ask. An open decision that lives only in the notes hasn't been asked.
+Leave out a line that doesn't apply. Claim only what you saw happen from their own empty start, not in the examples. A promise with “only”, “always” or “never” in it needs its own try, corrections included. Give a link only if you opened it. Leave out tools and tests unless they ask. An open decision that lives only in the notes hasn't been asked.
 
 ## Always
 

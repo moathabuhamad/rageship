@@ -10,12 +10,14 @@ A double-click or a link should be enough to open it. A message telling them to 
 
 ## Build one version
 
+At the top of the project, keep only what the creator opens, any page of steps and the README. The code and its tools go in one folder beside them, unless the project already has its own layout.
+
 Take the first row that fits. When you can't tell, take the earlier one, say what it can't do and make that your question.
 
 | Situation | First version |
 | --- | --- |
-| One person on one device, or people sharing one computer | The whole job, saved on that computer |
-| One or two people who said they use two devices between them, such as a phone and a laptop. Or a few people who each need it in their hands as they work, such as when a customer rings | The whole job on one computer today, and the same product prepared for an account they probably own already. See below |
+| One person puts things in, on one device, even if someone else needs to know the result. Or people share one computer | The whole job, saved on the device of the person who puts things in. Everyone else gets a message ready to send, or a printed sheet. It works from wherever that person is when the news reaches them |
+| One or two people who each have to look things up or change them on two devices between them, such as a phone and a laptop. Or a few people who each need it in their hands as they work, such as when a customer rings | The whole job on one computer today, and the same product prepared for an account they probably own already. See below |
 | People in several places, and the creator can already receive what they send | The creator's part, in the examples and in their own space. They record what reaches them by email, phone or paper, marked as recorded by them. Add another person's part to the examples, with sample people to switch between, when the creator said that person would use it. Everyone else joins at launch. If everyone does the same thing, build that one part and put other people's entries in the examples |
 | The idea can't be judged unless several people act on the same thing at once | One shared version, tried in two windows. It's also the one the creator opens |
 | People only read or look at it, such as a public page | Every page, opened on the creator's computer. Use only facts they gave or you confirmed, and mark each missing one where it belongs. Keep what changes often, such as opening hours, in one place and show them how to change it |

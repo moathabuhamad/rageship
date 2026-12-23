@@ -40,4 +40,5 @@ Keep two sets. The quick one covers rules, saving and requests, in about twenty 
 - After a save, reopen and compare.
 - Wait for what a person would see, never for a fixed time. Give every wait an end, and the whole run one too.
 - Start each check from its own small saved data, on the screen it tests. None may depend on an earlier one passing.
+- Check a promise once, in the rules or on the screens, wherever it could really fail. Make test records with one short helper instead of typing each one out.
 - A test that can't fail isn't a check. One that fails at random soon gets ignored.

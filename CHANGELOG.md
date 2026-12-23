@@ -12,7 +12,7 @@
 - Replay the trouble that made the creator ask, with their own people and places, then two other ways it could happen again.
 - Settle what each action does on a bad day in one table that also runs as a test. This replaces the long sweep. Test a shared safeguard once instead of once for each action.
 - Review the code in one pass. Shrink it, try every action on its screen, spoil a save, plant six faults and start once from a clean copy.
-- Reply in under about 220 words. Say what to do next first, what's pretend or unchecked once, and ask one question at the end.
+- Reply in about 300 words. Say how the product stops the trouble they described, what to do next, what it can't do and what would lose their information. Ask one question at the end.
 - Show the choices page when the creator is unsure or the look is the point. Otherwise suggest a feature or two in the reply.
 - Leave a README for the next developer and one short notes file. Open a playbook only at the step that needs it.
 - Correct the published 0.23.0 comparison and add a [stricter trial](evals/protocol.md) with its bar set in advance.

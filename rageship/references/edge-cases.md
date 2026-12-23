@@ -31,7 +31,7 @@ Read the conditions below once, for the whole product. Handle what the rows miss
 ## Conditions
 
 - **Amount.** None, exactly one, far more than expected. Zero, negative, the exact limit and just past it.
-- **Meaning.** Unknown, not applicable and zero kept apart. A planned day that went by without a tick is unknown, so ask, and keep holding what was promised. Totals that match the parts shown. Units, currency and rounding stated.
+- **Meaning.** Unknown, not applicable and zero kept apart. When a planned thing nearly always happens, count it once its time has passed and make the exception quick to mark, even later. When a wrong yes would cost them, show it as unknown and ask. Totals that match the parts shown. Units, currency and rounding stated.
 - **Words.** Blank, very long, other scripts, emoji, text that looks like code or a formula, or one of the language's own names.
 - **Names.** Two things sharing a name. One thing under two names. A link to something deleted. A record nobody owns.
 - **Time.** A limit on how far back or ahead it looks, hiding something that matters. Midnight, month end, a clock change, another time zone, the exact deadline, events arriving out of order.
