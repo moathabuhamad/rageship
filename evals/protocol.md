@@ -50,9 +50,9 @@ Both have to pass in the same attempt.
 
 | Attempt | Wins needed on each | Chance by luck if there's no real difference |
 | --- | --- | --- |
-| 1 | 7 of 8 | 3.5% |
-| 2 | 8 of 8 | 0.4% |
-| 3 | 11 of 12, new cases | 0.3% |
+| 1 | 13 of 16, both sets | 1.1% |
+| 2 | 14 of 16, new cases | 0.2% |
+| 3 | 15 of 16, new cases | 0.03% |
 
 Every attempt counts and gets published, whatever changed in between. Later attempts are harder because trying again makes a lucky pass more likely.
 
@@ -73,4 +73,7 @@ An attempt also fails if any of these is true.
 
 ## Changes
 
-None yet.
+All of these were made before the first proof build.
+
+- **23 December 2026. Sixteen pairs instead of eight.** Attempt 1 needed 7 of 8 wins, with set 2 kept for a second attempt. It now uses both sets and needs 13 of 16. In practice the judges sometimes split on products that were close. With only eight pairs, a real advantage of eight wins in ten would have failed half the time. Sixteen pairs test twice as many products, and a lucky pass gets harder, from 3.5% to 1.1%. The share of wins needed drops from 88% to 81%. Later attempts need new sealed cases.
+- **22 December 2026. Each session's first process clears away finished programs and takes everything with it when it ends.** Finished browsers had been piling up and slowing the machine.
