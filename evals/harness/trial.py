@@ -54,7 +54,7 @@ SECOND_JUDGE = "TRIAL_SECOND_JUDGE"
 DESK = "/home/judge/work"
 
 ports_lock = threading.Lock()
-next_port = 41000
+next_port = 20000 + os.getpid() % 200 * 200  # so two runs at once never share ports
 
 
 def take_ports():
