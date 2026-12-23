@@ -2,7 +2,7 @@
 name: rageship
 description: Build, change, fix, check or launch software with a non-technical creator. Use for apps, websites, games, stores, automation and tools a team or business relies on. Start from a rough idea, a sketch, a working product, feedback about how something feels, a feature, a problem, or a request to compare, try, keep, undo, publish, maintain or hand over a version. Skip unrelated chat and general coding explanations.
 metadata:
-  version: "0.23.0"
+  version: "0.24.0"
 ---
 # RageShip
 
