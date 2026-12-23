@@ -20,7 +20,7 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - When the answer is no, offer the nearest yes and let them take it from there. That goes for changing something as well as adding it. If moving something else would make room, offer that too.
 - A problem stays marked where people will look until it's solved, such as someone put on their day off or money still owed. A note that passes isn't enough.
 - Show the number people decide on. One total that mixes different kinds misleads.
-- When something already sent out changes, show what changed on the new one.
+- When someone else acts on a list, follow it to them. Printed, copied or sent, it says which version it is and what changed since the last one. The creator can see who hasn't had the latest.
 - Make each list for the moment it's used. A morning list covers everything due that day. A shopping list adds up as many days as they choose.
 - In a new entry, never fill a box with a guess as if they'd typed it. Offer what was used last time as a button.
 - If the product asks for a detail, it uses it. A tick or an “all clear” never hides something they typed.

@@ -54,7 +54,7 @@ Only keep a part as practice when a mistake in it could harm someone's health, s
 
 ## Find what already works
 
-Check what the project, the platform and mature tools already provide. Prefer something that enforces the rule by default. Among good fits, take the one with fewer moving parts that the next developer is likely to know. Its license and cost must suit the creator's plans.
+Check what the project, the platform and mature tools already provide. Prefer something that enforces the rule by default. Among good fits, take the one with fewer moving parts that the next developer is likely to know. Its license and cost must suit the creator's plans. If a setting in something they already use would stop part of the trouble, tell them which one.
 
 Look up the few facts that could sink the build. That's usually the rule in this field that would do the most harm if you got it wrong and the technical guarantee you're least sure of. Read the primary source where you can. Stop when another page wouldn't change what you build. If access fails, say what's unconfirmed and test it locally.
 

@@ -53,7 +53,11 @@ Never sit waiting for a check. Give anything slower than ten seconds a time limi
 
 ### 4. Use it, then try to break it
 
-Reread their message and point to where the product does each thing it asks for. Someone who hasn't read your reply should find each one from the screen. Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. For a game, play whole rounds, first as a beginner and then as someone good, and change whatever is unfair, dull or slow to restart. For anything else, make the slips an ordinary day brings.
+Reread their message and point to where the product does each thing it asks for. Someone who hasn't read your reply should find each one from the screen.
+
+Replay the trouble that made them ask, with the people, places and hours they named. Then think of two other ways it could happen again with your product in use, such as a late change nobody passed on, and replay those. Stop each one, or tell them plainly that you can't and what would.
+
+Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. For a game, play whole rounds, first as a beginner and then as someone good, and change whatever is unfair, dull or slow to restart. For anything else, make the slips an ordinary day brings.
 
 - Look someone up with the name spelled wrong.
 - Mark the wrong one done, close the product, come back and put it right.

@@ -35,7 +35,7 @@ Read the conditions below once, for the whole product. Handle what the rows miss
 - **Meaning.** Unknown, not applicable and zero kept apart. A planned day that went by without a tick is unknown, so ask, and keep holding what was promised. Totals that match the parts shown. Units, currency and rounding stated.
 - **Words.** Blank, very long, other scripts, emoji, text that looks like code or a formula, or one of the language's own names.
 - **Names.** Two things sharing a name. One thing under two names. A link to something deleted. A record nobody owns.
-- **Time.** Midnight, month end, a clock change, another time zone, the exact deadline, events arriving out of order.
+- **Time.** A limit on how far back or ahead it looks, hiding something that matters. Midnight, month end, a clock change, another time zone, the exact deadline, events arriving out of order.
 - **People.** Two at once. The same person in two windows. Someone who leaves, loses access or is away halfway through.
 - **Repeats.** A double press, a retry after an unclear result, a job that runs twice or overlaps itself.
 - **Interruptions.** Closed halfway, asleep, offline, storage full, an old answer arriving after a new one.
