@@ -6,7 +6,7 @@ Start with who uses it, where they are and what they're trying to get done. A co
 
 ## Build it well
 
-- Open on the thing people came to do. Someone who has never seen it should manage the main task from there, with nothing in the way, such as being asked who they are. Say the answer large, then what to do next. Cut panels and explanations that compete with it.
+- Unless the creator wants a login or welcome page first, open on the thing people came to do, with nothing in the way, such as being asked who they are. Someone who has never seen it should manage the main task from there. Say the answer large, then what to do next. Cut panels and explanations that compete with it.
 - Use one readable typeface, a clear order of importance and one spacing scale. Leave more space between groups than inside them.
 - Reach at least 4.5:1 contrast for normal text and 3:1 for large text and control edges. Keep focus visible and targets generous. Never signal with color alone. Respect reduced motion.
 - Make every task work by keyboard as well as by pointer or touch. A focused control keeps its normal keys. Name controls, selected states and errors for assistive technology.

@@ -44,11 +44,11 @@ Made-up examples prove the idea. Their own list, saved, starts solving the probl
 
 The second one needs all of these.
 
-- **A short start.** Open straight on the job when nothing has to be asked. Otherwise ask three things at most, only what every later entry needs and you can't guess, such as prices. A rule you guessed gets a setting, already filled in, only when they're likely to change it. Then point to the first thing to add. No passwords. When it matters who did what, ask for a name as they save and remember it. Say that's on trust. Keep a list of people only when some may see or do what others may not.
+- **A short start.** Open straight on the job when nothing has to be asked. Otherwise ask three things at most, only what every later entry needs and you can't guess, such as prices. A rule you guessed gets a setting, already filled in, only when they're likely to change it. Then point to the first thing to add. No passwords unless the creator wants a login. When it matters who did what, ask for a name as they save and remember it. Say that's on trust. Keep a list of people only when some may see or do what others may not.
 - **It stays.** Everything is there after closing, reopening, a sudden stop and starting it twice.
 - **A copy.** One button saves a copy to keep elsewhere. Another brings it back, after one question that gives its date, and first saves what's there now. The first screen of an empty product offers that too, because that's what they'll see if everything was lost. Remind them when the last one is old.
 - **Mistakes.** They can correct an entry and delete one.
-- **Only here.** No other device can open it. Say what goes wrong if two computers each keep their own.
+- **Only here.** No other device can open it unless the creator wants that and the release checks are done. Say what goes wrong if two computers each keep their own.
 
 When their list is already typed up, such as in a spreadsheet, or is too long to type into a form, give them one box that takes a line each. Use the layout of the file they gave you, or one plain form shown beside the box. Before saving, say how many will go in, show the first few as they were read and leave unclear lines in the box to fix. The ordinary ways people write it go straight in, such as “8 to 4, half an hour for lunch”. Never turn unclear words into a yes. Any other list goes in through the ordinary form. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
 
