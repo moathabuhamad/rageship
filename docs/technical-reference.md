@@ -117,13 +117,13 @@ Access rules are still enforced in the preview, separately from how a person is 
 
 ### Using it for real before launch
 
-Made-up examples show whether the idea works. The creator's own list, saved on their own computer, starts to solve the problem. The [practice playbook](../rageship/references/practice.md) asks for two ways in with the same code and separate data. One opens the examples. The other starts empty and keeps what they add.
+Made-up examples show whether the idea works. The creator's own list, saved on their own computer, starts to solve the problem. The [practice playbook](../rageship/references/practice.md) asks for one thing to open with two ways in and separate data. One opens the examples. The other starts empty and keeps what they add.
 
 | Allowed privately | Held until the release checks |
 | --- | --- |
 | One owner, one computer, nothing another device can reach | Going online, a second device, or sending anything |
 | Information about other people that the creator already keeps there on paper or in a spreadsheet, and only what the job needs | Card numbers, passwords, health details |
-| A copy they can save and bring back, and a way to erase a person | Any part where a mistake could harm someone's health, safety, money or rights before anyone noticed |
+| A copy they can save and bring back, and a way to delete an entry | Any part where a mistake could harm someone's health, safety, money or rights before anyone noticed |
 
 The agent says plainly what that takes, such as a password on the computer and a weekly copy. The decision stays with the creator.
 
@@ -133,7 +133,7 @@ The agent can only try this against a stand-in, because it doesn't have the crea
 
 ### Settling each action
 
-The [edge-case playbook](../rageship/references/edge-cases.md) starts from what people can do in the product. Each action that changes something gets one row in a table at the top of a test file, including quiet ones such as undo and settings. The test then runs every row through the same bad day.
+The [edge-case playbook](../rageship/references/edge-cases.md) starts from what people can do in the product. Each action that changes something gets one row in a table at the top of a test file, including quiet ones such as undo and settings. The test does each row once, reopens the product, takes it back and compares. The situations below are tried on one action, because every change has one way in, and again only where an action differs.
 
 | Situation | What the row settles |
 | --- | --- |
@@ -150,13 +150,13 @@ The same file lists what the product states as fact, such as a warning or a tota
 Passing tests show that the tested things work. They don't show that the next change will be safe. The [code review playbook](../rageship/references/experts/code-review.md) adds one pass of six steps before a first version is offered.
 
 1. Read every file as the next developer, and remove what nobody needs.
-2. Press everything that changes something, saving buttons twice. Reopen and look for the effect.
+2. Press everything that changes something and the main saving button twice. Reopen and look for the effect.
 3. Spoil a save. Use two windows, a refusal and a lost answer.
 4. Follow each rule past the moment it is first applied.
 5. Plant six faults in the least considered actions, in the background. The checks should notice.
 6. Install and check one clean copy using only what the project wrote down.
 
-A worker who built none of it does this when the host and limits allow. Otherwise the agent makes a separate pass and says it reviewed its own work. Known harm is always fixed, or the part that causes it comes out, before anyone tries the version. Formatting and lint run in the project's own check command, because written advice alone drifts.
+A small personal product needs only steps 1, 2 and 6. A worker who built none of it does this when the host and limits allow. Otherwise the agent makes a separate pass and says it reviewed its own work. Known harm is always fixed, or the part that causes it comes out, before anyone tries the version. Formatting and lint run in the project's own check command, because written advice alone drifts.
 
 ### From a promise to a failure test
 
@@ -246,10 +246,10 @@ The installed folder holds the reusable instructions. A first version usually le
 
 | Record | For | Holds |
 | --- | --- | --- |
-| `README.md` in the project root | Whoever changes the code next | How to open and check it, the parts and what each owns, every business rule in plain words with where it lives, and why the main choices were made |
+| `README.md` in the project root | Whoever changes the code next | How to open and check it, the parts and what each owns, the rules a reader couldn't guess from the code, and why the main choices were made |
 | `.rageship/CONTEXT.md` | The next session | What the creator asked for and decided, what was assumed, what was checked, what's risky and what comes next |
 
-A personal product may need only the README. A part moves into its own file when it outgrows a screen, a helper needs it alone or its trigger below arrives. This is the full layout.
+For a personal product, the notes are a few lines. A part moves into its own file when it outgrows a screen, a helper needs it alone or its trigger below arrives. This is the full layout.
 
 ```text
 .rageship/

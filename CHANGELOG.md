@@ -6,12 +6,13 @@
 - Work on the devices people named. When a job needs a phone and a laptop, prepare the same product for an account the creator probably owns already, with a page for each step. Moving there is their decision.
 - Let the creator start with their own information the same day, privately on one computer, when a mistake couldn't hurt anyone before it was noticed. Earlier versions kept other people's details out until launch. Health details, card numbers and passwords still wait.
 - Read the request closely. What the creator wants to know at a glance, each difference they mention and what they say about the people using it all shape the product.
-- Build smaller. Name the few screens the job needs, keep one form for adding and correcting, and use one undo for everything.
+- Build smaller. Each screen, action and setting points to the step of the job that needs it, and the rest waits as an offer in the reply. Keep one form for adding and correcting, and one undo for everything.
 - Finish the whole job, then use the product on an ordinary bad day. Misspell a name, mark the wrong thing done, correct a price later and get interrupted halfway through a form.
 - Put each business rule in one place that gets the facts it needs. Give every change one way in, where the shared safeguards live. Refuse a save from an old screen when someone has changed the record since, and keep what was typed.
-- Settle what each action does on a bad day in one table that also runs as a test. This replaces the long sweep.
+- Replay the trouble that made the creator ask, with their own people and places, then two other ways it could happen again.
+- Settle what each action does on a bad day in one table that also runs as a test. This replaces the long sweep. Test a shared safeguard once instead of once for each action.
 - Review the code in one pass. Shrink it, try every action on its screen, spoil a save, plant six faults and start once from a clean copy.
-- Reply in a fixed order, with what's pretend or unchecked said once and one question at the end.
+- Reply in under about 220 words. Say what to do next first, what's pretend or unchecked once, and ask one question at the end.
 - Show the choices page when the creator is unsure or the look is the point. Otherwise suggest a feature or two in the reply.
 - Leave a README for the next developer and one short notes file. Open a playbook only at the step that needs it.
 - Correct the published 0.23.0 comparison and add a [stricter trial](evals/protocol.md) with its bar set in advance.
