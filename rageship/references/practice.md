@@ -27,7 +27,7 @@ Wire one real action through that way in before building anything else. Apart fr
 Use this only for the second row. Many people already have an account that can keep a private file, show a page to the people they choose and send a message on time. Let that account hold the one record and decide who gets in. Then nothing is public, and there's no sign-in to build.
 
 - Use the same screens and rules. Only the storage is different, and it refuses a save from an old screen.
-- If something must not be missed, a reminder such as a calendar alarm covers it today. After the move the account sends it instead, even when the product is closed.
+- If something must not be missed, a reminder such as a calendar alarm covers it today. After the move the account sends it instead, even when the product is closed, and only for what isn't ticked as done.
 - Pick the way in with the fewest and least alarming steps, even if the screens are plainer there. Bringing in one ready-made file beats pasting code.
 - Write one page that walks them through each click, including any warning they'll meet. Aim for six steps or fewer.
 - Try it against a stand-in. Say it hasn't run on the real service, and give them a made-up entry to test it with before they move their list.
