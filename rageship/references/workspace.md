@@ -6,10 +6,10 @@ Notes let the next session continue. They live in `.rageship/`, stay private and
 
 Plan in session. When the product works, write two files.
 
-- **[README](../assets/project/README.md)** in the project root, for whoever changes the code next. How to open and check it, the parts and what each owns, every business rule in plain words with where it lives, why the main choices were made and where the next change goes. It has to make sense without any other file.
+- **[README](../assets/project/README.md)** in the project root, for whoever changes the code next. How to open and check it, the parts and what each owns, the rules a reader couldn't guess from the code, why the main choices were made and where the next change goes.
 - **[Project notes](../assets/workspace/CONTEXT.md)** at `.rageship/CONTEXT.md`, for the next session. What the creator asked for and decided, what you assumed, what was checked, what's risky and what comes next.
 
-Keep each to about a page. Add the [pointer](../assets/project/POINTER.md) once to the project's agent instructions. A personal product may need only the README. Skip notes for a small edit. Keep scratch files, screenshots and test copies in one ignored folder inside the project and delete it at the end.
+Keep each to about a page. Add the [pointer](../assets/project/POINTER.md) once to the project's agent instructions. For a personal product, the notes are a few lines. Skip notes for a small edit. Keep scratch files, screenshots and test copies in one ignored folder inside the project and delete it at the end.
 
 ## Resume
 

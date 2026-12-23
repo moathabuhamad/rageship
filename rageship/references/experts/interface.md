@@ -12,19 +12,19 @@ Start with who uses it, where they are and what they're trying to get done. A co
 - Make every task work by keyboard as well as by pointer or touch. A focused control keeps its normal keys. Name controls, selected states and errors for assistive technology.
 - Show what can be done. An action hidden behind a click that nothing points to might as well be missing.
 - Let people act on the thing where they see it. Swapping two people starts from one of them, not from a form with three lists. What's done most takes the fewest presses, and the usual case needs no extra one. Something just added is ready to use, and the next one can be typed straight away.
-- When the people using it aren't used to computers, a form asks only what the job can't go on without. The rest can be added later.
+- A form asks only what the job can't go on without.
 - What happens in one moment belongs on one screen, such as taking something back, what's owed and the payment.
 - Say what happened after each action, next to where it was pressed. Offer undo for easy mistakes. Prevent an accidental second press, including one that lands on the next item when a list moves up.
-- Draw the other states too: first use, empty, loading, full, refused, failed and done. On first use, say what to do first. Set up the examples so the creator can reach the states that change what someone does next.
+- Cover first use, empty, loading, full, refused, failed and done, with one style of message and a louder one for bad news. On first use, say what to do first. Set up the examples so the creator can reach the states that change what someone does next.
 - When something fails, keep what they typed and give the next step in plain words. A half-filled form is still there after they've gone to look something up.
 - When the answer is no, offer the nearest yes and let them take it from there. That goes for changing something as well as adding it. If moving something else would make room, offer that too.
 - A problem stays marked where people will look until it's solved, such as someone put on their day off or money still owed. A note that passes isn't enough.
 - Show the number people decide on. One total that mixes different kinds misleads.
 - When someone else acts on a list, follow it to them. Printed, copied or sent, it says which version it is and what changed since the last one. The creator can see who hasn't had the latest.
 - Make each list for the moment it's used. A morning list covers everything due that day. A shopping list adds up as many days as they choose.
-- In a new entry, never fill a box with a guess as if they'd typed it. Offer what was used last time as a button.
+- In a new entry, carry over what they just typed or searched for. Never fill in an amount, a date or a yes they didn't give.
 - If the product asks for a detail, it uses it. A tick or an “all clear” never hides something they typed.
-- Searching for a person or thing forgives a small misspelling. An exact match, such as a whole number, always comes first.
+- Searching matches any part of a name. It forgives a misspelling when a wrong “not here” would cost them, such as buying something twice. An exact match, such as a whole number, always comes first.
 - Say only what happened. A finish message counts what was done, not what was planned.
 - Design for the thirtieth time as well as the first. Let people skip what they already know and change the pace.
 - When people make or choose something with it, what it makes matters most. Make that convincing before anything else, start them from several finished examples and offer the range an ordinary session needs.

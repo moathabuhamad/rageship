@@ -6,7 +6,7 @@ Most surprises come from an ordinary action meeting an ordinary disruption. Peop
 
 Skip this for a toy that saves nothing. For a personal product, list only the actions that could lose work.
 
-Write one row for each action that changes something, as a table the test reads, at the top of one test file. Include the quiet ones, such as undo, cancel, edit, settings and import. If a row serves nothing the creator asked for and no promise needs it, leave that action out of the product.
+Write one row for each action that changes something, as a table the test reads, at the top of one test file. Include the quiet ones, such as undo, cancel, edit, settings and import.
 
 For each row, settle who may do it and every number in its rule. Then settle what happens in these situations. Most answers are the same for every row, because every change has one way in. Write those once at the top, and in each row only what differs. When everything you're building saves only on the computer it runs on, no answer can get lost, so skip the two “sent” situations.
 
@@ -21,10 +21,9 @@ Under the table, list what the product tells people as fact, such as a yes, a wa
 
 ## Turn the list into one check
 
-Have that file run every row through every situation on one small day of data, without opening the screens, and compare everything they would show before and after.
+Have that file do each row once on one small day of data, without opening the screens, reopen, take it back and compare what they would show. Try the situations above on one action, and on another only where its row differs.
 
 - “Saved” when the change isn't there is a failure. So is a refusal for some other reason.
-- An action the product offers that belongs in the table but isn't there is a failure.
 - Where the screen says yes, do it and see it accepted. Where it warns, carry on and see the trouble arrive.
 
 Read the conditions below once, for the whole product. Handle what the rows missed, take a sensible default or leave it out on purpose. Spend the effort where a miss would lose work, money, trust or access. Ask the creator only about facts of their world.

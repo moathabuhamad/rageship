@@ -45,7 +45,7 @@ Open [code design](references/experts/code-design.md). Then add only what applie
 - It has screens or controls: [interface](references/experts/interface.md).
 - The creator is unsure what they want, or the product's look is the point: [choices](references/choices.md).
 
-Keep the plan to a few lines. Name the screens, the forms behind them, every action that changes something and what the checks will cover. A first version usually needs about four screens, eight actions, twenty quick checks and three walks through the screens. Cut what no step of the job or safeguard needs, and any second way to do the same thing. Offer the best of those in the reply.
+Keep the plan to a few lines. Name the screens, the forms behind them, every action that changes something and what the checks will cover. For each one, point to the step of the job or the safeguard that needs it. Cut the rest, such as a tick or setting nobody asked for, and any second way to do the same thing. Offer the best of those in the reply. Twenty quick checks and three walks through the screens are plenty, except for the one thing that must never go wrong.
 
 Settle each question once and move on. Get the main action working through its real way in first, saving included, and look at it. Then write the rest, each file whole. When several people will use it and some may see or do what others may not, let the creator switch between a few sample people in the examples. Leave real sign-in and account management for launch unless signing in is what they want to try.
 
@@ -59,7 +59,7 @@ Replay the trouble that made them ask, with the people, places and hours they na
 
 Then do the whole job on the finished product as the person having a busy day, from their own empty start. What they want to know should be on the screen they start from. Every no should come with a way that works. For a game, play whole rounds, first as a beginner and then as someone good, and change whatever is unfair, dull or slow to restart. For anything else, make the slips an ordinary day brings.
 
-- Look someone up with the name spelled wrong.
+- Look someone up by part of the name.
 - Mark the wrong one done, close the product, come back and put it right.
 - Type a wrong date or price, then correct it a day later. Whatever depends on it follows.
 - Leave a box empty.

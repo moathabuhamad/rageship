@@ -36,17 +36,17 @@ Use this only for the second row. Many people already have an account that can k
 
 ## Let them start for real where it's safe
 
-Made-up examples prove the idea. Their own list, saved, starts solving the problem. When people will put in information they'd hate to lose, give two ways in with the same code and separate data. One opens the examples and is the only one with sample people. The other starts empty and keeps what they add. Each screen shows which one is open. Restarting the examples can't touch theirs.
+Made-up examples prove the idea. Their own list, saved, starts solving the problem. When people will put in information they'd hate to lose, give two ways in from the one thing they open, with separate data. One opens the examples, a few entries that show each answer, and is the only one with sample people. The other starts empty and keeps what they add. Each screen shows which one is open. Restarting the examples can't touch theirs.
 
 The second one needs all of these.
 
-- **A short start.** Open straight on the job when nothing has to be asked. Otherwise ask three things at most, only what every later entry needs and you can't guess, such as prices. The rules you guessed wait in the settings, already filled in, and each one shows where it first matters. Then point to the first thing to add. No passwords. When it matters who did what, ask for a name as they save and remember it. Say that's on trust. Keep a list of people only when some may see or do what others may not.
+- **A short start.** Open straight on the job when nothing has to be asked. Otherwise ask three things at most, only what every later entry needs and you can't guess, such as prices. A rule you guessed gets a setting, already filled in, only when they're likely to change it. Then point to the first thing to add. No passwords. When it matters who did what, ask for a name as they save and remember it. Say that's on trust. Keep a list of people only when some may see or do what others may not.
 - **It stays.** Everything is there after closing, reopening, a sudden stop and starting it twice.
-- **A copy.** One button saves a copy to keep elsewhere. Another brings it back, after showing its date and saving what's there now. The first screen of an empty product offers that too, because that's what they'll see if everything was lost. Remind them when the last one is old.
-- **Mistakes.** They can correct an entry and erase a person for good.
+- **A copy.** One button saves a copy to keep elsewhere. Another brings it back, after one question that gives its date, and first saves what's there now. The first screen of an empty product offers that too, because that's what they'll see if everything was lost. Remind them when the last one is old.
+- **Mistakes.** They can correct an entry and delete one.
 - **Only here.** No other device can open it. Say what goes wrong if two computers each keep their own.
 
-When they already keep a list, even in a paper diary, let them paste or type it in, one line each, and see what was understood before it's saved. Read amounts, sizes and dates in it as what they are. Mark every line that isn't fully clear for them to settle. Never turn unclear words into a yes, and never drop a line quietly. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
+When their list is on a computer or runs past about twenty entries, give them one box that takes a line each, in one plain form or as their own file is laid out. Before saving, say how many will go in and leave unclear lines in the box to fix. Never turn unclear words into a yes. A shorter list goes in through the ordinary form. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
 
 Information about other people may go in when the creator already keeps it on paper or in a spreadsheet there, and the computer has a password. Collect the least that does the job. For a child, that's a name and a parent's contact at most. Say the limits plainly and leave the decision with the creator.
 
@@ -67,7 +67,7 @@ Apply each one where it fits.
 - **Trust.** Decisions that matter are enforced where the user can't change them. Everyone reads and writes only what they're allowed to, including lists, search and exports.
 - **Input and output.** Everything from outside is checked for shape, size and range, and shown as plain content. A program running on the creator's computer answers only its own screens, not other sites or devices, unless sharing is the point.
 - **Secrets and private data.** Secrets stay out of the product, its history and logs. Collect the least personal data. Make deletion possible.
-- **Accountability.** Where a decision could be questioned later, the product records who did what and when, and nobody can alter that through the product. A correction adds a line. Erasing a person removes only their name and details.
+- **Accountability.** When several people use it and a decision could be questioned later, the product records who did what and when, and nobody can alter that through the product. A correction adds a line. Erasing a person removes only their name and details.
 - **Shared things.** A scarce thing is claimed in one indivisible step. When people really share it in this version, race two of them for the last one.
 - **Outside effects.** Anything that pays, sends or calls another service is safe to repeat. Check what happened before retrying.
 - **Recovery.** Saved data has a copy somewhere else and a way back that you've tried.

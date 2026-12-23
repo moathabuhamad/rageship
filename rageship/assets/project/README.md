@@ -30,9 +30,7 @@ Steps from a clean copy. Every step was run before it was written here.
 
 ## Rules
 
-| Rule in plain words | Where it lives | Its check |
-| --- | --- | --- |
-| | | |
+Only those a reader couldn't guess from the code, and where each lives.
 
 Working notes: `.rageship/CONTEXT.md`
 
