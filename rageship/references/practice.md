@@ -48,7 +48,7 @@ The second one needs all of these.
 - **Mistakes.** They can correct an entry and delete one.
 - **Only here.** No other device can open it. Say what goes wrong if two computers each keep their own.
 
-When their list is already typed up, such as in a spreadsheet, or is too long to type into a form, give them one box that takes a line each. Use the layout of the file they gave you, or one plain form shown beside the box. Before saving, say how many will go in, show the first few as they were read and leave unclear lines in the box to fix. Never turn unclear words into a yes. Any other list goes in through the ordinary form. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
+When their list is already typed up, such as in a spreadsheet, or is too long to type into a form, give them one box that takes a line each. Use the layout of the file they gave you, or one plain form shown beside the box. Before saving, say how many will go in, show the first few as they were read and leave unclear lines in the box to fix. The ordinary ways people write it go straight in, such as “8 to 4, half an hour for lunch”. Never turn unclear words into a yes. Any other list goes in through the ordinary form. Whatever hasn't been entered yet shows as unknown, never as free or paid. When something is already under way, let them enter it with its real date.
 
 Information about other people may go in when the creator already keeps it on paper or in a spreadsheet there, and the computer has a password. Collect the least that does the job. For a child, that's a name and a parent's contact at most. Say the limits plainly and leave the decision with the creator.
 
