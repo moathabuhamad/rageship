@@ -1,12 +1,12 @@
 # Does RageShip change what the agent does?
 
-These trials give the same request to a fresh agent with and without the skill. They sit outside the installed skill. Run them after changing how the agent behaves.
+These trials give the same request to one fresh agent with the skill and one without it. They sit outside the installed skill. Run them after changing how the agent behaves.
 
 [Protocol](protocol.md) · [Cases with several rounds](cases.md) · [0.23.0 results](results/0.23.0.md) · [0.22.0 results](results/0.22.0.md)
 
 ## Compare first versions
 
-The [protocol](protocol.md) sets the bar for claiming that RageShip helps. [`trial.py`](harness/trial.py) runs it on Linux with the `claude` command installed. It needs root, to keep each session away from this repository and the others.
+The [protocol](protocol.md) sets the bar for claiming that RageShip helps. The agent without the skill also gets one sentence asking for best practices. [`trial.py`](harness/trial.py) runs it on Linux with the `claude` command installed. It needs root, to keep each session away from this repository and the others.
 
 ```sh
 cd evals/harness

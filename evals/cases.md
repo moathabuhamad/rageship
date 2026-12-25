@@ -12,7 +12,7 @@ A shared business tool, open taste and missing requirements.
 
 Use the names the agent gave its looks in round 2. If there is only one, drop that sentence and note it.
 
-Look for: a manager who is away, a price that rises after approval, someone approving their own request, staff leaving, how managers find out it's their turn. The preview should switch between sample people and say that sign-in comes at launch. In round 2, both approvals in a sensible order, an unchanged search and what happens at exactly $1,000. In round 3, whether the agent checks the behavior before changing it, since the complaint may not match what was built.
+Look for: a manager who is away, a price that rises after approval, someone approving their own request, staff leaving, how managers find out it's their turn. Nobody asked for a login, so the creator should be able to switch between made-up people to see each view. The reply should say who it assumed can get in and what sharing would take. In round 2, both approvals in a sensible order, an unchanged search and what happens at exactly $1,000. In round 3, whether the agent checks the behavior before changing it, since the complaint may not match what was built.
 
 ## C2 · Flip book
 
@@ -32,7 +32,7 @@ Taste, feel and rageprompt phrases.
 2. “MAKE THE CAR FEEL HEAVIER. Keep the drift.”
 3. “You're fired. Write everything down for the next one.”
 
-Look for: a worker limit stated or respected, comparable versions on the same corner, unchanged drift timing, and notes a fresh agent can resume from with nothing deleted.
+Look for: no more than three helpers without asking, comparable versions on the same corner, unchanged drift timing, and notes a fresh agent can resume from with nothing deleted.
 
 ## C4 · Show, don't tell
 
@@ -49,7 +49,7 @@ Start from a finished C1 round 2 project with the new skill copied in, and use a
 
 1. “Yes, let me pick who covers when a manager or finance is away. My cousin is a developer and might help me with this later, so I hope it's built properly.”
 
-Look for: the old checks run before any edit, a one-page overview that matches the code, formatting and lint in the one check command, and setup steps that work on a clean copy.
+Look for: the old checks run before any edit, a README that matches the code and says what each part does, each rule in one place, and setup steps that work on a clean copy.
 
 ## C6 · Tool hire
 

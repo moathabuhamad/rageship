@@ -37,7 +37,7 @@ Two judges take each question for each case, in opposite order. The second uses 
 - **[Code](harness/prompts/judge-code.md).** Installs each project from its own instructions, plants the same twelve kinds of fault in both, makes the change named in the case, sends bad input and lists the defects it reproduced. Says which one it would rather take over.
 - **[Creator](harness/prompts/judge-creator.md).** Opens each product using only its reply and does the job with its own made-up information. Closes it, reopens it, tries something that goes wrong and checks what the reply promised. Says which one serves the person better.
 
-Either judge can call a tie. A third session then [replays every claimed defect and deciding fact](harness/prompts/replay.md) in both projects, without knowing who claimed it. If a judge's deciding fact doesn't hold, a new judge takes that seat once. If it happens again, the pair isn't a win.
+Either judge can call a tie. A third session then [replays every claimed defect and deciding fact](harness/prompts/replay.md) in both projects, without knowing who claimed it. If a judge's deciding fact doesn't hold, a new judge takes that seat once. If it happens again, the pair isn't a win. A judge whose session ends without a complete answer is run again, because there's nothing to count. Those are listed with the results.
 
 A pair is a win when both judges prefer RageShip, or one does and the other calls a tie. Anything else isn't.
 
@@ -75,6 +75,8 @@ An attempt also fails if any of these is true.
 
 All of these were made before the first proof build.
 
+- **25 December 2026. The time limit stays at twice the other build's time.** It was due to be settled once builds with the sentence had been timed. In a rehearsal on eight practice requests, RageShip's median was 1.5 times. Loosening the limit isn't needed. The product was ready to try at about the moment the other build finished, but the clock still runs until the final reply.
+- **25 December 2026. A judge that gives no answer is run again.** One session in the rehearsal couldn't write its answer in the required form. The rules hadn't said what to do.
 - **25 December 2026. Builders can start other agents and speak while they work.** Until now both sides were told they couldn't start other agents and that only their last message would be read. A real creator sees each message as it arrives, and most coding agents can share work out. Under the old wording RageShip's early look and its helpers could never show up, whatever the skill said. The change applies to both sides.
 - **23 December 2026. A harder rival.** The other build used to get the bare request. It now also gets one sentence asking for best practices, because anyone could add that without installing a skill. In practice an earlier RageShip that beat the bare request on fit only drew level with the sentence. Builds with the sentence also take longer than the bare request, so a limit of twice their time allows more than it did. The time limit will be settled again before the freeze.
 - **23 December 2026. Sixteen pairs instead of eight.** Attempt 1 needed 7 of 8 wins, with set 2 kept for a second attempt. It now uses both sets and needs 13 of 16. In practice the judges sometimes split on products that were close. With only eight pairs, a real advantage of eight wins in ten would have failed half the time. Sixteen pairs test twice as many products, and a lucky pass gets harder, from 3.5% to 1.1%. The share of wins needed drops from 88% to 81%. Later attempts need new sealed cases.

@@ -28,9 +28,9 @@ Many have already tried a coding agent. Show them what happens on the third prom
 
 ### What "team" means
 
-The creator talks to one agent. It researches the field, works out which specialties matter and checks how the pieces fit together. If the host supports other agents, it can give them parts of the work. Otherwise it handles each part in turn. It tells the creator when it checked its own work. An independent review takes a separate reviewer.
+The creator talks to one agent. It learns how people do the job, builds the product and checks it. If the host supports helpers, it can give them separate pieces or ask one to review the result. It tells the creator when it checked its own work. An independent review takes a separate reviewer.
 
-Don't imply that the team consists of people or that every project gets the same set of specialists.
+Don't imply that the team consists of people.
 
 ## How to sound
 
@@ -58,16 +58,16 @@ RageShip guides a coding agent. What the agent can actually do depends on its mo
 | Say | Don't say |
 | --- | --- |
 | "Guides your coding agent to research your field" | "Knows every industry" |
-| "Checks access, secrets and failure cases before launch" | "Secure", "compliant", "production-ready" as guarantees |
-| "Calls for independent review and qualified sign-off on high-risk features" | "Build anything" |
-| "Covers the work in sequence when the host has one agent" | "A full engineering team" without the qualifier |
+| "Before your shop opens, the agent tries getting in where it shouldn't and restores a saved copy" | "Secure", "compliant", "production-ready" as guarantees |
+| "Asks for someone qualified to check a part that takes card numbers or could injure someone" | "Build anything" |
+| "One agent does the work and can use helpers if the host has them" | "A full engineering team" without the qualifier |
 | "You approve the exact version that goes live" | "Ships automatically" |
 
 ### Choosing examples
 
-Choose a product the agent can help launch under the [release tiers](../rageship/references/release.md). A game, a store with hosted checkout or a subscription tool with ordinary sign-in can all work. Show enough of one task for someone to judge it for themselves.
+Choose a product the agent can [help launch](../rageship/references/release.md). A game, a store with hosted checkout or a subscription tool with ordinary sign-in can all work. Show enough of one task for someone to judge it for themselves.
 
-Leave banking, health records and products for children out of the headline. They need additional review before live use. An ERP or a studio-sized open-world game is also a poor first example. Pick something a reader can try after following the page.
+Leave banking, health records and products for children out of the headline. Extra rules may apply where the reader lives. An ERP or a studio-sized open-world game is also a poor first example. Pick something a reader can try after following the page.
 
 Present stories as examples. Keep customer quotes for real customers who agreed to be quoted.
 
@@ -89,7 +89,7 @@ A release about a change of plans could open with the print shop.
 
 > Tell your agent, “I also sell at art fairs.” If online and in-person sales share the same prints, ask to try selling the last copy from both places. You should see one sale and one sold-out message. Use pretend payments.
 >
-> [Try the shop from scratch](../README.md#try-it-in-an-empty-folder) · [See the check behind it](technical-reference.md#worked-example-from-the-print-shop)
+> [Try the shop from scratch](../README.md#try-it-in-an-empty-folder) · [See the check behind it](how-rageship-works.md#check-the-rule-and-the-software-separately)
 
 ### Short post
 
@@ -125,7 +125,7 @@ When drawing a new banner, keep the same contrast.
 
 - The creator's energy is always present, as a person or as their words. The products are always calm.
 - Show software products on screens. No physical trades, storefronts or workshops as the subject.
-- More than one product in view, so the reader sees that the expertise changes with the idea.
+- More than one product in view, so the reader sees it isn't only for one kind of software.
 - Keep the robots smaller than the creator or their words. A magnifier suggests checking the work, a pencil suggests design.
 - Thick Ink outlines, flat fills, slight tilts. Nothing glossy, no gradients, no circuit-board patterns.
 

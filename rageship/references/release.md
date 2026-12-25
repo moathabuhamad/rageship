@@ -1,28 +1,31 @@
-# Release by exposure
+# Put it online and look after it
 
-Classify the actual behavior, users and data. Apply the highest relevant tier to the affected operation. Respect stricter project or industry requirements. These are engineering defaults, not legal determinations.
+Start by saying what changes. Who can reach it, what real information will it hold and what does it do by itself? That decides how much to do.
 
-**Private first use isn't a release.** That means one owner, one computer and nothing another device can reach. The practice playbook says what it needs. Classify again before it goes online, reaches a second device or sends anything. Until then, hold only the parts the practice playbook says to keep as practice.
+- **Nothing personal in it.** Check the files, the links and the rights to anything you used, and know how to take it down.
+- **Accounts, bookings, sales or other people's details.** Also rehearse it on a private copy in the same place, try it as someone who should be refused, and restore a saved copy once.
+- **Something that could injure someone or takes card numbers directly.** That one part stays in test mode until someone qualified has looked at it.
 
-| Exposure | What to finish | Before live use |
-| --- | --- | --- |
-| 1 · Local toy or static content without sensitive data, tracking or accounts | Open the result, exercise the requested path and undo. Inspect the exact files to share. | Check rights, outbound links and the artifact for secrets. Identify the previous build or removal path. A solo builder can finish. |
-| 2 · Ordinary shared product, managed sign-in with basic contact data, everyday requests approved inside a team when the product itself moves no money, or provider-hosted checkout with no direct card handling | Run build, regression and journey checks. Include failure, retry, access isolation and any hosted provider's test flow. Check dependencies, data minimization, secrets, workload and recovery. | Rehearse on an isolated equivalent. Verify configuration, health signals, rollback and data restore as applicable. Resolve serious findings. Use a separate reviewer when available. A solo builder can finish under project policy. |
-| 3 · Direct card handling, sensitive health or financial records, decisions affecting safety or financial rights, children's data, privileged control over others' private data or irreversible high-impact actions | Build a usable sandbox version. Test denial, replay, failure and recovery with synthetic data. Keep the affected live operation disabled. | Meet tier 2 plus independent review (security playbook) and qualified human sign-off on the specific high-risk boundary. Prepare the decision and checks for that reviewer. |
+## Before you ask
 
-Hosting a payment page elsewhere does not remove other risks. Reassess when the business model, users or data change. Keep safe features working. Give the creator a concrete way to try the product while a live operation is held.
+- Recommend one place in a sentence, with what it does, who can see it and today's official price. Prefer one they already own. Say if it lacks a way back to the last version, a copy you can restore, a spending limit or a way to leave. The creator picks.
+- Swap out everything pretend, such as made-up entries, the switch between sample people and simulated messages. Send only the files it needs to run.
+- Run every check on that exact version, without messaging or charging a real person. Fix a failed check on saving, access or money before you ask.
+- When it replaces a live version, copy the live entries, open them in the new version and check that the old version can still read what's saved. The first time it goes live, ask which of their own entries go with it and count them once they arrive.
+- Tell them every known problem that could affect people, and settle with them each missing fact or guess customers would see.
 
-## Before asking to release
+Then have them try that exact version and ask for a yes to it, the place, who can open it, the cost, what happens to their information, and going back or taking it down if the first live check fails. “Publish the Saturday page you just tried to your workshop site? Anyone with the link will be able to book.” Ask again if any of that changes. Connecting a project or uploading can publish at once, so the yes comes first.
 
-Trace required outcomes, preserved behavior, rules and practices to candidate checks. Show the exact version for any unresolved creative decision that affects release. A technical pass cannot settle taste. Optional ideas outside the agreed scope never become release gates. When held-back scenarios exist, every required one must be satisfied before a tier 2 or tier 3 release. Raise every open business decision with the creator before asking to release. Hold the release while a required check is failed or unchecked, or while a question it depends on is still open in the notes.
+Setup goes one step at a time from the screen they're really on. They sign in, accept terms and pay. Never ask for a password or key in the chat.
 
-Review recorded risks, including `.rageship/state/risks.md` when present. With the release question, tell the creator each open risk or deferred item that could affect the people using the product, in plain words. A risk they accept is recorded with the date.
+## After it's live
 
-## Release sequence
+Check that the live version is the approved one. Open it signed out, the way a customer would, do the main job with made-up details and remove them. If you can't tell whether a step worked, look at the provider before trying again, so nothing is sent, charged or published twice.
 
-1. Replace preview stand-ins the live product relies on, such as the sample-person switch, simulated messages and made-up data. Confirm the switch cannot be reached. Carry over what the creator already entered and check it arrived. Repeat the access checks the way people will really get in.
-2. Recheck changing industry and platform rules, affected tests and the release contents. Confirm recovery, effective permissions, auto-deploy settings, destination and visibility. Resolve failures and rerun before relying on a check.
-3. Tie a recognizable preview name to the exact artifact or commit internally. Ask for explicit approval if absent. “Publish the Saturday page you just tried to your public workshop site? Anyone with the link will be able to book.” Include costs, data effects and important limitations. Reconfirm if build, destination, audience or impact changes.
-4. Deploy through the approved path. Compare the platform's recorded version to the candidate. Verify access and the primary journey with safe data. Check health and performance.
-5. On uncertain outcome, inspect provider state before retrying. Stop on failure or unexpected exposure. Use an authorized recovery procedure, handling data separately. Record what went live, whether it works and any residual impact.
-6. After a successful release, establish upkeep (operations playbook) appropriate to the product.
+Keep one “Live” section in the README with the address, whose accounts, the cost, how to release, go back and restore, and who gets told when it breaks. Write a step down only once it has worked.
+
+Nobody is watching between sessions unless a service does it, so say so. When you come back, look at the live version, open problems, the date of the last saved copy, renewals and security notices. Try updates privately first.
+
+## When it runs by itself
+
+Anything that sends, charges or changes their files without them pressing a button is built and tried on copies. Before the first real run, show what it would do and wait for their yes. Keep a way to put everything back, and set aside whatever it isn't sure about. Stop it in the middle once and see that nothing is done twice. Each run leaves a short summary, and a missed or failed run shows. They turn the schedule on.

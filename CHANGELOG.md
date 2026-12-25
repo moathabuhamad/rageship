@@ -2,22 +2,20 @@
 
 ## 0.24.0
 
-- Solve the trouble that made the creator ask in the first version. If something keeps getting forgotten, remind them where they already look, such as an alarm in their calendar.
-- Work on the devices people named. When others only need to know the result, have a message ready to send them. When people have to look things up or change them on both a phone and a laptop, prepare the same product for an account the creator probably owns already, with one page that covers each step. Moving there is their decision.
-- Let the creator start with their own information the same day, privately on one computer, when a mistake couldn't hurt anyone before it was noticed. Earlier versions kept other people's details out until launch. Health details, card numbers and passwords still wait.
-- Read the request closely. What the creator wants to know at a glance, each difference they mention and what they say about the people using it all shape the product.
-- Build smaller. Each screen, action and setting points to the step of the job that needs it, and the rest waits as an offer in the reply. Keep one form for adding and correcting, and one undo for everything.
-- Finish the whole job, then use the product on an ordinary bad day. Look someone up by part of a name, mark the wrong thing done, correct a price later and get interrupted halfway through a form.
-- Put each business rule in one place that gets the facts it needs. Give every change one way in, where the shared safeguards live. Refuse a save from an old screen when someone has changed the record since, and keep what was typed.
-- Replay the trouble that made the creator ask, with their own people and places, then two other ways it could happen again.
-- Settle what each action does on a bad day in one table that also runs as a test. This replaces the long sweep. Test a shared safeguard once instead of once for each action.
-- Review the code in one pass. Shrink it, try every action on its screen, spoil a save, plant six faults and start once from a clean copy.
-- Reply in about 300 words. Say how the product stops the trouble they described, what to do next, what it can't do and what would lose their information. Ask one question at the end.
-- Show the choices page when the creator is unsure or the look is the point. Otherwise suggest a feature or two in the reply.
-- Leave a README for the next developer and one short notes file. Open a playbook only at the step that needs it.
-- Leave the login page to the creator. If they want one, it's in the first version and works for real. Earlier versions kept it for launch.
-- Look at the trade before designing, starting with the forms its people use and what their customers complain about. When a website refuses to open, try four other honest ways to get the answer and say what stays unconfirmed.
-- Correct the published 0.23.0 comparison and add a [stricter trial](evals/protocol.md) with its bar set in advance.
+- Replace 21 playbooks and a kit of note templates with one page and eight playbooks. The whole skill drops from about 21,900 words to about 5,400. A first version usually needs only the page.
+- Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
+- Show a sketch the creator can open within two or three minutes, with the one guess they should correct. Say when the main job works so they can try it early.
+- Have a helper who hasn't seen the product built use it on a bad day while the agent writes the tests. In practice builds it kept finding faults the builder had missed. Splitting one small product between helpers took longer and used more tokens, so the skill no longer does that.
+- Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and show everything still owed in one place.
+- Leave every product decision to the creator. If they want a login page, it's in the first version and works for real. Health, children's and money records are theirs to keep. Only a part that takes card numbers itself or could injure someone is held back until someone qualified has checked it.
+- Run on the devices people named from the first day, with their own information. Earlier versions kept that for launch.
+- Follow a change through. What was worked out from it updates, and a yes that relied on it is asked again. An agreed price stays.
+- Question slips as they happen, check a typed answer as strictly as a picked one and never cut or guess in silence. Mark what came from an old list as unchecked until someone confirms it.
+- Write the least code that does the whole job, in small files that a formatter keeps readable. Tests press the real screens.
+- Make the product readable and usable for everyone who needs it.
+- Keep a copy before any change to an existing product. A question or a look changes nothing.
+- Leave a README and one short notes file. Projects that already have more records under `.rageship/` keep using them.
+- Compare RageShip with a [one-sentence request for best practices](evals/protocol.md) instead of a bare request, with the bar set in advance. Correct the published 0.23.0 comparison.
 
 ## 0.23.0
 
