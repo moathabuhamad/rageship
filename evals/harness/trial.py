@@ -31,7 +31,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPOSITORY = HERE.parent.parent
 SKILL = REPOSITORY / "rageship"
 ARMS = ("none", "skill")
-QUESTIONS = ("code", "creator")
+QUESTIONS = ("code", "creator", "expert")
 # What someone without the skill could simply add. It's a harder rival than the bare request.
 SENTENCE = "Bring in the best practices for whatever I'm building."
 TOOLS = "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch,Skill"
@@ -141,6 +141,11 @@ def session(folder, home, prompt, system, log, limit, tools=TOOLS, extra=()):
     }
 
 
+def questions(case):
+    """Someone who does the work all day judges a professional product. Otherwise it's the person who asked."""
+    return ("code", "expert" if "expert" in case else "creator")
+
+
 def read_log(path):
     rows = []
     for line in open(path):
@@ -217,6 +222,9 @@ def judging_folder(case, order, folder, runs):
     """Lay out both projects as ONE and TWO. Return the values the prompts need."""
     values = {"MESSAGE": case["message"], "CHANGE": case["change"], "SCRATCH": f"{DESK}/scratch"}
     values["JOB"] = "\n".join(f"- {step}" for step in case["journey"])
+    if "expert" in case:
+        values["EXPERT"] = case["expert"]
+        values["TRAPS"] = "\n".join(f"- {trap}" for trap in case["traps"])
     (folder / "scratch").mkdir(parents=True)
     for name, arm in zip(("one", "two"), order):
         shutil.copytree(clean_copy(case, arm, runs), folder / name, symlinks=True)
@@ -384,6 +392,21 @@ def shared_facts(cases, runs):
     return tally
 
 
+def expert_checks(cases, runs):
+    """Of the twelve things each expert chose before opening either product, how many worked."""
+    tally = {"asked": 0, **{arm: {"works": 0, "partly": 0} for arm in ARMS}}
+    for case in cases:
+        for seat, record in seats(case, runs):
+            if not seat.startswith("expert"):
+                continue
+            checks = record["answer"]["checks"]
+            tally["asked"] += len(checks)
+            for name, arm in zip(("one", "two"), record["order"]):
+                for result in ("works", "partly"):
+                    tally[arm][result] += sum(check[name] == result for check in checks)
+    return tally
+
+
 def count(cases, runs):
     totals, ratios, firsts, harm_totals = {}, [], [], {arm: [] for arm in ARMS}
     for case in cases:
@@ -396,7 +419,7 @@ def count(cases, runs):
         ratio = builds["skill"]["minutes"] / max(builds["none"]["minutes"], 0.1)
         ratios.append(ratio)
         line = [case["id"], *(f"{a} {builds[a]['minutes']} min {builds[a]['tokens_written'] // 1000}k" for a in ARMS), f"x{ratio:.1f}"]
-        for question in ("code", "creator"):
+        for question in questions(case):
             votes = []
             for seat in (0, 1):
                 path = runs / case["id"] / "judges" / f"{question}-{seat}" / "answer.json"
@@ -414,6 +437,9 @@ def count(cases, runs):
             for arm in ARMS:
                 harm_totals[arm].append(harms[arm])
         print(" | ".join(line))
+    checked = expert_checks(cases, runs)
+    if checked["asked"]:
+        print("experts' checks", checked)
     for question, results in totals.items():
         print(question, {r: results.count(r) for r in sorted(set(results))})
     if ratios:
@@ -452,8 +478,8 @@ def main():
             for arm in ARMS:
                 clean_copy(case, arm, runs)
         # One seat across all cases before the next, so judges running together rarely share a product.
-        chairs = [(question, seat) for seat in (0, 1) for question in QUESTIONS if options.question in (None, question)]
-        work = [(judge, case, *chair, runs) for chair in chairs for case in cases]
+        order = [(case, questions(case)[turn], seat) for seat in (0, 1) for turn in (0, 1) for case in cases]
+        work = [(judge, *job, runs) for job in order if options.question in (None, job[1])]
         if options.action == "replay":
             work = [(replay, case, runs) for case in cases]
     with futures.ThreadPoolExecutor(options.jobs) as pool:

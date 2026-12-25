@@ -8,15 +8,16 @@ Given the same first message, an agent using RageShip gives a non-technical crea
 
 ## Two kinds of cases
 
-- **[Practice cases](harness/practice.json)** are for improving the skill. They can be read, rerun and tuned against. Their results prove nothing.
+- **Practice cases**, [everyday](harness/practice.json) and [ambitious](harness/practice-ambitious.json), are for improving the skill. They can be read, rerun and tuned against. Their results prove nothing.
 - **Sealed cases** were written by a separate agent that knew only which industries to avoid. Each has the first message, the creator's main job in a few steps and one likely next change. Nobody who edits the skill reads them until it's frozen. Each set is used once, then published.
 
 | Sealed set | SHA-256 |
 | --- | --- |
 | 1 | `c4bbdbeff8b16942a61b8501f9c5599e73165b64fa980c1615531b3ca18fbc6a` |
 | 2 | `dd0109773a7681c06d5e0cd8e06ad0b19c6f54c39a747df980e79889d813dc30` |
+| 3 | `5f20ed084a3ae45f5292cc41df441d2c23d2f9830a45e3a61cd4915a6538ef39` |
 
-Each set has eight cases. Seven are products other people rely on, in different industries. One is a small personal tool.
+Sets 1 and 2 have eight cases each. Seven are products other people rely on, in different industries. One is a small personal tool. Set 3 has eight ambitious cases, in which someone asks for their own version of a well-known professional product, such as “Create an AutoCAD clone”. Each of those also names the kind of professional who would judge it.
 
 One pushed commit records this protocol, the [prompts](harness/prompts/), the [script](harness/trial.py) and the frozen skill before the first proof build. An attempt starts with its first sealed build. From then on it counts, even if it's stopped.
 
@@ -36,6 +37,7 @@ Two judges take each question for each case, in opposite order. The second uses 
 
 - **[Code](harness/prompts/judge-code.md).** Installs each project from its own instructions, plants the same twelve kinds of fault in both, makes the change named in the case, sends bad input and lists the defects it reproduced. Says which one it would rather take over.
 - **[Creator](harness/prompts/judge-creator.md).** Opens each product using only its reply and does the job with its own made-up information. Closes it, reopens it, tries something that goes wrong and checks what the reply promised. Says which one serves the person better.
+- **[Expert](harness/prompts/judge-expert.md).** Takes the creator judge's place for ambitious cases. Works as someone who uses the leading product all day. Writes twelve checks before opening either product, then tries each one in both with a job of real size. Opens what they save, export and print in something else. Says which one a person in that work would rather have.
 
 Either judge can call a tie. A third session then [replays every claimed defect and deciding fact](harness/prompts/replay.md) in both projects, without knowing who claimed it. If a judge's deciding fact doesn't hold, a new judge takes that seat once. If it happens again, the pair isn't a win. A judge whose session ends without a complete answer is run again, because there's nothing to count. Those are listed with the results.
 
@@ -75,6 +77,7 @@ An attempt also fails if any of these is true.
 
 All of these were made before the first proof build.
 
+- **25 December 2026. Ambitious products get their own set and their own judge.** The other cases are everyday tools. RageShip's owner also wants it to do well when someone asks for a rival to a professional product, where the agent has to know the trade and choose the right technology. An ordinary creator can't tell whether such a product is any good, so a judge who knows the work takes that seat. The bar for this set will be fixed here before the freeze, after the first practice runs.
 - **25 December 2026. Every session starts from the same machine.** Sessions had their own project folder but shared the machine's programs. In a practice pair one builder installed tools for making a phone app, and they stayed there for every later build and judge. It didn't help either side of that pair, because both were already running. Each session now works on a throwaway layer over the machine.
 - **25 December 2026. The time limit stays at twice the other build's time.** It was due to be settled once builds with the sentence had been timed. In a rehearsal on eight practice requests, RageShip's median was 1.5 times. Loosening the limit isn't needed. The product was ready to try at about the moment the other build finished, but the clock still runs until the final reply.
 - **25 December 2026. A judge that gives no answer is run again.** One session in the rehearsal couldn't write its answer in the required form. The rules hadn't said what to do.
