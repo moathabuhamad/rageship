@@ -19,6 +19,7 @@ import os
 import pathlib
 import random
 import re
+import shlex
 import shutil
 import subprocess
 import sys
@@ -73,10 +74,10 @@ def isolated(folder, home, command):
     """Wrap a command so that `folder` appears as `home` and private folders are empty."""
     temporary = folder.parent / "tmp"
     temporary.mkdir(exist_ok=True)
-    steps = [f"mkdir -p {home}", f"mount --bind '{folder}' {home}"]
+    steps = [f"mkdir -p {home}", f"mount --bind {shlex.quote(str(folder))} {home}"]
     steps += [f"mount -t tmpfs none {path}" for path in HIDDEN_FOLDERS if os.path.isdir(path)]
     # /tmp goes last: it holds the runs themselves.
-    steps += [f"mount --bind '{temporary}' /tmp", f"cd {home}", '"$@"']
+    steps += [f"mount --bind {shlex.quote(str(temporary))} /tmp", f"cd {home}", '"$@"']
     # The shell stays as the first process, so it clears away finished browsers that a check left behind.
     script = " && ".join(steps) + "; exit $?"
     own_space = ["unshare", "--mount", "--pid", "--fork", "--kill-child", "--mount-proc"]
