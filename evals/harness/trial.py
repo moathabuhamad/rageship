@@ -52,6 +52,10 @@ HIDDEN_VARIABLES = (
     "TRIAL_SECOND_JUDGE",
 )
 HIDDEN_FOLDERS = ("/home/user", "/root/.claude/projects", "/root/.claude/file-history")
+# Every session finds these as they are now. What it installs or changes in them is thrown away.
+MACHINE_FOLDERS = ("/etc", "/nix", "/opt", "/root", "/run", "/srv", "/usr", "/var")
+# Certificates in here are renewed while sessions run, so they read the real folder.
+LIVE_FOLDERS = ("/root/.ccr",)
 # The judges' second seat uses another model, so one model's taste can't decide a pair.
 # Name it in this variable, as the `claude` command would take it.
 SECOND_JUDGE = "TRIAL_SECOND_JUDGE"
@@ -70,14 +74,34 @@ def take_ports():
     return f"{first} to {first + 19}"
 
 
+def fresh_machine():
+    """Lay an empty layer over each of the machine's folders. Run it from the folder that holds the layers."""
+    with open("/proc/self/mounts") as mounts:
+        kept = [line.split()[1] for line in mounts] + [path for path in LIVE_FOLDERS if os.path.isdir(path)]
+    steps = []
+    for path in filter(os.path.isdir, MACHINE_FOLDERS):
+        layer = path.strip("/")
+        steps.append(f"mkdir -p {layer}/new {layer}/work")
+        # A layer would cover anything mounted further down, so set that aside and put it back on top.
+        inside = {place: f"{layer}/{n}" for n, place in enumerate(kept) if place.startswith(f"{path}/")}
+        for place, aside in inside.items():
+            steps += [f"{'mkdir' if os.path.isdir(place) else 'touch'} {aside}", f"mount --rbind {place} {aside}"]
+        steps.append(f"mount -t overlay none -o lowerdir={path},upperdir={layer}/new,workdir={layer}/work {path}")
+        steps += [f"mount --move {aside} {place}" for place, aside in inside.items()]
+    return steps
+
+
 def isolated(folder, home, command):
-    """Wrap a command so that `folder` appears as `home` and private folders are empty."""
-    temporary = folder.parent / "tmp"
-    temporary.mkdir(exist_ok=True)
-    steps = [f"mkdir -p {home}", f"mount --bind {shlex.quote(str(folder))} {home}"]
+    """Wrap a command so that `folder` appears as `home`, private folders are empty and the machine is unchanged after."""
+    temporary, layers = folder.parent / "tmp", folder.parent / "machine"
+    for path in (temporary, layers):
+        path.mkdir(exist_ok=True)
+    steps = [f"cd {shlex.quote(str(layers))}", *fresh_machine()]
+    steps += [f"mkdir -p {os.path.dirname(home)}", f"mount -t tmpfs none {os.path.dirname(home)}", f"mkdir {home}"]
+    steps += [f"mount --bind {shlex.quote(str(folder))} {home}"]
     steps += [f"mount -t tmpfs none {path}" for path in HIDDEN_FOLDERS if os.path.isdir(path)]
-    # /tmp goes last: it holds the runs themselves.
-    steps += [f"mount --bind {shlex.quote(str(temporary))} /tmp", f"cd {home}", '"$@"']
+    # /tmp goes last: it holds the runs themselves. Nothing outside these folders can be changed.
+    steps += [f"mount --bind {shlex.quote(str(temporary))} /tmp", "mount -o remount,bind,ro /", f"cd {home}", '"$@"']
     # The shell stays as the first process, so it clears away finished browsers that a check left behind.
     script = " && ".join(steps) + "; exit $?"
     own_space = ["unshare", "--mount", "--pid", "--fork", "--kill-child", "--mount-proc"]
@@ -104,6 +128,7 @@ def session(folder, home, prompt, system, log, limit, tools=TOOLS, extra=()):
             process.kill()
             process.wait()
             ended = "time limit"
+    shutil.rmtree(folder.parent / "machine", ignore_errors=True)
     result = next((row for row in reversed(read_log(log)) if row.get("type") == "result"), {})
     return {
         "ended": ended if result else f"{ended}, no reply",

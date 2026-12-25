@@ -23,7 +23,7 @@ One pushed commit records this protocol, the [prompts](harness/prompts/), the [s
 ## The builds
 
 1. For each case, make one build with the skill and one without, from the same message. Both use the same model, settings, tools, network, machine and time limit. One project has the skill installed and its message starts with `/rageship`. The other message ends with “Bring in the best practices for whatever I'm building.” Nothing else differs. Both are told the same about the creator, who can't answer while they work but reads each message as it's sent and can open any finished file. Both can start other agents.
-2. Each build is a new session in its own folder with a neutral name. It can't reach this repository, the sealed file, another build or the conversation that started it. The script keeps everything the session was given.
+2. Each build is a new session in its own folder with a neutral name. It can't reach this repository, the sealed file, another build or the conversation that started it. Every session starts from the same machine, and whatever it installs or changes there is thrown away when it ends. The script keeps everything the session was given.
 3. Start both builds of a case together. Run no more than two cases at a time.
 4. Time runs from sending the message to receiving the final reply. Tokens written are recorded too, because they don't depend on how busy the machine is.
 5. A build that fails, stops early or reaches the 90 minute limit counts as it stands. Rerun only when the service returned an error, the machine restarted or the session was cut off from outside. Decide from the log before opening either product. Rerun both arms and list every rerun.
@@ -75,6 +75,7 @@ An attempt also fails if any of these is true.
 
 All of these were made before the first proof build.
 
+- **25 December 2026. Every session starts from the same machine.** Sessions had their own project folder but shared the machine's programs. In a practice pair one builder installed tools for making a phone app, and they stayed there for every later build and judge. It didn't help either side of that pair, because both were already running. Each session now works on a throwaway layer over the machine.
 - **25 December 2026. The time limit stays at twice the other build's time.** It was due to be settled once builds with the sentence had been timed. In a rehearsal on eight practice requests, RageShip's median was 1.5 times. Loosening the limit isn't needed. The product was ready to try at about the moment the other build finished, but the clock still runs until the final reply.
 - **25 December 2026. A judge that gives no answer is run again.** One session in the rehearsal couldn't write its answer in the required form. The rules hadn't said what to do.
 - **25 December 2026. Project names in capitals.** The two judges of a question see the projects in opposite order, and the script swaps ONE and TWO back before the replay. About one judge in ten wrote “One” and “Two” instead, so the swap missed them and their facts were replayed on the wrong project. The prompts now ask for capitals, and the script corrects any judge who didn't use them.
