@@ -6,7 +6,7 @@ That's enough to start. Your agent can make a version where you draw the ball, t
 
 Animators call that faint view *onion skinning*. You don't need the word. “Make the old drawing fainter” works too.
 
-RageShip is one page of instructions for your coding agent, plus eight short playbooks it opens only when they fit.
+RageShip is one page of instructions for your coding agent, plus nine short playbooks it opens only when they fit.
 
 [Install](../README.md#install) · [Technical reference](technical-reference.md) · [Read the skill](../rageship/SKILL.md)
 
@@ -47,6 +47,31 @@ flowchart TD
 - **Hand it over.** A short reply names the one thing to open, what to do next, what the product can't do and what wasn't checked. It lists the riskiest guesses and asks one question.
 
 A small edit is quicker. The agent makes it, checks what should stay the same and shows you.
+
+## When you want your own AutoCAD
+
+“Create an AutoCAD clone” is five words, but the people who draft all day have hundreds of habits. They type `L` and a length without looking at the screen. They expect a dimension to follow the wall it measures. A plan checker sends a drawing back when the text prints too small.
+
+When you ask for your own version of a program people work in all day, the agent opens the [professional playbook](../rageship/references/professional.md) and learns the trade first.
+
+```mermaid
+flowchart TD
+    Ask["You name the product"] --> Sketch["Sketch the main screen"]
+    Ask --> Work["Helper 1 learns the work and who rejects it"]
+    Ask --> Rivals["Helper 2 studies open rivals"]
+    Ask --> Tech["Helper 3 tests the technology on the hardest part"]
+    Work --> Notes["FIELD.md holds about 20 checks and each technology choice"]
+    Rivals --> Notes
+    Tech --> Notes
+    Notes --> Job["One whole job, from an empty file to the finished page"]
+    Job --> Expert["A fresh helper switches from the product you named"]
+    Job --> Tests["Tests compare results with outside tools"]
+    Expert --> Second["Fix, then someone else hunts for lost or wrong work"]
+    Tests --> Second
+    Second --> Hand["Hand it over with a list of what's missing"]
+```
+
+You get one job done properly instead of a thin copy of every menu. The product has its own name, look and code. In practice builds it took two to two and a half times as long as asking without RageShip. When it's done, the reply says where it still falls short of the product you named. Only AI helpers will have tried it as an expert, so check your first real jobs against the program you use now.
 
 ## You can describe a feeling
 

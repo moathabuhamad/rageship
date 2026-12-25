@@ -2,10 +2,13 @@
 
 ## 0.24.0
 
-- Replace 21 playbooks and a kit of note templates with one page and eight playbooks. The whole skill drops from about 21,900 words to about 5,400. A first version usually needs only the page.
+- Replace 21 playbooks and a kit of note templates with one page and nine playbooks. The whole skill drops from about 21,900 words to about 7,300. A first version usually needs only the page.
 - Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
 - Show a sketch the creator can open within two or three minutes, with the one guess they should correct. Say when the main job works so they can try it early.
 - Have a helper who hasn't seen the product built use it on a bad day while the agent writes the tests. In practice builds it kept finding faults the builder had missed. Splitting one small product between helpers took longer and used more tokens, so the skill no longer does that.
+- When someone wants their own version of a professional program, such as “Create an AutoCAD clone”, learn the trade first. Three helpers find out how the work is done, what open rivals get right and which technology holds up on the hardest part. Then build one whole job, compare its files with outside tools and have a fresh helper try it as someone switching from the named product.
+- Stop each trouble the creator named instead of only showing it, and keep any worry they named in mind on every screen.
+- Cut presses and typing in the busiest job. Check single items only where a mistake can't be taken back.
 - Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and show everything still owed in one place.
 - Leave every product decision to the creator. If they want a login page, it's in the first version and works for real. Health, children's and money records are theirs to keep. Only a part that takes card numbers itself or could injure someone is held back until someone qualified has checked it.
 - Run on the devices people named from the first day, with their own information. Earlier versions kept that for launch.

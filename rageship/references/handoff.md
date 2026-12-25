@@ -2,9 +2,9 @@
 
 ## To a helper
 
-Give a helper something that stands on its own, such as trying the product as someone who didn't build it, looking something up or making a separate part in files of its own. Don't split one small product between helpers. Every part leans on the same rules, so joining them takes longer than building it alone. Up to three helpers is fine without asking. Beyond that, ask in plain words. “It'll use up your plan faster and may not finish sooner. Is that all right?”
+Give a helper something that stands on its own, such as trying the product as someone who didn't build it, looking something up or making a separate part in files of its own. Don't split one small product between helpers. Every part leans on the same rules, so joining them takes longer than building it alone. Up to three helpers at a time is fine without asking. Beyond that, ask in plain words. “It'll use up your plan faster and may not finish sooner. Is that all right?”
 
-- Give each one the result wanted, the files it may change, what must stay, the version to start from and when to stop. It gets no passwords, no publishing and no helpers of its own.
+- Give each one the result wanted, the files it may change, what must stay, the version to start from and when to stop. It gets the list under Always, no passwords, no publishing and no helpers of its own.
 - Compare what it changed with the current version, then run every check on the combined product yourself.
 - For a trial run or a review, give it the product and the request, not your conclusions.
 - If they say stop, stop every helper and say what's finished and what's still running.

@@ -64,6 +64,12 @@ An attempt also fails if any of these is true.
 - **Time.** Divide RageShip's build time by the other build's time for each case. The median is above two.
 - **Facts.** Over all cases, RageShip's builds catch a smaller share of the planted faults, complete fewer of the named changes or start from a clean copy less often.
 
+### Ambitious products
+
+Set 3 is counted on its own, with the expert in the creator judge's place. RageShip needs 7 of 8 pairs on code and 7 of 8 with the expert. The chance by luck is 3.5% on each. Harm and Facts work as above. The time limit is three times the other build's, as the median, because learning a trade and trying the product as an expert are the point of these builds. Both times are published.
+
+A miss here doesn't undo a pass on the everyday cases, and a pass here doesn't make up for a miss there. Each claim stands on its own result.
+
 ## What even a pass can't show
 
 - The skill, cases, builds and most judges share one family of models, and may share its taste.
@@ -77,7 +83,7 @@ An attempt also fails if any of these is true.
 
 All of these were made before the first proof build.
 
-- **25 December 2026. Ambitious products get their own set and their own judge.** The other cases are everyday tools. RageShip's owner also wants it to do well when someone asks for a rival to a professional product, where the agent has to know the trade and choose the right technology. An ordinary creator can't tell whether such a product is any good, so a judge who knows the work takes that seat. The bar for this set will be fixed here before the freeze, after the first practice runs.
+- **25 December 2026. Ambitious products get their own set and their own judge.** The other cases are everyday tools. RageShip's owner also wants it to do well when someone asks for a rival to a professional product, where the agent has to know the trade and choose the right technology. An ordinary creator can't tell whether such a product is any good, so a judge who knows the work takes that seat. Its bar is above. When it was written, four expert or code verdicts on two practice products had come back, all for RageShip. Its AutoCAD clone took about twice as long as the other build.
 - **25 December 2026. Every session starts from the same machine.** Sessions had their own project folder but shared the machine's programs. In a practice pair one builder installed tools for making a phone app, and they stayed there for every later build and judge. It didn't help either side of that pair, because both were already running. Each session now works on a throwaway layer over the machine.
 - **25 December 2026. The time limit stays at twice the other build's time.** It was due to be settled once builds with the sentence had been timed. In a rehearsal on eight practice requests, RageShip's median was 1.5 times. Loosening the limit isn't needed. The product was ready to try at about the moment the other build finished, but the clock still runs until the final reply.
 - **25 December 2026. A judge that gives no answer is run again.** One session in the rehearsal couldn't write its answer in the required form. The rules hadn't said what to do.

@@ -93,6 +93,10 @@ The code matters too, even if you never open it. Your agent keeps each rule in o
 
 Your decisions are saved [in your project](docs/technical-reference.md#records-written-in-the-creators-project), so you can pick up later.
 
+### When you want your own version of a big program
+
+Try “Create an AutoCAD clone.” Your agent first [learns the trade](docs/how-rageship-works.md#when-you-want-your-own-autocad). One helper finds out how people in that job work and why their drawings get sent back. Another studies open rivals. A third tests which technology can carry the hardest part. Then your agent builds one whole job properly, and a fresh helper tries it as someone switching from the product you named.
+
 ### When you don't know what you want
 
 Say so. Your agent can [show you choices](rageship/references/choices.md). Suppose your team emails you about every purchase.

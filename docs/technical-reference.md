@@ -6,7 +6,7 @@ This page is for developers who install or audit the skill. [How RageShip works]
 
 ## What RageShip is
 
-RageShip is an [Agent Skill](https://agentskills.io/specification). It's nine Markdown files that tell a coding agent how to build, change and launch software with someone who doesn't write it. It has no code, hooks, servers or binaries.
+RageShip is an [Agent Skill](https://agentskills.io/specification). It's ten Markdown files that tell a coding agent how to build, change and launch software with someone who doesn't write it. It has no code, hooks, servers or binaries.
 
 The agent decides how to follow the instructions. RageShip can't stop a tool call. Read every “never” and “ask first” as guidance to the model, and put hard limits in the host and the project using [these controls](#controls-to-add-around-it).
 
@@ -15,17 +15,18 @@ The agent decides how to follow the instructions. RageShip can't stop a tool cal
 ```text
 rageship/
 ├── SKILL.md       the whole job, from the request to the handover
-└── references/    eight playbooks, opened only when their moment comes
+└── references/    nine playbooks, opened only when their moment comes
 ```
 
 Only `SKILL.md` links to the playbooks.
 
 ## What loads when
 
-The host loads `SKILL.md` when it selects the skill or someone calls it by name. For most first versions that page is enough. It ends with a table, and the agent opens only the pages whose row fits.
+The host loads `SKILL.md` when it selects the skill or someone calls it by name. For most first versions that page is enough. The professional page is named near the top because it changes the first step. The rest are in a table at the end, and the agent opens only the pages whose row fits.
 
 | When | Playbook |
 | --- | --- |
+| The creator wants their own version of a program people use all day at work, such as a drawing program or a spreadsheet | [professional](../rageship/references/professional.md) |
 | The creator wants a login, the product takes card payments, a mistake in it could injure someone, or other people's information can be reached online or on someone else's device | [security](../rageship/references/security.md) |
 | Two devices for the same work, several people sharing it, or customers booking or buying online | [sharing](../rageship/references/sharing.md) |
 | The creator wants to compare looks, rules or features, or can't say how it should look | [choices](../rageship/references/choices.md) |
@@ -39,12 +40,13 @@ A shop with customer accounts would open security and sharing. A flip book for o
 
 ## Records written in the creator's project
 
-A first version leaves three things behind.
+A first version leaves three things behind, and a professional product four.
 
 | Record | For | Holds |
 | --- | --- | --- |
 | `README.md` | The next developer | How to run it and check it, what each part does and where the rules live |
 | `.rageship/CONTEXT.md` | The next session | What the creator decided, what the agent guessed, what's unchecked and the question still open |
+| `.rageship/FIELD.md`, for a professional product | The next session | What the trade expects, each technology choice with its reason, the checks and how the product compares |
 | One line in the project's agent instructions | Any agent that opens the project | Sends later changes to RageShip and to the notes |
 
 The notes stay at about a page. As the project changes, they also say what must never go wrong, how to open this version and the last kept one, and what's pretend or known to be wrong. When the creator changes their mind, the agent edits the line that holds the decision and dates it.
@@ -178,7 +180,7 @@ It doesn't check external links, heading anchors or how an agent behaves. The [t
 
 Follow the [installation steps](../README.md#install). For a fresh Claude Code project, create `.claude/skills/` first. Some CLI versions skip the Claude Code link without it, even if Codex installs.
 
-**Check each host separately.** From each path above, confirm that `SKILL.md` and the eight files in `references/` are readable. The Claude Code folder may link to the shared copy. Reopen the project if the agent doesn't see the skill. Then type `$rageship` in Codex or `/rageship` in Claude Code and ask it to explain the difference between Try and Keep without changing any files. Hosts differ in how they match a request to a skill, so call it by name the first time.
+**Check each host separately.** From each path above, confirm that `SKILL.md` and the nine files in `references/` are readable. The Claude Code folder may link to the shared copy. Reopen the project if the agent doesn't see the skill. Then type `$rageship` in Codex or `/rageship` in Claude Code and ask it to explain the difference between Try and Keep without changing any files. Hosts differ in how they match a request to a skill, so call it by name the first time.
 
 | Installed with | Update this project | Remove from this project |
 | --- | --- | --- |
