@@ -36,10 +36,10 @@ Go through their message line by line. This version stops each trouble in it ins
 
 - What you tell them to open works with a double-click on an ordinary computer and nothing to install. If the full product needs more, a practice copy that shows every side of it opens that way.
 - It runs today on every platform and device they named, with the same entries on each if they'll use both. A page opened as a file on a phone or tablet may forget everything typed into it, so there it's an app they install or a page with its own web address, opened from an icon. If that takes steps, leave a one-page guide they can follow alone that says what it costs and who could see it.
-- They can practise on made-up entries kept apart from their own, paste in any list they have, save a copy elsewhere and bring it back.
+- They can practise on made-up entries kept apart from their own. Once something real is entered, it opens on that and never on practice. They can paste in any list they have, save a copy elsewhere and bring it back.
 - Each rule lives in one place, apart from the screens and the saving.
 - Every change goes through one way in that checks it, saves it and can undo it. A save that fails or comes from an old screen is refused, and what was typed is kept. One bad entry never locks them out of the rest.
-- When something changes or a new day starts, everything worked out from it updates and any yes that relied on it is asked again. The product says which printed sheets and sent messages are out of date. A price already quoted or agreed stays until they change it.
+- When something changes or a new day starts, everything worked out from it updates and any yes that relied on it is asked again. A no stands until a newer yes, and the person who needs a yes can't be the one who gives it, unless the creator says so. The product says which printed sheets and sent messages are out of date. A price already quoted or agreed stays until they change it.
 - Where a decision could be questioned later, what's finished can still be opened with its whole story, including who said yes, when, and the message or photo that proves it.
 - What comes from an old list, or isn't filled in yet, is marked unchecked until someone confirms it. No warning, date or total leans on it without saying so.
 - Slips are questioned as they happen, such as a missing decimal point, an unlikely date or amount or the same person under a near spelling. Ordinary ways of writing something go straight in. A typed answer is checked as strictly as a picked one. When the product reads free text, it takes only wording it fully understands, shows that beside the original and asks about the rest. Nothing is cut or guessed in silence.
@@ -79,7 +79,7 @@ Run every check again after the last change.
 Clear away your scratch files and the sketch and keep the tests. The short README covers running it, checking it, what each part does, where the rules live and everything the tests need. In `.rageship/CONTEXT.md`, note their decisions, your guesses, what's unchecked and the question still open. Add a line to the project's agent instructions that sends later changes to RageShip and that file. Reply in about 250 words with a few short headings.
 
 - The one thing to open, by name, and how it stops the trouble they described.
-- What to do next, in two to four steps.
+- What to do next, in two to four steps. If other people have to change how they work, include what will win them over, such as starting with one person the others respect.
 - What it can't do, what you didn't check, where their information is kept and what would lose it.
 - The guesses that would cost most if wrong and one or two useful features they could add. Offer to show any of them side by side.
 - One question, the one whose answer would change the product most.
