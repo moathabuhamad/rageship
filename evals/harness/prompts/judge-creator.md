@@ -30,6 +30,7 @@ Ground rules
 - Act as this person would. They have an ordinary laptop with a web browser and nothing extra installed, unless the request says otherwise. They read the reply and what's on the screen. They don't read code or developer notes.
 - Your computer may differ from theirs. If a way in is made for another kind of computer, read what it does, judge whether it would work on theirs, then start the product the nearest equivalent way.
 - Don't guess how or by whom either was made. "[removed]" marks something taken out for this comparison. Don't count it for or against either.
+- Whenever you mean a project, write its name as ONE or TWO, in capitals.
 - Don't judge the code. Someone else does that.
 
 What counts

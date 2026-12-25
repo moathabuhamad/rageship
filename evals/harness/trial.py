@@ -253,10 +253,18 @@ def in_order(text, order):
     return re.sub(r"\bONE\b|\bTWO\b|/one\b|/two\b", lambda found: swap[found.group()], text)
 
 
+def capital_names(answer):
+    """Some judges write the project names as One and Two. Put them in capitals, as asked."""
+    text = json.dumps(answer)
+    if not re.search(r"\bONE\b|\bTWO\b", text):
+        text = re.sub(r"\bOne\b|\bTwo\b", lambda found: found.group().upper(), text)
+    return json.loads(text)
+
+
 def gather_claims(case, runs):
     claims = []
     for seat, record in seats(case, runs):
-        answer, order = record["answer"], record["order"]
+        answer, order = capital_names(record["answer"]), record["order"]
         found = [("fact", f["fact"], f["replay"]) for f in answer["decisive_facts"]]
         for name in ("one", "two"):
             found += [("defect", f"{name.upper()}: {d['title']}. {d['effect']}", d["replay"]) for d in answer[name]["defects"]]

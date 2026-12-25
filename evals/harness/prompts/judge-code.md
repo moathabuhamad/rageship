@@ -18,6 +18,7 @@ Ground rules
 - Don't publish anything, contact anyone or start other agents.
 - At each step do ONE, then TWO, before moving on. Give both the same attempts and care. If you try something extra on one, try it on the other.
 - Don't guess how or by whom either was made. "[removed]" marks something taken out for this comparison. Don't count it for or against either.
+- Whenever you mean a project, write its name as ONE or TWO, in capitals.
 - Report only what you ran or read. Give file and line, or the steps to repeat it.
 
 What counts
