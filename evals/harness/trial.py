@@ -34,6 +34,8 @@ QUESTIONS = ("code", "creator")
 # What someone without the skill could simply add. It's a harder rival than the bare request.
 SENTENCE = "Bring in the best practices for whatever I'm building."
 TOOLS = "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch,Skill"
+# Builders can share the work out. Judges can't.
+BUILD_TOOLS = f"{TOOLS},Agent,SendMessage,TaskStop"
 BUILD_LIMIT = 90 * 60
 JUDGE_LIMIT = 60 * 60
 # A session must not learn who started it or read that conversation.
@@ -81,12 +83,12 @@ def isolated(folder, home, command):
     return [*own_space, "sh", "-c", script, "sh", *command]
 
 
-def session(folder, home, prompt, system, log, limit, extra=()):
+def session(folder, home, prompt, system, log, limit, tools=TOOLS, extra=()):
     """Run one session to its end. Keep everything it received, did and said."""
     environment = {k: v for k, v in os.environ.items() if k not in HIDDEN_VARIABLES}
     command = ["claude", "-p", "--output-format", "stream-json", "--verbose"]
     command += ["--permission-mode", "auto", "--setting-sources", "project", "--strict-mcp-config"]
-    command += ["--no-session-persistence", "--session-id", str(uuid.uuid4()), "--tools", TOOLS, *extra]
+    command += ["--no-session-persistence", "--session-id", str(uuid.uuid4()), "--tools", tools, *extra]
     if system:
         command += ["--append-system-prompt", system]
     started = time.time()
@@ -142,7 +144,7 @@ def build(case, arm, skill, runs):
         shutil.copytree(skill, project / ".claude/skills/rageship")
         message = f"/rageship {case['message']}"
     system = (HERE / "prompts/builder.md").read_text().replace("{{PORTS}}", take_ports()).strip()
-    record = session(project, "/home/creator/project", message, system, place / "log.jsonl", BUILD_LIMIT)
+    record = session(project, "/home/creator/project", message, system, place / "log.jsonl", BUILD_LIMIT, BUILD_TOOLS)
     record["skill"] = skill_hash(skill) if arm == "skill" else None
     record["request"] = case["message"]
     (place / "build.json").write_text(json.dumps(record, indent=2))
@@ -208,7 +210,7 @@ def ask(folder, prompt, log, schema, model=None):
     extra = ["--disable-slash-commands", "--json-schema", (HERE / f"schemas/{schema}.json").read_text()]
     if model:
         extra += ["--model", model]
-    return session(folder, DESK, prompt, system, log, JUDGE_LIMIT, extra)
+    return session(folder, DESK, prompt, system, log, JUDGE_LIMIT, extra=extra)
 
 
 def judge(case, question, seat, runs):

@@ -22,7 +22,7 @@ One pushed commit records this protocol, the [prompts](harness/prompts/), the [s
 
 ## The builds
 
-1. For each case, make one build with the skill and one without, from the same message. Both use the same model, settings, tools, network, machine and time limit. One project has the skill installed and its message starts with `/rageship`. The other message ends with “Bring in the best practices for whatever I'm building.” Nothing else differs. Neither can start other agents.
+1. For each case, make one build with the skill and one without, from the same message. Both use the same model, settings, tools, network, machine and time limit. One project has the skill installed and its message starts with `/rageship`. The other message ends with “Bring in the best practices for whatever I'm building.” Nothing else differs. Both are told the same about the creator, who can't answer while they work but reads each message as it's sent and can open any finished file. Both can start other agents.
 2. Each build is a new session in its own folder with a neutral name. It can't reach this repository, the sealed file, another build or the conversation that started it. The script keeps everything the session was given.
 3. Start both builds of a case together. Run no more than two cases at a time.
 4. Time runs from sending the message to receiving the final reply. Tokens written are recorded too, because they don't depend on how busy the machine is.
@@ -75,6 +75,7 @@ An attempt also fails if any of these is true.
 
 All of these were made before the first proof build.
 
+- **25 December 2026. Builders can start other agents and speak while they work.** Until now both sides were told they couldn't start other agents and that only their last message would be read. A real creator sees each message as it arrives, and most coding agents can share work out. Under the old wording RageShip's early look and its helpers could never show up, whatever the skill said. The change applies to both sides.
 - **23 December 2026. A harder rival.** The other build used to get the bare request. It now also gets one sentence asking for best practices, because anyone could add that without installing a skill. In practice an earlier RageShip that beat the bare request on fit only drew level with the sentence. Builds with the sentence also take longer than the bare request, so a limit of twice their time allows more than it did. The time limit will be settled again before the freeze.
 - **23 December 2026. Sixteen pairs instead of eight.** Attempt 1 needed 7 of 8 wins, with set 2 kept for a second attempt. It now uses both sets and needs 13 of 16. In practice the judges sometimes split on products that were close. With only eight pairs, a real advantage of eight wins in ten would have failed half the time. Sixteen pairs test twice as many products, and a lucky pass gets harder, from 3.5% to 1.1%. The share of wins needed drops from 88% to 81%. Later attempts need new sealed cases.
 - **22 December 2026. Each session's first process clears away finished programs and takes everything with it when it ends.** Finished browsers had been piling up and slowing the machine.
