@@ -40,9 +40,9 @@ Go through their message line by line. This version stops each trouble in it ins
 - Each rule lives in one place, apart from the screens and the saving.
 - Every change goes through one way in that checks it, saves it and can undo it. A save that fails or comes from an old screen is refused, and what was typed is kept. One bad entry never locks them out of the rest.
 - When something changes or a new day starts, everything worked out from it updates and any yes that relied on it is asked again. A no stands until a newer yes, and the person who needs a yes can't be the one who gives it, unless the creator says so. The product says which printed sheets and sent messages are out of date. A price already quoted or agreed stays until they change it.
-- Where a decision could be questioned later, what's finished can still be opened with its whole story, including who said yes, when, and the message or photo that proves it.
+- Where a decision could be questioned later, what's finished can still be opened with its whole story, including who said yes, when, and the message or photo that proves it. On a shared device, the last person's name is never carried to the next entry.
 - What comes from an old list, or isn't filled in yet, is marked unchecked until someone confirms it. No warning, date or total leans on it without saying so.
-- Slips are questioned as they happen, such as a missing decimal point, an unlikely date or amount or the same person under a near spelling. Ordinary ways of writing something go straight in. A typed answer is checked as strictly as a picked one. When the product reads free text, it takes only wording it fully understands, shows that beside the original and asks about the rest. Nothing is cut or guessed in silence.
+- Slips are questioned as they happen, such as a missing decimal point, an unlikely date or amount or the same person or thing under another name or spelling. Ordinary ways of writing something go straight in. A typed answer is checked as strictly as a picked one. When the product reads free text, it takes only wording it fully understands, shows that beside the original and asks about the rest. Nothing is cut or guessed in silence.
 - A press right after typing works, and a quick second one never lands on what took its place. Half-typed work is still there when they come back, shown as unfinished. It never mixes into the next entry, carries yesterday's date or replaces something saved since.
 - Write the least code that does the whole job, because twice the code takes twice as long to build and to change. Use what the platform or a well-kept library already does before writing your own. Look up its last release and its licence today, because what you remember is out of date, and avoid a licence that would make them pay or publish their own code. Draw boxes, rows and messages through a few shared pieces of code. Keep one file for each screen or job. Run the usual formatter, then break up long page templates by hand so no line passes 120 characters.
 - Settle each question once and write each file whole. Never sit waiting. Give every command a time limit and write the next part while a slow one runs. In a fresh Unix shell, start it with `exec </dev/null` so it can't wait for typing. Make each edit on its own, so one that misses doesn't hold back the rest. After a failure, rerun only what failed.
@@ -56,7 +56,7 @@ Open the product as soon as it's written and do the main job once. The moment th
 
 Start empty, do the whole job as they would and replay each trouble in their message, trying to make it happen again. Type things the way these people really would. Get interrupted, mark the wrong one, put it right a day later and change something already agreed. Look at every screen at the size of their device and check that every message on it is true. For a game, play whole rounds as a beginner and as someone good.
 
-While it works, write the tests. About 25 in all are enough for a first version. Quick ones cover each rule at its exact edge. Others press the real screens with at least two of everything, so a change that hits the wrong one shows. Between them they check these.
+While it works, write the tests. About 40 in all are enough for a first version. Quick ones cover each rule at its exact edge. Others press the real screens with at least two of everything, so a change that hits the wrong one shows. Between them they check these.
 
 - Correcting something obeys every rule that adding it does. Pressing twice counts once. Nothing can be done to what's finished, cancelled or removed.
 - Everything they entered and chose is the same after reopening and after bringing a copy back.
@@ -68,7 +68,7 @@ Each step on a screen fails after two seconds, each test closes what it opened, 
 
 Fix everything the helper found in one go, with a test for each kind of fault. If you can't start a helper, do its part yourself. Then write the README, start these two in the background and read the code as the next developer while they run.
 
-- A script you throw away breaks six copies of the code, one way each, such as a limit, a filter, a save, a message and a button. On each it runs only the tests that should notice. Add a check for each break they missed.
+- A script you throw away breaks ten copies of the code, one way each, such as a limit, a search, a total, a save, a setting, a message and a button. On each it runs only the tests that should notice. Add a check for each break they missed.
 - A clean copy follows the README word for word, because a command nobody has run often fails.
 
 After the last change, run every check once more.

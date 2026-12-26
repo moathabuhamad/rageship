@@ -35,7 +35,7 @@ While they work, write the document and its commands, with no screen. When the r
 - A button that only looks right counts as missing. Finish it or take it out.
 - Once the core and its tests work, give up to two helpers an area each, with its own files, its own checks and the facts it needs copied into its brief. Join each one as it lands and rerun everything. Then merge what's written twice and delete what nothing uses.
 
-Write a test for each check in `FIELD.md` that a script can make. Right answers in the tests come from outside, such as a published example, a standard or a file made by a program the trade trusts, never from your own output. Open what it exports with a different tool and compare values, not counts. One test makes a few hundred random changes from a printed seed, checks after each that the document is sound, then undoes them all and gets the starting file back. Slow work such as opening and exporting gets its own time limit. Break twelve copies here instead of six, spread over every part.
+Write a test for each check in `FIELD.md` that a script can make. Right answers in the tests come from outside, such as a published example, a standard or a file made by a program the trade trusts, never from your own output. Open what it exports with a different tool and compare values, not counts. One test makes a few hundred random changes from a printed seed, checks after each that the document is sound, then undoes them all and gets the starting file back. Slow work such as opening and exporting gets its own time limit. Break twenty copies here instead of ten, spread over every part.
 
 ## 4. Have someone try it as an expert would
 

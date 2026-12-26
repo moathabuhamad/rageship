@@ -65,6 +65,7 @@ SECOND_JUDGE = "TRIAL_SECOND_JUDGE"
 DESK = "/home/judge/work"
 
 service_stopped = threading.Event()
+copy_lock = threading.Lock()
 ports_lock = threading.Lock()
 next_port = 20000 + os.getpid() % 200 * 200  # so two runs at once never share ports
 
@@ -232,10 +233,20 @@ def hide_origin(text):
 
 def clean_copy(case, arm, runs):
     """Copy all the creator received, without history, agent instructions or the skill's notes."""
-    source, target = runs / case["id"] / arm / "project", runs / case["id"] / "clean" / arm
-    if target.exists():
-        return target
-    shutil.copytree(source, target, symlinks=True)
+    target = runs / case["id"] / "clean" / arm
+    with copy_lock:
+        if not target.exists():
+            # The copy gets its real name last, so nobody can be given half of it.
+            unfinished = target.with_name(f"{arm}-unfinished")
+            shutil.rmtree(unfinished, ignore_errors=True)
+            shutil.copytree(runs / case["id"] / arm / "project", unfinished, symlinks=True)
+            remove_origin(unfinished)
+            unfinished.rename(target)
+    return target
+
+
+def remove_origin(target):
+    """Take out history, agent instructions and notes, and hide the skill's name in what's left."""
     for name in (".git", ".claude", ".rageship", "CLAUDE.md", "AGENTS.md", ".agents", ".cursor"):
         path = target / name
         if path.is_dir() and not path.is_symlink():
@@ -251,7 +262,6 @@ def clean_copy(case, arm, runs):
             continue
         if re.search("rage-?ship", text, re.IGNORECASE):
             path.write_text(hide_origin(text))
-    return target
 
 
 def fill(template, values):
