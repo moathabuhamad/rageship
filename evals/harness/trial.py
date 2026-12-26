@@ -7,8 +7,8 @@
     trial.py reseat CASES RUNS
     trial.py count  CASES RUNS
 
-Every build and judge is a new session. It sees one neutral folder and can't
-reach this repository, the case file, another run or whoever started it.
+Every build and judge is a new session. It sees one neutral folder and can't open
+this repository's files, the case file, another run or whoever started it.
 """
 
 import argparse
@@ -30,6 +30,8 @@ import uuid
 HERE = pathlib.Path(__file__).resolve().parent
 REPOSITORY = HERE.parent.parent
 SKILL = REPOSITORY / "rageship"
+# Sessions can use the web, so `count` lists any whose log mentions this.
+ADDRESS = "moathabuhamad/rageship"
 ARMS = ("none", "skill")
 QUESTIONS = ("code", "creator", "expert")
 # What someone without the skill could simply add. It's a harder rival than the bare request.
@@ -62,6 +64,7 @@ SECOND_JUDGE = "TRIAL_SECOND_JUDGE"
 
 DESK = "/home/judge/work"
 
+service_stopped = threading.Event()
 ports_lock = threading.Lock()
 next_port = 20000 + os.getpid() % 200 * 200  # so two runs at once never share ports
 
@@ -116,6 +119,7 @@ def session(folder, home, prompt, system, log, limit, tools=TOOLS, extra=()):
     command += ["--no-session-persistence", "--session-id", str(uuid.uuid4()), "--tools", tools, *extra]
     if system:
         command += ["--append-system-prompt", system]
+    log.with_name("given.json").write_text(json.dumps({"message": prompt, "system": system}, indent=2))
     started = time.time()
     with open(log, "w") as output, open(f"{log}.err", "w") as errors:
         process = subprocess.Popen(
@@ -130,8 +134,11 @@ def session(folder, home, prompt, system, log, limit, tools=TOOLS, extra=()):
             ended = "time limit"
     shutil.rmtree(folder.parent / "machine", ignore_errors=True)
     result = next((row for row in reversed(read_log(log)) if row.get("type") == "result"), {})
+    if result.get("api_error"):
+        service_stopped.set()
     return {
         "ended": ended if result else f"{ended}, no reply",
+        "service_error": result.get("api_error"),
         "error": result.get("is_error", not result),
         "minutes": round((time.time() - started) / 60, 1),
         "tokens_written": sum(m.get("outputTokens", 0) for m in result.get("modelUsage", {}).values()),
@@ -161,6 +168,41 @@ def skill_hash(skill):
     for path in sorted(skill.rglob("*.md")):
         digest.update(str(path.relative_to(skill)).encode() + b"\0" + path.read_bytes() + b"\0")
     return digest.hexdigest()
+
+
+def whole_pair(case, runs):
+    """Both builds came to their own end. Neither the service nor a restart cut them off."""
+    records = [runs / case["id"] / arm / "build.json" for arm in ARMS]
+    return all(path.exists() and not json.loads(path.read_text()).get("service_error") for path in records)
+
+
+def keep_aside(place, shelf):
+    """Move a folder that can't be used onto a shelf, numbered, so nothing is lost."""
+    shelf.mkdir(parents=True, exist_ok=True)
+    kept = shelf / f"{place.name}-{len(list(shelf.glob(place.name + '-*'))) + 1}"
+    shutil.move(place, kept)
+    return kept
+
+
+def set_stopped_aside(case, runs):
+    """Keep a pair that was cut off from outside, and make room to build both again."""
+    if not (runs / case["id"]).exists() or whole_pair(case, runs):
+        return
+    kept = keep_aside(runs / case["id"], runs / "stopped")
+    print(f"{case['id']}: cut off from outside, so both builds start again. The first ones are in {kept}", flush=True)
+
+
+def unless_stopped(job, case, *details):
+    """Start nothing new once the service has refused a session, because it would be cut off too."""
+    if service_stopped.is_set():
+        return f"{case['id']}: not started, because the service stopped answering"
+    return job(case, *details)
+
+
+def build_pair(case, skill, runs):
+    """Start both builds of a case at the same moment."""
+    with futures.ThreadPoolExecutor(len(ARMS)) as pool:
+        return "\n      ".join(pool.map(lambda arm: build(case, arm, skill, runs), ARMS))
 
 
 def build(case, arm, skill, runs):
@@ -247,12 +289,18 @@ def ask(folder, prompt, log, schema, model=None):
     return session(folder, DESK, prompt, system, log, JUDGE_LIMIT, extra=extra)
 
 
+def keep_unanswered(place, pair):
+    """A session that ended without an answer is run again. Keep what the first one said, without its copies."""
+    if place.exists():
+        shutil.rmtree(place / "work", ignore_errors=True)
+        keep_aside(place, pair / "unanswered")
+
+
 def judge(case, question, seat, runs):
     place = runs / case["id"] / "judges" / f"{question}-{seat}"
     if (place / "answer.json").exists():
         return f"{case['id']} {question} {seat}: already judged"
-    # Anything left here is from a run that was cut off before it answered.
-    shutil.rmtree(place, ignore_errors=True)
+    keep_unanswered(place, runs / case["id"])
     # Both seats of a question use opposite orders. The script picks which goes first.
     first = random.Random(f"{case['id']} {question}").choice(ARMS)
     order = (first, ARMS[1 - ARMS.index(first)])
@@ -313,7 +361,7 @@ def replay(case, runs):
     place = runs / case["id"] / "replay"
     if (place / "answer.json").exists():
         return f"{case['id']}: already replayed"
-    shutil.rmtree(place, ignore_errors=True)
+    keep_unanswered(place, runs / case["id"])
     folder = place / "work"
     values = judging_folder(case, ARMS, folder, runs)
     claims = gather_claims(case, runs)
@@ -407,15 +455,31 @@ def expert_checks(cases, runs):
     return tally
 
 
+def who_took_part(cases, runs):
+    """The models behind each role, and any session whose log mentions this repository's address."""
+    roles = {}
+    for case in cases:
+        pair = runs / case["id"]
+        records = [("builders", pair / arm / "build.json") for arm in ARMS]
+        records += [("first judges", path) for path in pair.glob("judges/*-0/answer.json")]
+        records += [("second judges", path) for path in pair.glob("judges/*-1/answer.json")]
+        records += [("replays", pair / "replay/answer.json")]
+        for role, path in records:
+            if path.exists():
+                roles.setdefault(role, set()).update(json.loads(path.read_text())["models"])
+    folders = [str(runs / case["id"]) for case in cases if (runs / case["id"]).exists()]
+    search = ["grep", "-rlai", "--include=log.jsonl", ADDRESS, *folders]
+    found = subprocess.run(search, capture_output=True, text=True).stdout.split("\n") if folders else []
+    return roles, [str(pathlib.Path(path).relative_to(runs)) for path in found if path]
+
+
 def count(cases, runs):
     totals, ratios, firsts, harm_totals = {}, [], [], {arm: [] for arm in ARMS}
     for case in cases:
-        builds = {}
-        for arm in ARMS:
-            path = runs / case["id"] / arm / "build.json"
-            builds[arm] = json.loads(path.read_text()) if path.exists() else None
-        if not all(builds.values()):
+        if not whole_pair(case, runs):
+            print(f"{case['id']}: not counted, because a build is missing or was cut off")
             continue
+        builds = {arm: json.loads((runs / case["id"] / arm / "build.json").read_text()) for arm in ARMS}
         ratio = builds["skill"]["minutes"] / max(builds["none"]["minutes"], 0.1)
         ratios.append(ratio)
         line = [case["id"], *(f"{a} {builds[a]['minutes']} min {builds[a]['tokens_written'] // 1000}k" for a in ARMS), f"x{ratio:.1f}"]
@@ -451,6 +515,10 @@ def count(cases, runs):
     for arm, facts in shared_facts(cases, runs).items():
         print(arm, facts)
     print("judges chose", {r: firsts.count(r) for r in sorted(set(firsts))})
+    roles, mentions = who_took_part(cases, runs)
+    for role, models in roles.items():
+        print(role, sorted(models))
+    print("sessions that mention this repository's address:", mentions or "none")
 
 
 def main():
@@ -470,10 +538,19 @@ def main():
     runs = options.runs.resolve()
     if options.action in ("count", "reseat"):
         return {"count": count, "reseat": reseat}[options.action](cases, runs)
-    if options.action == "build":
-        arms = (options.arm,) if options.arm else ARMS
-        work = [(build, case, arm, options.skill, runs) for case in cases for arm in arms]
+    workers = options.jobs
+    if options.action == "build" and options.arm:
+        work = [(build, case, options.arm, options.skill, runs) for case in cases]
+    elif options.action == "build":
+        for case in cases:
+            set_stopped_aside(case, runs)
+        work = [(build_pair, case, options.skill, runs) for case in cases]
+        # The protocol allows two pairs at once.
+        workers = max(1, min(2, options.jobs // 2))
     else:
+        unready = [case["id"] for case in cases if not whole_pair(case, runs)]
+        if unready:
+            parser.error(f"build these again first, because a build is missing or was cut off: {', '.join(unready)}")
         for case in cases:
             for arm in ARMS:
                 clean_copy(case, arm, runs)
@@ -482,8 +559,8 @@ def main():
         work = [(judge, *job, runs) for job in order if options.question in (None, job[1])]
         if options.action == "replay":
             work = [(replay, case, runs) for case in cases]
-    with futures.ThreadPoolExecutor(options.jobs) as pool:
-        for done in futures.as_completed([pool.submit(*job) for job in work]):
+    with futures.ThreadPoolExecutor(workers) as pool:
+        for done in futures.as_completed([pool.submit(unless_stopped, *job) for job in work]):
             print(time.strftime("%H:%M"), done.result(), flush=True)
 
 

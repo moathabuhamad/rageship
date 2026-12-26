@@ -107,7 +107,7 @@ Say so. Your agent can [show you choices](rageship/references/choices.md). Suppo
 
 You can also send a [rough drawing](rageship/references/interpretation.md), a photo of the form you use now or a recording.
 
-How people get in is up to you. If you want a login page, it [works for real in the first version](rageship/references/security.md). If you don't, you can still switch between made-up people and see what each of them would see.
+How people get in is up to you. If you want a login page, it [should work for real in the first version](rageship/references/security.md). If you don't, you can still switch between made-up people and see what each of them would see.
 
 ## You decide what ships
 

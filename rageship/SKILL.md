@@ -56,7 +56,7 @@ Open the product as soon as it's written and do the main job once. The moment th
 
 Start empty, do the whole job as they would and replay each trouble in their message, trying to make it happen again. Type things the way these people really would. Get interrupted, mark the wrong one, put it right a day later and change something already agreed. Look at every screen at the size of their device and check that every message on it is true. For a game, play whole rounds as a beginner and as someone good.
 
-While it works, write the tests. Quick ones cover each rule at its exact edge. Others press the real screens with at least two of everything, so a change that hits the wrong one shows. Between them they check these.
+While it works, write the tests. About 25 in all are enough for a first version. Quick ones cover each rule at its exact edge. Others press the real screens with at least two of everything, so a change that hits the wrong one shows. Between them they check these.
 
 - Correcting something obeys every rule that adding it does. Pressing twice counts once. Nothing can be done to what's finished, cancelled or removed.
 - Everything they entered and chose is the same after reopening and after bringing a copy back.
@@ -66,13 +66,12 @@ While it works, write the tests. Quick ones cover each rule at its exact edge. O
 
 Each step on a screen fails after two seconds, each test closes what it opened, and the test files run side by side. They use a browser that's already on the computer before they download one.
 
-Fix everything the helper found in one go, with a test for each kind of fault. If you can't start a helper, do its part yourself. Then write the README and do these three things in one step.
+Fix everything the helper found in one go, with a test for each kind of fault. If you can't start a helper, do its part yourself. Then write the README, start these two in the background and read the code as the next developer while they run.
 
-- With a script you throw away, break ten copies of the code, one way each, such as a limit, a filter, a save, a message and a button. Run the tests on all of them side by side, once, and add a check for each break they missed.
-- Follow the README word for word in a clean copy, because a command nobody has run often fails.
-- Read the code as the next developer.
+- A script you throw away breaks six copies of the code, one way each, such as a limit, a filter, a save, a message and a button. On each it runs only the tests that should notice. Add a check for each break they missed.
+- A clean copy follows the README word for word, because a command nobody has run often fails.
 
-Run every check again after the last change.
+After the last change, run every check once more.
 
 ## 5. Hand it over
 
@@ -103,4 +102,4 @@ Clear away your scratch files and the sketch and keep the tests. The short READM
 | The product already exists, or they say Try, Keep, Stop or undo | [changes](references/changes.md) |
 | A second failed fix, a fault that came back, slowness or trouble for real users | [repair](references/repair.md) |
 | They're about to publish, it's already live, or it will send, charge or change their files without them pressing anything | [release](references/release.md) |
-| Work goes to a helper or a team | [handoff](references/handoff.md) |
+| Work is split between helpers or goes to a team | [handoff](references/handoff.md) |

@@ -11,7 +11,7 @@ The [protocol](protocol.md) sets the bar for claiming that RageShip helps. The a
 ```sh
 cd evals/harness
 export TRIAL_SECOND_JUDGE=<a different model>
-python3 trial.py build  practice.json /path/to/runs --jobs 4
+python3 trial.py build  practice.json /path/to/runs
 python3 trial.py judge  practice.json /path/to/runs --jobs 4
 python3 trial.py replay practice.json /path/to/runs --jobs 4
 python3 trial.py reseat practice.json /path/to/runs

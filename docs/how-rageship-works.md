@@ -50,7 +50,7 @@ A small edit is quicker. The agent makes it, checks what should stay the same an
 
 ## When you want your own AutoCAD
 
-“Create an AutoCAD clone” is five words, but the people who draft all day have hundreds of habits. They type `L` and a length without looking at the screen. They expect a dimension to follow the wall it measures. A plan checker sends a drawing back when the text prints too small.
+“Create an AutoCAD clone” is four words, but the people who draft all day have hundreds of habits. They type `L` and a length without looking at the screen. They expect a dimension to follow the wall it measures. A plan checker sends a drawing back when the text prints too small.
 
 When you ask for your own version of a program people work in all day, the agent opens the [professional playbook](../rageship/references/professional.md) and learns the trade first.
 
@@ -71,7 +71,7 @@ flowchart TD
     Second --> Hand["Hand it over with a list of what's missing"]
 ```
 
-You get one job done properly instead of a thin copy of every menu. The product has its own name, look and code. In practice builds it took two to two and a half times as long as asking without RageShip. When it's done, the reply says where it still falls short of the product you named. Only AI helpers will have tried it as an expert, so check your first real jobs against the program you use now.
+The aim is one job done properly instead of a thin copy of every menu. The product has its own name, look and code. In practice builds it took two to two and a half times as long as asking without RageShip. When it's done, the reply says where it still falls short of the product you named. Only AI helpers will have tried it as an expert, so check your first real jobs against the program you use now.
 
 ## You can describe a feeling
 

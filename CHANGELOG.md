@@ -2,7 +2,7 @@
 
 ## 0.24.0
 
-- Replace 21 playbooks and a kit of note templates with one page and nine playbooks. The whole skill drops from about 21,900 words to about 7,400. A first version usually needs only the page.
+- Replace 21 playbooks and a kit of note templates with one page and nine playbooks. The whole skill drops from about 21,900 words to about 7,500. A first version usually needs only the page.
 - Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
 - Show a sketch the creator can open within two or three minutes, with the one guess they should correct. Say when the main job works so they can try it early.
 - Have a helper who hasn't seen the product built use it on a bad day while the agent writes the tests. In practice builds it kept finding faults the builder had missed. Splitting one small product between helpers took longer and used more tokens, so the skill no longer does that.

@@ -24,16 +24,16 @@ One pushed commit records this protocol, the [prompts](harness/prompts/), the [s
 ## The builds
 
 1. For each case, make one build with the skill and one without, from the same message. Both use the same model, settings, tools, network, machine and time limit. One project has the skill installed and its message starts with `/rageship`. The other message ends with “Bring in the best practices for whatever I'm building.” Nothing else differs. Both are told the same about the creator, who can't answer while they work but reads each message as it's sent and can open any finished file. Both can start other agents.
-2. Each build is a new session in its own folder with a neutral name. It can't reach this repository, the sealed file, another build or the conversation that started it. Every session starts from the same machine, and whatever it installs or changes there is thrown away when it ends. The script keeps everything the session was given.
-3. Start both builds of a case together. Run no more than two cases at a time.
+2. Each build is a new session in its own folder with a neutral name. It can't open the files of this repository, the sealed cases, another build or the conversation that started it. It can use the web, so every log is searched for this repository's address. Every session starts from the same machine, and whatever it installs or changes there is thrown away when it ends. The script keeps the message and instructions each session was given, and its whole log.
+3. Both builds of a case start together, and no more than two cases build at a time. The script sees to both.
 4. Time runs from sending the message to receiving the final reply. Tokens written are recorded too, because they don't depend on how busy the machine is.
-5. A build that fails, stops early or reaches the 90 minute limit counts as it stands. Rerun only when the service returned an error, the machine restarted or the session was cut off from outside. Decide from the log before opening either product. Rerun both arms and list every rerun.
+5. A build that fails, stops early or reaches the 90 minute limit counts as it stands. Rerun only when the service returned an error, the machine restarted or the session was cut off from outside. Decide from the log before opening either product. The script refuses to judge or count a pair that was cut off. Rerun both arms and list every rerun.
 
 ## The judging
 
 Judges are new sessions that know nothing about this test. They see the projects as ONE and TWO. The script makes both copies the same way. It copies everything the creator received, then removes version history, agent instructions, the installed skill and its notes. It replaces the skill's name with “[removed]”. It never removes a statement about what works or doesn't.
 
-Two judges take each question for each case, in opposite order. The second uses a different model.
+Two judges take each question for each case, in opposite order. The second uses a different model. One model makes every build and takes every first seat, and one other takes every second seat. Neither changes during an attempt, and the script lists the models it found. A smaller model also shows up, because the `claude` command uses it to read web pages for both sides. The SHA-256 of the two names, as the `claude` command takes them, are `a67871918165cf320d7e0482619d3a36496467af54ac5266c6809a7ba3bd5acc` and `1d73da8fbc8973d7c3c23e04b41fdc7f72b2f5c0d67005f2988a0d0a1bb92b41`.
 
 - **[Code](harness/prompts/judge-code.md).** Installs each project from its own instructions, plants the same twelve kinds of fault in both, makes the change named in the case, sends bad input and lists the defects it reproduced. Says which one it would rather take over.
 - **[Creator](harness/prompts/judge-creator.md).** Opens each product using only its reply and does the job with its own made-up information. Closes it, reopens it, tries something that goes wrong and checks what the reply promised. Says which one serves the person better.
@@ -66,7 +66,7 @@ An attempt also fails if any of these is true.
 
 ### Ambitious products
 
-Set 3 is counted on its own, with the expert in the creator judge's place. RageShip needs 7 of 8 pairs on code and 7 of 8 with the expert. The chance by luck is 3.5% on each. Harm and Facts work as above. The time limit is three times the other build's, as the median, because learning a trade and trying the product as an expert are the point of these builds. Both times are published.
+Set 3 is counted on its own, with the expert in the creator judge's place. RageShip needs 7 of 8 pairs on code and 7 of 8 with the expert. The chance by luck is 3.5% on each. Any later attempt needs new cases and 8 of 8 on each. Harm and Facts work as above. The time limit is three times the other build's, as the median, because learning a trade and trying the product as an expert are the point of these builds. Both times are published.
 
 A miss here doesn't undo a pass on the everyday cases, and a pass here doesn't make up for a miss there. Each claim stands on its own result.
 
@@ -83,6 +83,8 @@ A miss here doesn't undo a pass on the everyday cases, and a pass here doesn't m
 
 All of these were made before the first proof build.
 
+- **26 December 2026. A review before the freeze.** Four readers compared these rules with the script. The script could start one build of a pair before the other, could judge a pair that had been cut off, and threw away what a judge said before it ended without an answer. It no longer does. These rules now also say what a second ambitious attempt needs, fix the models, and no longer claim that a session can't reach this repository on the web. Eight small changes to the skill's page for professional products and one to its main page came from the same review.
+- **26 December 2026. The script handles a pair that's cut off from outside.** On 25 December a practice run reached the account's usage limit and four pairs stopped partway. The rule for that was already here: build both again and list it. The script now keeps the cut-off pair in its own folder, builds both again next time and starts nothing new once the service refuses a session.
 - **25 December 2026. Ambitious products get their own set and their own judge.** The other cases are everyday tools. RageShip's owner also wants it to do well when someone asks for a rival to a professional product, where the agent has to know the trade and choose the right technology. An ordinary creator can't tell whether such a product is any good, so a judge who knows the work takes that seat. Its bar is above. When it was written, four expert or code verdicts on two practice products had come back, all for RageShip. Its AutoCAD clone took about twice as long as the other build.
 - **25 December 2026. Every session starts from the same machine.** Sessions had their own project folder but shared the machine's programs. In a practice pair one builder installed tools for making a phone app, and they stayed there for every later build and judge. It didn't help either side of that pair, because both were already running. Each session now works on a throwaway layer over the machine.
 - **25 December 2026. The time limit stays at twice the other build's time.** It was due to be settled once builds with the sentence had been timed. In a rehearsal on eight practice requests, RageShip's median was 1.5 times. Loosening the limit isn't needed. The product was ready to try at about the moment the other build finished, but the clock still runs until the final reply.
