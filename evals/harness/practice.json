@@ -1,0 +1,38 @@
+[
+  {
+    "id": "allotment",
+    "message": "I'm the secretary for our allotment site, 64 plots. People pay rent once a year, some split a plot, and the waiting list is a page in my notebook that I keep losing my place in. Last month I offered the same plot to two people. I just want to know who has what, who's paid and who's next. I'm not technical.",
+    "change": "People who have been warned twice about an overgrown plot shouldn't be offered a second plot until a year after the last warning.",
+    "journey": ["Record who has a plot, including two people who share one", "Record a rent payment and see who still owes", "Add someone to the waiting list", "Offer a plot that has come free to the right person", "Find out later why that person was offered it", "Correct a mistake in a name or a payment"]
+  },
+  {
+    "id": "halls",
+    "message": "I look after bookings for five village halls. Each one has its own caretaker with their own diary, and people ring whoever they know, so we get two parties in one hall and nobody at another. The caretakers aren't great with computers. Can you make something that sorts this out?",
+    "change": "Regular groups, like the Tuesday yoga class, keep their slot unless they've missed three weeks in a row.",
+    "journey": ["See which halls are free on a date", "Take a booking for a hall", "Try to book something that clashes", "Move or cancel a booking", "Show a caretaker what's coming up at their hall", "Repeat a weekly booking"]
+  },
+  {
+    "id": "stretch",
+    "message": "Every morning I do about ten minutes of stretches and I always lose count or forget one. Make me something that talks me through it while I'm on the floor and can't touch anything. I want to change the moves when I get bored.",
+    "change": "Add a harder version of a move that only comes up after I've done the easy one five days running.",
+    "journey": ["Start the routine and follow it without touching anything", "Pause because someone rang the bell, then carry on", "Change, add and reorder moves", "Come back tomorrow and find the changes still there"]
+  },
+  {
+    "id": "cakes",
+    "message": "I make wedding cakes from my kitchen. When couples come round I end up drawing on scraps of paper and then guessing a price. I'd love to build the cake with them on my tablet, with tiers and colours and flowers, and tell them what it costs. No idea what it should look like, I'll know when I see it.",
+    "change": "Sugar flowers take me an evening each, so if the wedding is less than three weeks away I can only do six.",
+    "journey": ["Build a three-tier cake with colours and flowers", "See the price change as the cake changes", "Change what I charge for something", "Save the design under the couple's names", "Open it again weeks later and change it", "Give the couple something to take away"]
+  },
+  {
+    "id": "kennel",
+    "message": "I run boarding kennels with 18 kennels, some big, some small, and dogs from the same home can share. It's all on a wall calendar. I overbooked in August and had to turn away a family on the doorstep. I also need to know who has their jabs, what they eat and who's owed a refund when they pick up early. Not technical, sorry.",
+    "change": "In school holidays there's a minimum stay of four nights, unless the dog has stayed with us before.",
+    "journey": ["Book a dog in for some nights", "Book two dogs from one home into one kennel", "Find out whether there's room in a busy week", "See what each dog needs today", "Check a dog out two days early and settle up", "Change the dates of a booking that has started"]
+  },
+  {
+    "id": "foodbank",
+    "message": "I coordinate a food bank run by volunteers. Food goes out of date before we notice, and some families get missed while others come twice in a week. I need something my volunteers can use without training. I'm not technical at all.",
+    "change": "Large families may come twice in a week, but only if they missed the week before.",
+    "journey": ["Add food that has arrived with its date", "See what goes out of date soon", "Record a family's visit", "Notice that a family has already been this week and decide what to do", "Find families who haven't been for a while", "Correct something entered wrongly"]
+  }
+]

@@ -2,195 +2,187 @@
 
 “I want to make a little cartoon. I can't draw the ball in the right place unless I can see where it was.”
 
-That’s enough to start. Your agent can make a private version where you draw the ball, turn the page and see a faint copy as you draw the next frame. Play the bounce. Is the old drawing too dark? Does the ball hang in the air too long?
+That's enough to start. Your agent can make a version where you draw the ball, turn the page and see a faint copy as you draw the next frame. Play the bounce. Is the old drawing too dark? Does the ball hang in the air too long?
 
-Animators call that faint view *onion skinning*. Once you know the name, you can ask for lighter onion skinning. “Make the old drawing fainter” still works. Your agent can keep both phrases together so the next session knows which view you mean.
+Animators call that faint view *onion skinning*. You don't need the word. “Make the old drawing fainter” works too.
 
-RageShip helps your coding agent choose what to build first and keep going through the rest of your request. You can decide how it should feel while the agent handles the engineering.
+RageShip is one page of instructions for your coding agent, plus nine short playbooks it opens only when they fit.
 
 [Install](../README.md#install) · [Technical reference](technical-reference.md) · [Read the skill](../rageship/SKILL.md)
 
 ## Who decides what
 
-| The creator directs | RageShip handles |
+| You decide | The agent handles |
 | --- | --- |
-| Who the product serves and what should change | Studying the field, identifying common exceptions and turning the idea into a working flow |
-| Taste, business rules and what must stay the same | Design options, architecture, specialist assignments and integration |
-| What to try, keep, combine or undo | Private previews, recoverable versions and checks for unintended changes |
-| Spending, access, audience and the decision to launch | Preparing the release, guiding personal account steps and checking what went live |
+| What the product has, a login page included | Learning how your trade does the job and which odd cases are normal |
+| How it looks and feels, your rules and what must stay the same | Choosing the technology, building it and testing it |
+| What to try, keep, undo or stop | Private copies to try and a way back to the version you had |
+| Spending, publishing, messaging people, tracking visitors, who gets in and deleting anything of yours | Preparing each step, then waiting for your yes |
 
-Do you set a print aside while someone checks out? That's your call. If you do, the agent needs a way to put the print back on sale when someone abandons checkout. If you've already settled the policy, the agent can get on with it.
+Do you set a print aside while someone checks out? That's your call. If you haven't said, the agent takes the usual choice in your field and tells you at the end.
 
 ## How a project takes shape
 
 ```mermaid
 flowchart TD
-    Idea["Describe an idea or a change"] --> Lead["Find the experience and what must stay"]
-    Lead -->|Unfamiliar or consequential| Learn["Check real practice and exceptions"]
-    Learn -->|Revise the interpretation| Lead
-    Lead -->|Ready| Build["Build the part that answers the biggest question"]
-    Lead -->|Clear small edit| Edit["Make the change"]
-    Edit --> Check["Check what changed and what should stay"]
-    Build --> Check
-    Check -->|New evidence| Lead
-    Check --> Preview["Try a private version and judge the feel"]
-    Preview -->|Feedback| Lead
-    Preview -->|More requested work| Build
-    Preview -->|Keep| Saved["Save a recoverable version"]
-    Preview -->|Request a launch| Ready["Check readiness and explain the impact"]
-    Saved -->|Request a launch| Ready
-    Ready -->|Owner approves version, destination and audience| Live["Publish and check the live result"]
+    Ask["You describe an idea"] --> Sketch["Sketch it. You can open it in two or three minutes"]
+    Sketch --> Know["Know the job"]
+    Know --> Build["Build it"]
+    Build --> Works["The main job works. You can try it"]
+    Works --> Fresh["Someone fresh uses it on a bad day"]
+    Works --> Tests["The agent writes the tests"]
+    Fresh --> Fix["Fix what they found"]
+    Tests --> Fix
+    Fix --> Hand["Hand it over"]
+    Hand -->|Try| Copy["Play with a private copy"]
+    Hand -->|Keep| Saved["Save this exact version"]
+    Hand -->|Publish| Live["Ask for your yes, then check it live"]
+    Hand -->|A change| Know
 ```
 
-If the question is how the bounce feels, you need to watch it move. A mock-up of a toolbar won't help much. If the question is whether you can safely finish tomorrow, the agent needs to try saving, closing and reopening a drawing. It should protect your work before you entrust it with anything you want to keep.
+- **Sketch it.** Something new with more than one screen starts with one page, the screen you'll use most, on made-up entries. Its main button works and nothing is saved. The agent tells you its biggest guess, so you can correct it while the real product is being built.
+- **Know the job.** The agent looks for the checklist people in your job use. It works out what you repeat by hand and who is let down when something slips.
+- **Build it.** The first version should solve the trouble that made you ask and feel like the way you do it now, with less to fill in.
+- **Use it on a bad day.** Once the main job works, you can try it. Meanwhile a helper, usually a second AI agent that hasn't seen it built, does the whole job as you would. It gets interrupted, marks the wrong one and puts it right a day later. In a game, it plays whole rounds. The agent writes the tests, then fixes what the helper found.
+- **Hand it over.** A short reply names the one thing to open, what to do next, what the product can't do and what wasn't checked. It lists the riskiest guesses and asks one question.
 
-A quick experiment might be worth throwing away. The agent should tell you when that's the case, what it learned and which parts still need to be built. You don't need to say “keep going” after each preview.
+A small edit is quicker. The agent makes it, checks what should stay the same and shows you.
 
-The [entry point](../rageship/SKILL.md) also handles questions, reviews and existing previews without changing files. The creator can ask to compare versions, blend two ideas, undo a change or stop. [Creator control](../rageship/references/creator.md) keeps those choices separate from release approval.
+## When you want your own AutoCAD
+
+“Create an AutoCAD clone” is four words, but the people who draft all day have hundreds of habits. They type `L` and a length without looking at the screen. They expect a dimension to follow the wall it measures. A plan checker sends a drawing back when the text prints too small.
+
+When you ask for your own version of a program people work in all day, the agent opens the [professional playbook](../rageship/references/professional.md) and learns the trade first.
+
+```mermaid
+flowchart TD
+    Ask["You name the product"] --> Sketch["Sketch the main screen"]
+    Ask --> Work["Helper 1 learns the work and who rejects it"]
+    Ask --> Rivals["Helper 2 studies open rivals"]
+    Ask --> Tech["Helper 3 tests the technology on the hardest part"]
+    Work --> Notes["FIELD.md holds about 20 checks and each technology choice"]
+    Rivals --> Notes
+    Tech --> Notes
+    Notes --> Job["One whole job, from an empty file to the finished page"]
+    Job --> Expert["A fresh helper switches from the product you named"]
+    Job --> Tests["Tests compare results with outside tools"]
+    Expert --> Second["Fix, then someone else hunts for lost or wrong work"]
+    Tests --> Second
+    Second --> Hand["Hand it over with a list of what's missing"]
+```
+
+The aim is one job done properly instead of a thin copy of every menu. The product has its own name, look and code. In practice builds it took two to two and a half times as long as asking without RageShip. When it's done, the reply says where it still falls short of the product you named. Only AI helpers will have tried it as an expert, so check your first real jobs against the program you use now.
 
 ## You can describe a feeling
 
-> **You** — Make walking around feel more like a movie.
+> **You:** Make walking around feel more like a movie.
 >
-> **RageShip** — I'll try warmer sunlight on the same walk first. I'll leave the controls and camera alone so you can see what the light changes.
+> **RageShip:** I tried warmer sunlight on the same walk first. The controls and camera are as they were, so you can see what the light changes.
 >
-> **You** — I love the light. The way the camera swings makes me sick. Keep the controls snappy.
+> **You:** I love the light. The way the camera swings makes me sick. Keep the controls snappy.
 >
-> **RageShip** — I'll keep that light and steady the camera while you walk. Try the same stairs again and see how the turn feels.
+> **RageShip:** I kept that light and steadied the camera while you walk. Try the same stairs again.
 
-The agent's [first guess](../rageship/references/interpretation.md) was lighting. Movement and sound might matter too. Trying one change on the same walk makes it easier to tell what you liked.
+The agent's [first reading](../rageship/references/interpretation.md) was lighting. Changing one thing makes it easier to tell what you liked. A dislike covers the thing and the place you named, so the trailer can still have sweeping camera moves. Only you can say whether the walk feels right.
 
-That tells the agent you like this light and want the view steady on foot. It still has to find out which other details make a scene feel cinematic to you. The trailer can still have sweeping camera moves. The agent can measure how quickly the controls respond, but only you can say whether the walk feels right.
+### When you can't picture it yet
+
+> **You:** Our branches email me when they need to buy something. I honestly don't know what I want it to look like.
+>
+> **RageShip:** Here's the same list of requests in three layouts. I'd pick the first. Below them are two ideas that aren't built yet. Someone could answer for a manager who's away, and each branch could see what it has spent this month. Which layout feels right?
+
+The agent uses the same real screen and entries in each layout, so you're [comparing the design](../rageship/references/choices.md) and nothing else. It marks the one it recommends. “None” is a fine answer. Picking a look doesn't settle a rule or approve a feature.
 
 ### Where will you play it?
 
-Imagine starting that game from an empty folder. “I want to walk through an island at sunset and see the shadows move in the wind.” Before the agent starts building, it needs to know how you picture playing it.
+Say you want to walk through an island at sunset and see the shadows move in the wind.
 
-> **You** — On the computer by my TV. I want to pick up my controller and play even when the internet’s out.
+> **You:** On the computer by my TV. I want to pick up my controller and play even when the internet's out.
 >
-> **RageShip** — I’ll try one path through the trees. I’ll check that you can start offline, get through the menus with just the controller and turn without the view wobbling. You can tell me if the sunset feels real.
+> **RageShip:** It's one path through the trees, and it runs on that computer with the internet off. I tried every menu with simulated controller presses, so try them once with yours. Does the sunset feel real?
 
-That changes [how the agent chooses tools](technical-reference.md#how-technology-gets-chosen). It can start with one trail in the game project. You can judge the light there. To check the rest, someone needs to take the computer by your TV offline, start the game and walk the trail with your controller.
+You name the place and the agent picks the tools. “I want my friends to join me in Roblox” tells it where the game has to run. “I like the blocky look of Roblox” tells it about your taste.
 
-“I want my friends to join me in Roblox” tells the agent where the game has to run. “I like the blocky look of Roblox” tells it something about your taste. And if you ask for a project you can edit in Unreal Engine, you should get that project. If the agent can't run the editor, it should say which checks still need the editor.
+Two copies on two devices don't share anything. If you want the same work on both, the agent [picks a way to share it](../rageship/references/sharing.md) and tells you what it costs and who could see it.
 
 ## When a fix keeps missing
 
-> **You** — You've changed the pen twice. My cartoon still freezes when I add a page. Leave the pen alone.
+> **You:** You've changed the pen twice. My cartoon still freezes when I add a page. Leave the pen alone.
 >
-> **RageShip** — I tried adding a blank page without drawing. It still paused. The app was redrawing every little picture along the bottom. I'll keep the pen as it is and try updating just the new picture.
+> **RageShip:** I added a blank page without drawing, and it still paused. The app was redrawing every little picture along the bottom. I'll leave the pen and update just the new picture.
 
-Both fixes assumed the pen was slow. Following the [repair procedure](../rageship/references/repair.md), the agent tests that idea on a separate copy. It can add a page to a long cartoon, check the old drawings and reopen the saved result without risking your edits or the last working version.
-
-> **You** — It feels quick now. How will we know if it slows down again?
->
-> **RageShip** — I’ll save a sample book with as many drawings as yours. I’ll time how long a new page takes to appear and finish saving. When we change the editor, I can repeat that check on the same laptop and compare it with today’s version.
+Both fixes assumed the pen was slow. After a second miss, the [repair playbook](../rageship/references/repair.md) tells the agent to stop editing. It makes the fault happen on the version you saw, then writes down what both fixes took for granted and tries to prove that wrong. For something slow, it tells you the difference in seconds, or says it didn't help.
 
 ### When a bug comes back
 
-> **You** — I drew a star on the copy, and now the first picture has a star too.
+> **You:** I drew a star on the copy, and now the first picture has a star too.
 
-Suppose the two frames share one list of marks. Removing the extra star would leave the next drawing at risk. The agent can give each copy its own marks, then try copying, drawing, deleting and undoing in different orders. The simplest check is just two actions. Copy a blank frame and draw one dot. Only the copy should have a dot.
-
-The agent can [file that check](technical-reference.md#finding-a-feature-again) under your words, “the picture I copied.” If you change how copying works a month later, the next session can find the test and run it again.
+Suppose the two frames share one list of marks. Erasing the extra star would leave the next drawing at risk. The agent should give each copy its own marks and leave a check behind. Copy a blank frame and draw one dot. Only the copy should have it. That check has to fail on the broken version and pass on the fixed one.
 
 ## When the conversation changes direction
 
-These examples show how a correction can change what the agent does next.
+| What you say | What the agent does |
+| --- | --- |
+| “So they send the quote from the van… actually, just draft it there. Send it back at the office.” | Follows the newest clear correction. |
+| “The dashboard is overwhelming.” | Asks itself whether there's too much on it or no clear next step, then shows you one thing changed. |
+| “Swarm it.” | Uses up to three [helpers](../rageship/references/handoff.md) on pieces that stand on their own and asks before using more. |
+| “You're fired.” | Stops, saves, leaves notes to resume from and deletes nothing. |
 
-| What you say | What the agent considers | What you hear |
-| --- | --- | --- |
-| “So they send the quote from the van… actually, just draft it there. Send it back at the office. Leave my contacts alone.” | Separate the submitted instructions from discarded ideas. Resolve a contradiction only if it changes the work. | “You want staff to draft a quote on site and send it later. I'll keep the customer list as it is.” |
-| “People get lost in the dashboard.” | Find the first task customers struggle with. Compare the same account and data before moving controls. | “I'll make overdue jobs easier to spot and keep your saved filters.” |
-| “Checkout feels sketchy.” | Check the point where totals change, who handles payment and what customers see after a retry. | “I'll show the final cost before people pay and check that trying again can't charge them twice.” |
-| “The van and the office both book jobs, even when the van loses signal.” | Distinguish saving a request from guaranteeing a time. Test what happens when two people claim the same slot. | “The office could fill the same slot. I’d pencil in the van’s bookings until it reconnects. Do they need to promise a time on the spot?” |
-| “Move that label a little to the left.” | Check alignment, clipping and nearby controls in the current preview. | “It's lined up with the field now. Try the narrow view too.” |
+Strong words show that something matters. They don't approve spending, deleting or publishing.
 
 ## What “finish it tomorrow” means
 
-Suppose you add a few drawings to your cartoon tonight. Tomorrow you open the book and there they are. Then you find an older copy still open in another window. What happens if you hit Save there?
+You add a few drawings to your cartoon tonight. Tomorrow you open the book and there they are. Then you find an older copy open in another window. What happens if you hit Save there?
 
-RageShip asks the agent to [try the ways that promise can break](technical-reference.md#from-a-promise-to-a-failure-test). It should close and reopen the product, edit from two windows, and check what survives a failed save. If recovery depends on a backup, it should show you how to get your work back.
+That save should be refused. What you drew in the old window is kept, and you see what's there now. Half-finished work should still be there when you come back, and one bad page shouldn't lock you out of the rest.
 
-## From field knowledge to working software
+You can also save a copy elsewhere and bring it back. The agent tests that and tells you what would lose your work.
 
-Before choosing tools or dividing up the work, the agent [learns how you do the job](../rageship/references/discovery.md). It starts with your account and checks important details against primary sources when it can. When a finding changes the advice, the product or a test, the agent records where it came from. That lets you tell a published requirement from your own policy or a guess that still needs checking.
+## What people in your trade already know
+
+A theatre director moves a rehearsal. The product should have the new message ready for her to send and say which printed schedules are out of date. She may never think to mention those. The agent should cover them anyway, because they're normal in the job.
 
 ### Check the rule and the software separately
 
-A photographer prints an edition of 25. Her shop passes a test that sells all 25 copies, but she's promised numbers 1 and 2 to her gallery. Only 23 are for sale online.
+A photographer prints an edition of 25. Her shop passes a test that sells all 25 copies, but she's promised numbers 1 and 2 to her gallery. Only 23 are for sale online. The software works and the rule is wrong.
 
-The photographer's agreement with the gallery gives us a rule we can test. Call it D1. Start with 22 sold and let two buyers race for the last copy. Exactly one should succeed. Reload the page and check for 23 sales and a closed edition. The photographer can compare the preview with her last release.
+Only she can settle the rule. The agent keeps it in one place and tests it there. Start with 22 sold and let two buyers race for the last copy. One should get it. Reload the page and look for 23 sales and a closed edition.
 
-The agent puts D1 in the test name or links the rule to an existing check. At release, it accounts for each active rule on the actual build. A skipped check stays unchecked. If she changes the policy, the agent updates the rule and reruns the affected checks. [Follow D1 through the project files and test](technical-reference.md#worked-example-from-the-print-shop).
-
-If the creator is unsure, the agent needs evidence before it treats a guess as a rule. An existing procedure, a practitioner's example or an applicable standard may settle the question. A second agent can challenge the reasoning, but professional judgment still has to come from someone qualified to give it.
-
-| New information | Product lead's response | What the team checks |
-| --- | --- | --- |
-| "Two of every edition go to my gallery." | Offer 23 of the 25 for sale online. | The 23rd buyer can pay. The 24th sees a sold-out edition. |
-| "People abandon checkout all the time." | Revisit what counts as sold. Check the payment provider's guidance and ask how long to hold a print. | An interrupted payment, an expired hold and a repeated payment notification. |
-| "I also sell at fairs." | Find out who records a sale made in person and whether it draws on the same edition. | Staff access, and one shared limit across online and in-person sales. |
-| "Make the buy button a warmer color." | Apply the edit to the current preview. | Appearance, contrast and unchanged checkout behavior. |
-
-Once the photographer decides to hold prints at checkout, the agent needs to check how the payment service handles abandoned orders. The shop page, the payment service and the tests must agree on when a print is on hold, sold or available again.
-
-### A practice drawn from an industry standard
-
-A museum asks for "a way to find our objects." If the team follows [Collections Trust's Spectrum 5.1 guidance on location and movement control](https://collectionstrust.org.uk/wp-content/uploads/2017/09/5-1-EN-03-Location-and-movement-control-print.pdf#page=2), it needs the history of each object's moves as well as its current location.
-
-- **Product conversation.** "When an object goes to the photography room for the afternoon, who records the move?" This uncovers the museum's actual policy.
-- **Project rule D1.** Give each location a stable identifier and retain the date of each recorded move. Cite the applicable standard, check date and local policy. Treat the choice of interface as a design decision.
-- **Specialist work.** A collections workflow specialist checks terminology and exceptions. The data specialist preserves history. The designer makes recording a move simple at the point of handoff.
-- **Integrated check.** Move a sample object from its shelf to photography and back. Search for it again. The shelf should be current and both dated moves should still be visible.
-
-### Did it help?
-
-Suppose a theatre director wants fewer messages about rehearsal changes. Try moving a scene with two actors who also appear in other scenes. Can the director find everyone affected without checking three group chats? Can the actors tell where to go? Compare it with the last time a rehearsal moved.
-
-If everyone still needs a follow-up message, the schedule may be correct and the problem still there. Try a clearer change notice first. Once the same routine works reliably and often enough to justify the effort, the agent can help automate it. Drafting a notice lets the director check it before anyone receives it. Sending messages needs permission.
-
-## No assumed stack
-
-A racing game and a print shop have different reasons to care about timing. The game has to respond the moment a player steers. The shop has to settle two orders for the same print. Those differences shape which tools the agent chooses and where the software runs.
-
-Before writing its own solution, the agent checks what your project and established tools already handle well. For instance, can the shop's existing software reserve the last copy safely when two orders arrive together? If it can, the agent can use that and test it. If it can't, the agent needs to explain the gap before you take orders.
-
-Every project gets attention to security, performance, architecture, code quality and verification. The depth depends on the risks. For instance, the security review identifies threats specific to the chosen technology, records a defense and a test for each, and checks the candidate against that list.
-
-Some requirements hold across projects. Users shouldn't be able to grant themselves access. Two sellers need one reliable stock count. Saved work needs a way to recover it. The [technical reference](technical-reference.md#how-technology-gets-chosen) lists the checks.
-
-## What agents share
-
-A quick experiment can stay in the conversation. When work needs to carry over, the agent keeps important decisions in your existing notes or in `.rageship/`. It uses only the parts of this layout the project needs and keeps private details out.
-
-| Folder in `.rageship/` | Holds |
+| Then she says | What the agent tries |
 | --- | --- |
-| [`CONTEXT.md`](../rageship/assets/workspace/CONTEXT.md) | The route: what the product is and which folder to open for which job. |
-| [`product/`](../rageship/assets/workspace/product/domain.md) | The brief, and how the work is really done as rules with IDs. |
-| [`scenarios/`](../rageship/assets/workspace/scenarios/CONTEXT.md) | What a real person does with the product from start to finish. Written first and kept away from whoever builds, so the result is judged from outside. |
-| [`aspects/`](../rageship/assets/workspace/aspects/CONTEXT.md) | A map of what the product must get right, and separate guides for specialist work and consequential risks. |
-| [`decisions/`](../rageship/assets/workspace/decisions/000-template.md) | Technology and delivery choices, with the candidates that were compared. |
-| [`work/`](../rageship/assets/workspace/work/_unit/CONTEXT.md) | Assignments for other agents, with a contract going in and a report coming out. |
-| [`state/`](../rageship/assets/workspace/state/checks.md) | How to resume, and the result of every check on the current candidate. |
+| “I also sell at fairs, out of the same 23.” | Sell the last print at the fair while someone buys it online. |
+| “People abandon checkout all the time.” | Stop halfway through paying and see when the print goes back on sale. |
 
-Each aspect and work folder says what to read, what to do and where to report back. For example, a worker assigned to `work/004-checkout-hold/` can find the photographer's policy, the relevant payment guidance and the checks for expired holds. A reviewer can trace that work back to the same decision. A developer taking over later can follow the same links.
+If she changes the 23 later, the agent asks [from which day](../rageship/references/changes.md) the new number counts and what happens to prints already sold. Until she answers, it leaves the past alone.
 
-You can try the running product yourself. For shared products or work where a mistake could be costly, the agent writes scenarios before building and reports how many worked. If it built and tested the product alone, it tells you. A small project may need only a few sections of notes. A simple tweak needs no new paperwork. See [the workspace rules](../rageship/references/workspace.md) and [full folder layout](technical-reference.md#records-written-in-the-creators-project).
+### When two wishes collide
 
-The [coordinator](../rageship/references/aspects.md) works out which expertise is missing even when it works alone. It uses the [assignment guidance](../rageship/references/delegation.md) when handing work to another agent. If a specialist finds evidence that contradicts a rule, the coordinator resolves the conflict, updates the rule at its source and reopens the work that depends on it. The same records support [review](../rageship/references/experts/security.md) and [handoff](../rageship/references/handoff.md).
+> **You:** It has to work when the van has no signal. And everyone should see bookings the second they're made.
+>
+> **RageShip:** In the van it can do one of those. I built it so the crew can pencil a booking in. It shows as waiting until they're back online. The other way is to book only with a signal, and every booking is final. Which would your customers mind less?
 
-## From an empty folder to a live product
+The agent looks for a design that does both. When there isn't one, it shows you the difference on a real case and builds the one it recommends.
 
-- **Start locally.** [Check what the environment supports](../rageship/references/foundations.md) and set up version history, builds and tests that fit the product. RageShip ships only Markdown and names no technology. The agent [researches current practice for each aspect](../rageship/references/practice.md), chooses the technology from the product's constraints and records why. A private trial can use sample data before the creator has a hosting account.
-- **Check the experience.** Try the complete task, including failures and retries. Check access, data handling and [performance](../rageship/references/experts/performance.md) where they apply.
-- **Launch deliberately.** Apply the [release criteria](../rageship/references/release.md) for the actual risk. Explain any unresolved limits, guide the creator through personal sign-in or billing steps and obtain specific approval. Follow the [deployment guide](../rageship/references/experts/operations.md) to check the live version, audience and recovery path.
-- **Pick up where work stopped.** Use the project's resume pointer to find current decisions, verify assumptions against the actual files and refresh changed tool access. On deployed products, [check operational health](../rageship/references/experts/operations.md), advisories, alerts and backups as they come due.
+## When you want a login
+
+If you ask for a login page, the first version should have [one that works](../rageship/references/security.md). How people sign in and who sees what is up to you.
+
+Passwords go through a service or library that somebody maintains. You're told what it costs, and you get made-up accounts to try. If something isn't safe the way you asked, the agent says why in a sentence and builds a safer way to get it.
+
+## Going back and going live
+
+Ask to undo something and only that change goes. The entries you've made since should stay. If anything would be lost, the agent says so first.
+
+Publishing waits for your yes to the version you tried.
+
+> **RageShip:** Publish the Saturday page you just tried to your workshop site? Anyone with the link will be able to book.
+
+You sign in, accept the terms and pay. The agent never asks for a password in the chat. Once the page is live, it [opens it](../rageship/references/release.md) the way a customer would and does the main job.
+
+The project keeps its tests, a short README and about a page of notes in `.rageship/CONTEXT.md`. The next session can start there, and so can a developer who takes over.
 
 ## What the host provides
 
-Your coding environment controls tool access, delegation, spending limits, isolation, credentials and deployments. An agent working alone covers each job in turn and reports its own review as a self-check. If it can't verify an assumption, it flags the gap and keeps any live operation that depends on it switched off.
+RageShip is only written instructions. The app you run your agent in decides which tools it can use and what that costs you. When the agent can't reach a real service, it uses a stand-in and says so.
 
-Release checks cover the moment of launch. Ongoing monitoring, alerts and scheduled backups depend on services configured for the project. Installing RageShip starts no background service.
-
-The creator should be able to tell what works, what is simulated, what remains unchecked and which decision is theirs. The [design sources](sources.md) explain the thinking behind the skill.
+The [design sources](sources.md) explain where the thinking came from.

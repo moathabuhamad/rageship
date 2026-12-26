@@ -1,12 +1,22 @@
-# Repair a recurring or consequential problem
+# When fixes aren't working or people are being hurt
 
-1. Reproduce the mismatch on the version the creator saw using safe data. Identify what they still like. Count prior attempts from their feedback and the aspect's `findings.md`, including earlier sessions.
-2. After two failed fixes, pause edits. Work from an isolated copy of the last kept or known working version. Preserve user changes and failed attempts separately. Never reset a shared tree or live service.
-3. If the failed fixes shared an assumption, run the smallest check that could disprove it before another patch. Record the assumption and observation in the finding. If the goal was misread, revisit the interpretation and affected work. Retry only with a distinct explanation supported by evidence.
-4. Capture the failure through the affected entry point. Trace the first mismatch to the decision or write that allowed it. Search for equivalent paths, including other callers and alternate inputs. Fix the shared cause and affected uses within scope. Record unrelated exposure for follow-up.
-5. Prefer a design that removes the invalid operation. If a bypass remains, use the narrowest reliable project check for it. Keep a regression test for the original behavior. For example, give a camera only the values it needs to draw. Replay identical steering through each view and compare the car's handling with the accepted lap.
-6. Show that the same check fails for the original reason on an isolated broken copy and passes on the corrected candidate. Rerun the whole path and what must stay unchanged. Keep the safeguard, its location and check in the finding. Link observed results in `state/checks.md`. When only manual replay is practical, explain why and give repeatable steps. If evidence is missing, mark the gap unchecked and keep the working version available.
+## Real users are affected
 
-## When it broke for real users
+Protect them first. Tell the creator what people experience, what still works and the safest next step. With their yes, pause the part doing harm or go back to the last good version. Save the current entries first and handle them apart from the product.
 
-Follow the operations playbook to protect people first. Afterwards record the incident as a work unit with an [incident report](../assets/workspace/work/_unit/output/incident.md): what people experienced, the timeline, the cause and why earlier checks missed it. Turn each lesson into something that persists: a check, a runbook row, a practice in a guide or a row in `state/risks.md`.
+If people's information may have got out, tell the creator at once and privately. Close the way in, have any exposed key replaced and keep the record of what happened. Say they may have a legal duty to tell people quickly, and offer to draft the message.
+
+## A second fix failed, or the fault came back
+
+Stop editing. Count attempts from the notes and their messages, earlier sessions included.
+
+1. Make the fault happen on the exact version they saw, with their own steps. Work in a separate folder. Never reset a shared folder or a live service.
+2. Write down what both fixes took for granted, and run the smallest try that could prove it wrong. One possibility is that you misread the goal, so ask what they expected to see.
+3. Fix the place that first allowed the wrong result, then look for other ways into the same fault.
+4. Leave one check that you saw fail on the broken copy and pass on the fix. If an existing check walked through the fault and passed, correct that check too.
+
+## It's slow
+
+Get the exact moment that feels slow, on their device or one like it, with as many entries as they'll have in a couple of years. Time it before touching anything, find which part takes the time and fix only that. Then do the ordinary job to see that results and saving are unchanged. Tell them the difference in seconds they'd notice, or say it didn't help.
+
+Afterwards, note what people experienced, the cause and what now catches it.

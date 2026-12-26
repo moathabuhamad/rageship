@@ -1,5 +1,49 @@
 # Changelog
 
+## 0.24.0
+
+- Replace 21 playbooks and a kit of note templates with one page and nine playbooks. The whole skill drops from about 21,900 words to about 7,500. A first version usually needs only the page.
+- Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
+- Show a sketch the creator can open within two or three minutes, with the one guess they should correct. Say when the main job works so they can try it early.
+- Have a helper who hasn't seen the product built use it on a bad day while the agent writes the tests. In practice builds it kept finding faults the builder had missed. Splitting one small product between helpers took longer and used more tokens, so the skill no longer does that.
+- When someone wants their own version of a professional program, such as “Create an AutoCAD clone”, learn the trade first. Three helpers find out how the work is done, what open rivals get right and which technology holds up on the hardest part. Then build one whole job, compare its files with outside tools and have a fresh helper try it as someone switching from the named product.
+- Stop each trouble the creator named instead of only showing it, and keep any worry they named in mind on every screen.
+- Cut presses and typing in the busiest job. Check single items only where a mistake can't be taken back.
+- Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and show everything still owed in one place.
+- Leave every product decision to the creator. If they want a login page, it's in the first version and works for real. Health, children's and money records are theirs to keep. Only a part that takes card numbers itself or could injure someone is held back until someone qualified has checked it.
+- Run on the devices people named from the first day, with their own information. Earlier versions kept that for launch.
+- Follow a change through. What was worked out from it updates, and a yes that relied on it is asked again. An agreed price stays.
+- Question slips as they happen, check a typed answer as strictly as a picked one and never cut or guess in silence. Mark what came from an old list as unchecked until someone confirms it.
+- Write the least code that does the whole job, in small files that a formatter keeps readable. Tests press the real screens.
+- Make the product readable and usable for everyone who needs it.
+- Keep a copy before any change to an existing product. A question or a look changes nothing.
+- Leave a README and one short notes file. Projects that already have more records under `.rageship/` keep using them.
+- Compare RageShip with a [one-sentence request for best practices](evals/protocol.md) instead of a bare request, with the bar set in advance. Correct the published 0.23.0 comparison.
+
+## 0.23.0
+
+- Sweep each part of a product for conditions nobody mentions, such as an exact limit, two people at once or an edit after approval. Settle each one, assume it with a reason or leave it out on purpose. A small toy gets a few checks.
+- Before changing an existing product, run its checks, trace what the change could reach and confirm a way back. Repeat the same checks afterwards.
+- When two wishes can't both be true, show the conflict on one example and let the creator choose.
+- Let the creator click through a screen's empty, failed and finished states where they matter. Compare the finished build with what they accepted.
+- Ask once whether to remember a correction about how the creator likes to work. Taste stays with the product.
+- During the conversation, previews let the creator switch between sample people. Real sign-in and account management come at launch, and the switch must be gone before then.
+- Keep a one-page overview of how the product is built, for the next developer or agent. Set up a formatter and linter when a project of several files has none.
+- Review the code before offering a version of several files. Start from a clean copy, read it as the next developer, rehearse a likely change, plant faults and send bad input. Use a reviewer who didn't write it when helpers are available and other people will rely on the product.
+- Save only what a person changed, so an edit from an old screen can't undo someone else's. Mark saved data with its format version.
+- Add three-round trials, builds in two more industries and [code reviews with names hidden](evals/results/0.23.0.md), including where RageShip did worse and what the test got wrong.
+- Write down the project's code conventions once, so every agent follows the same ones.
+
+## 0.22.0
+
+- Show choices when the creator doesn't know what they want. A choice board puts looks, features they may not have thought of and undecided business rules side by side, each with an everyday example. Suggested features stay unbuilt until picked.
+- Think like a solution architect before the software architect starts. For anything a team, customers or another business relies on, work out who takes part, what it joins or replaces and what happens when someone leaves, disagrees or is away. The questions name no industry or technology.
+- Require a record of who did what wherever a decision could be questioned later.
+- Raise assumed business decisions with the creator. An open question that lives only in the notes hasn't been asked.
+- Accept sketches, photos, screenshots and recordings. Give “swarm it”, “zerg it”, “mega cook” and “fire yourself” safe meanings.
+- Limit parallel work. Start with three workers, expand after a clean batch and ask before a larger or paid run.
+- Bring back [behavioral trials](evals/README.md) outside the installed skill, with several rounds of feedback in each case. Only first rounds have run so far.
+
 ## 0.21.0
 
 - Start with a working part of the idea that the creator can judge. Show it as soon as it’s safe to try, then continue through the full request.

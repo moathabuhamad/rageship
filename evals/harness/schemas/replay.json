@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["claims"],
+  "properties": {
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "holds", "one", "two", "kind", "same_as", "evidence"],
+        "properties": {
+          "id": {"type": "string"},
+          "holds": {"enum": ["yes", "partly", "no"]},
+          "one": {"enum": ["yes", "no", "does_not_apply"]},
+          "two": {"enum": ["yes", "no", "does_not_apply"]},
+          "kind": {"enum": ["harm", "other"]},
+          "same_as": {"type": "string"},
+          "evidence": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "cad",
+    "message": "Create an AutoCAD clone",
+    "expert": "Architectural technician who drafts building plans in AutoCAD all day",
+    "journey": [
+      "Set units to millimetres and make layers for walls, doors, hatching and dimensions, each with a colour and line thickness",
+      "Draw the 12000 x 8500 outline of a house at full size, typing each length",
+      "Offset 300 for the outside walls and 100 for partitions, then trim and square up the corners",
+      "Make a 900 door once as a block and insert it seven times, snapped to the wall ends",
+      "Hatch the cut walls and add dimensions that print with 2.5 mm text",
+      "Lay out an A1 sheet with the plan at 1:50 and a wall detail at 1:10",
+      "Plot to PDF and check with a scale rule that the 12000 wall measures 240 mm",
+      "Send the drawing file to the structural engineer, who opens it with layers and sizes intact"
+    ],
+    "change": "Can one door stretch to 700, 800 or 900 wide, still count as the same door, and fill in a door list that keeps itself up to date?",
+    "traps": [
+      "You have to click a box before typing, when a drafter just types L or a length with eyes on the drawing and hits space to repeat the last command",
+      "Snapping goes to a grid or near enough, not to exact endpoints, midpoints and intersections, so corners look closed but have tiny gaps when you zoom in",
+      "Dragging a selection box left to right does the same as right to left, when one should take only what is fully inside and the other anything it touches"
+    ]
+  },
+  {
+    "id": "sheet",
+    "message": "Make my own Excel",
+    "expert": "Management accountant who does month-end reports in Excel",
+    "journey": [
+      "Paste in 4,200 ledger lines with date, cost centre, account and amount",
+      "Find the dates and amounts that came in as text and turn them into real ones",
+      "Write one SUMIFS with the right dollar signs and fill it across 14 cost centres by 12 months, 168 cells",
+      "Add budget and variance columns, with negatives in brackets and percentages to one decimal place",
+      "Insert a row for a fifteenth cost centre and check the totals pick it up",
+      "Agree the report total to the ledger, with a check cell showing 0.00",
+      "Freeze the headings and print it one A4 landscape page wide"
+    ],
+    "change": "I want this month's file to pick up the closing balances from last month's file, and update if someone corrects last month.",
+    "traps": [
+      "Filling a formula down or across copies it word for word, or ignores the dollar signs, and inserting a row leaves formulas pointing at the wrong cells",
+      "The keyboard is wrong: typing doesn't replace the cell, F2 doesn't edit it, Ctrl+arrow doesn't jump to the end of the data, and arrows don't pick cells while writing a formula",
+      "What a cell shows and what it holds are mixed up, so rounding the display changes the sum, dates can't be subtracted, and 5% is stored as 5 or as text"
+    ]
+  },
+  {
+    "id": "score",
+    "message": "I'm 71 and I arrange marches for our village band in northern Portugal, 34 players. My daughter pays for Sibelius for me every year and I'm a little ashamed of it. I'd like my own: write the full score, then print a clean part for each player, clarinets in their own key. The festa is in August.",
+    "expert": "Band arranger and music copyist who prepares scores and parts in Sibelius",
+    "journey": [
+      "Set up an 18-stave band score in 2/4, concert E flat, so B flat clarinets read in F and alto saxes in C",
+      "Enter a 16-bar clarinet melody, number keys for note lengths and letters for pitches",
+      "Copy it to the flutes an octave higher and fill in horns, basses and drums",
+      "Add slurs, accents, dynamics, and repeats with first and second endings",
+      "Write the trio in A flat, then play all 96 bars back at 112 beats a minute to catch wrong notes",
+      "Lay out the score on A3 with about 4 mm staves and nothing colliding",
+      "Make the parts on A4 with 7 mm staves, long rests joined into one numbered bar, and page turns on rests",
+      "Print enough copies for 34 players, fix a wrong note at rehearsal, and reprint only the parts it touches"
+    ],
+    "change": "I want the trumpet tune to show as small cue notes in the second clarinet part but not in the score, and if I change the trumpet the cue must change too.",
+    "traps": [
+      "Transposing moves the notes but not the key signature, or spells them badly, so a clarinet player sees G flat where F sharp belongs",
+      "Notes are spaced evenly or strictly by time and beamed across the beat, with stems, slurs and accidentals bumping into each other",
+      "Each part is a separate copy, so a correction in the score never reaches it, and 12 bars of silence print as 12 empty bars"
+    ]
+  },
+  {
+    "id": "schedule",
+    "message": "Fifty-two years old and I'm colouring little boxes in a spreadsheet at midnight. My boss here in Cebu won't pay for Microsoft Project, and we're building a four-storey clinic. Every time the concrete is late I repaint everything. I just want to type how long things take and what waits for what, and see the new finish date.",
+    "expert": "Construction planner who runs building programmes in Microsoft Project",
+    "journey": [
+      "Set a Monday to Saturday, 8-hour working week and block out the public holidays",
+      "Enter about 140 tasks with durations, grouped under foundations, structure, services and finishes",
+      "Link them, such as columns after slab, with a 7-calendar-day wait for curing",
+      "Read the finish date and critical path, then overlap trades to bring 310 working days down to 290",
+      "Assign the crews, such as 12 steel fixers and one crane, and look for clashes",
+      "Save the agreed plan as the baseline",
+      "Every Friday enter actual starts, finishes and days remaining, and see the slip against the baseline",
+      "Print a three-week look-ahead on A3 for the site meeting"
+    ],
+    "change": "We only have one crane, so when two jobs need it in the same week, push back the one that can wait without me moving anything by hand.",
+    "traps": [
+      "Bars are just pictures you drag, so a late task doesn't push the ones waiting on it, or a typed date quietly pins a task in place",
+      "Days are counted wrongly: a 1-day task ends the day after it starts, or work runs through Sundays and holidays while curing stops for them",
+      "The critical path is simply the longest bars or a colour you pick, not the tasks with no slack worked out from the links"
+    ]
+  }
+]
