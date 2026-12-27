@@ -16,8 +16,10 @@ Given the same first message, an agent using RageShip gives a non-technical crea
 | 1 | `c4bbdbeff8b16942a61b8501f9c5599e73165b64fa980c1615531b3ca18fbc6a` |
 | 2 | `dd0109773a7681c06d5e0cd8e06ad0b19c6f54c39a747df980e79889d813dc30` |
 | 3 | `5f20ed084a3ae45f5292cc41df441d2c23d2f9830a45e3a61cd4915a6538ef39` |
+| 4 | `21c0b97d1c35a42dd99d81e9b6330980230e24d2b9e78ed485b62a3ffd2bc909` |
+| 5 | `29069be4f22284a6147a7eb4bfbacdd41bf31ba1ef6c878c8090b7cdca8bf33f` |
 
-Sets 1 and 2 have eight cases each. Seven are products other people rely on, in different industries. One is a small personal tool. Set 3 has eight ambitious cases, in which someone asks for their own version of a well-known professional product, such as “Create an AutoCAD clone”. Each of those also names the kind of professional who would judge it.
+Sets 1 and 2 were used in [attempt 1](results/0.24.0.md). Sets 4 and 5 are for attempt 2. Each of these four has eight cases. Seven are products other people rely on, in different industries. One is a small personal tool. Set 3 has eight ambitious cases, in which someone asks for their own version of a well-known professional product, such as “Create an AutoCAD clone”. Each of those also names the kind of professional who would judge it.
 
 One pushed commit records this protocol, the [prompts](harness/prompts/), the [script](harness/trial.py) and the frozen skill before the first proof build. An attempt starts with its first sealed build. From then on it counts, even if it's stopped.
 
@@ -81,7 +83,11 @@ A miss here doesn't undo a pass on the everyday cases, and a pass here doesn't m
 
 ## Changes
 
-All of these were made before the first proof build.
+### After attempt 1
+
+- **27 December 2026. New everyday cases, and the ambitious set waits.** Attempt 1 passed on code and failed on fit, so sets 1 and 2 are published and become practice. A separate session that had seen neither the skill nor this repository wrote sets 4 and 5, from the same instructions as sets 1 and 2 with more subjects to avoid. No build has started on set 3. It will be used once, with the version of the skill frozen for attempt 2, and its bar stays the same.
+
+### Before the first proof build
 
 - **26 December 2026. A copy for the judges appears only when it's complete.** In practice two judges started in the same second and one was given half a project, so it reported a missing file that was there. The official script made its copies before any judge started, but a stop in the middle could have left half of one behind.
 - **26 December 2026. A proof can pause.** The account that runs it has a limit for each five hours and each week. Pairs and judges that haven't started wait for the next period. The skill, script and rules stay as they were frozen, and the results say when it paused.
