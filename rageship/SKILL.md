@@ -15,7 +15,11 @@ If they want their own version of a program people use all day at work, read [pr
 
 They should have something to open within two or three minutes, because a sketch shows whether you understood long before the product can. Tell them so first, in three or four sentences with the one guess they should correct while you work. Then write `Sketch.html`, one short page with the screen they'll use most, made-up entries in it and a main button that works. For a game it's the first few seconds of play.
 
-The page shows that screen in three looks, side by side. Each look comes from a different thing they handle or stand beside in this work, such as its labels, its paper or its signs. That thing sets the colors, the lettering and how the one answer that matters most is drawn. Name each look after it and mark the one you're going on with. They can pick another at any time, so everything that makes up a look stays in one file of the product. That file holds one or two kinds of lettering that travel inside the product, up to six sizes, one set of gaps and one color for each state they act on, such as fine, soon and stop. Each state keeps its color on every screen, tag, row and printout.
+Show the same moment three ways, A, B and C. Name each after something in their trade, such as a ticket, a tray or a sign. Let it shape the layout, lettering, colors and how you draw the main answer. Say what each makes easier. Mark your pick and carry on with it.
+
+Put them side by side. On a phone show three small previews above one full view. Let them switch in place without losing their spot or changing the example. They can say “B with A's colors”.
+
+Keep the look in one product file so they can change it later. Pack one or two typefaces with it. Use up to six sizes, one set of gaps and one color per state across screens, tags, rows and printouts.
 
 In the same step, start two things in the background and carry on without waiting. The real screen starts from this one.
 
@@ -79,9 +83,11 @@ They're waiting, so this whole step takes about half as long as building did. On
 
 ## 5. Hand it over
 
-Clear away your scratch files, the rival and the sketch, and keep the tests. The short README covers running it, checking it, what each part does and where the rules live. In `.rageship/CONTEXT.md`, note their decisions, your guesses, what's unchecked and the question still open. Add a line to the project's agent instructions that sends later changes to RageShip and that file.
+Remove your scratch files and the rival. Keep the tests.
 
-Keep the reply short enough to read in a minute or two. Give the one thing to open and how it stops the trouble they described, what to do next, and what it can't do or you didn't check. Say where their information is kept and what would lose it. Add the guesses that would cost most if wrong, one or two features they could add that you could show side by side, a word on the other looks, and one question whose answer would change the product most.
+For a first version, show one or two useful additions beside what works today. Use one private `Sketch.html` page. Reuse the sketch and its example when you have one. Number the ideas. Mark each “Not built” and show the result up front. Say what it saves and costs. Let them switch in place. Keep the page outside the product while choices are open. Once settled, archive it privately. The short README covers running it, checking it, what each part does and where the rules live. In `.rageship/CONTEXT.md`, note their decisions, your guesses, what's unchecked and the question still open. Add a line to the project's agent instructions that sends later changes to RageShip and that file.
+
+Keep the reply short enough to read in a minute or two. Give the one thing to open and how it stops the trouble they described, what to do next, and what it can't do or you didn't check. Say where their information is kept and what would lose it. Add the guesses that would cost most if wrong, where to compare any open choices, and one question whose answer would change the product most.
 
 ## Always
 

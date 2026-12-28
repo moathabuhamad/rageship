@@ -41,7 +41,9 @@ A shop with customer accounts would open security and sharing. A flip book for o
 
 ## Records written in the creator's project
 
-A first version leaves three things behind, and a professional product four.
+While choices are open, the creator can switch looks by letter and compare numbered ideas with today's screen in one private `Sketch.html`. The agent reuses the sketch or makes the page at handover if needed. It uses sample entries and stays outside the shipped product. Once decisions are made, the agent archives it privately.
+
+A first version keeps three records, and a professional product four.
 
 | Record | For | Holds |
 | --- | --- | --- |

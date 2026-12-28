@@ -44,12 +44,12 @@ flowchart TD
     Hand -->|A change| Know
 ```
 
-- **Sketch it.** Something new with more than one screen starts with one page, the screen you'll use most, on made-up entries. It shows that screen in three looks, side by side. Its main button works and nothing is saved. The agent tells you its biggest guess, so you can correct it while the real product is being built.
+- **Sketch it.** Something new with more than one screen starts with one page, the screen you'll use most, on made-up entries. You see three looks side by side. On a phone, tap a small preview to switch the full view without starting over. Its main button works and nothing is saved. The agent tells you its biggest guess, so you can correct it while the real product is being built.
 - **Build a rival.** At the same moment a helper gets your message and nothing else, and has ten minutes to build the whole thing its own way. You won't see it. It's there to show what the real one is missing.
 - **Know the job.** The agent looks for the checklist people in your job use. It works out what you repeat by hand and who is let down when something slips.
 - **Build it.** The first version should solve the trouble that made you ask and feel like the way you do it now, with less to fill in.
 - **Check it from three sides.** Once the main job works, you can try it. Meanwhile three helpers start together. One, who saw neither version built, does the whole job in both and says which one you'd keep, without being told which is which. One tries to break yours. It gets interrupted, presses twice, types nonsense and puts a mistake right a day later. One writes the tests. The agent checks every main screen in a browser, fixes what the helpers found, then matches or beats whatever the rival did better.
-- **Hand it over.** A short reply names the one thing to open, what to do next, what the product can't do and what wasn't checked. It lists the riskiest guesses and asks one question.
+- **Hand it over.** A short reply names the one thing to open, what to do next, what the product can't do and what wasn't checked. It lists the riskiest guesses and asks one question. For a first version, the private sketch now shows what you could add beside what works today.
 
 A small edit is quicker. The agent makes it, checks what should stay the same and shows you.
 
@@ -94,7 +94,9 @@ The agent's [first reading](../rageship/references/interpretation.md) was lighti
 
 > **You:** Our branches email me when they need to buy something. I honestly don't know what I want it to look like.
 >
-> **RageShip:** Here's the same list of requests in three layouts. I'd pick the first. Below them are two ideas that aren't built yet. Someone could answer for a manager who's away, and each branch could see what it has spent this month. Which layout feels right?
+> **RageShip:** Here's the same list of requests in three layouts. I'd use B because you can spot overdue requests first. Below are two ideas marked “Not built”. With 1, you could name a deputy before going away. With 2, each branch could see its spending this month. Which layout feels right?
+>
+> **You:** B with A's colors. Leave the extras for now.
 
 The agent uses the same real screen and entries in each layout, so you're [comparing the design](../rageship/references/choices.md) and nothing else. It marks the one it recommends. “None” is a fine answer. Picking a look doesn't settle a rule or approve a feature.
 
