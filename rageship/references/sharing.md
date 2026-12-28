@@ -4,13 +4,14 @@ Settle who puts things in, who only needs the answer and what each device is for
 
 ## Pick how it's shared
 
-Weigh these three. For each, know what they'd set up, what it costs, what they'd do each day and who could see it.
+Weigh these four. For each, know what they'd set up, what it costs, what they'd do each day and who could see it.
 
-- One device holds it, and the others get a sheet or a message.
+- One device holds it, and the others get a sheet, a message or one file to look themselves up in.
+- A folder they already share holds it, and each computer opens it from there.
 - One computer shares it with the others nearby while it's on.
 - It's kept online, in an account they already own or with a hosting service.
 
-Build the one that does what they asked. Having to install something or set up an account is a cost to say plainly, not a reason to rule it out. When several ways do the job, take the one they can finish setting up alone in the fewest steps. Dropping one file on a page beats pasting code, and pasting beats typing commands. Two separate copies don't share anything, so never present them as shared. If the shared version needs a step only they can take, give them something that works today as well, and a way to move their entries across.
+Build the one that does what they asked. Having to install something or set up an account is a cost to say plainly, not a reason to rule it out. When several ways do the job, take the one they can finish setting up alone in the fewest steps. What they already use beats a new account, and nobody who isn't a developer should have to paste code or pass a warning meant for one. Two separate copies don't share anything, so never present them as shared. If the shared version needs a step only they can take, give them something that works today as well, and a way to move their entries across.
 
 If they must set something up, write one page of six steps or fewer that includes any warning they'll meet. Give them a made-up entry to test with before they move their list. If you can't reach the real service, run it against a stand-in and say it hasn't run on the real one.
 

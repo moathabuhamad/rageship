@@ -18,6 +18,10 @@ These sources shaped [RageShip's instructions](../rageship/SKILL.md). Each line 
 - [Anthropic's orchestrator and workers pattern](https://www.anthropic.com/research/building-effective-agents) informed giving helpers separate pieces and checking the combined product.
 - The [pstack playbooks](https://github.com/cursor/plugins/tree/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills) informed setting one reading of a request against another and questioning what two failed fixes both assumed.
 - [AWS Labs AI-DLC workflows](https://github.com/awslabs/aidlc-workflows/tree/4657db72b82efefc7c00f58254fc0bc545a546fa) informed running the existing checks before a change, settling wishes that clash and asking once whether to save a correction.
+- Later [pstack playbooks](https://github.com/cursor/plugins/tree/515153c48278e228906827ef27ff4b20584603b8/pstack/skills) by Lauren Tan informed telling a helper that its brief is the whole job, and switching between choices in place.
+- [gstack](https://github.com/garrytan/gstack/tree/3b2175495361a54c47cfed5d01e4de1aa62250bd) by Garry Tan informed rerunning what a helper says works and showing working choices on one page.
+- [Ponytail](https://github.com/dietrichgebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67) informed the order to try before writing new code, and rules written as steps instead of advice.
+- [How to be more ambitious](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) by Felix Rieseberg informed going deeper than the request, not wider.
 
 - Anthropic's [harness for long-running apps](https://www.anthropic.com/engineering/harness-design-long-running-apps) and [compiler built by a team of agents](https://www.anthropic.com/engineering/building-c-compiler) informed the professional playbook. They cover a separate tester with a fixed list of checks and comparing results with an outside program.
 

@@ -13,75 +13,75 @@ If they want their own version of a program people use all day at work, read [pr
 
 ## 1. Show a sketch first
 
-They should have something to open within two or three minutes. A sketch shows whether you understood long before the product can. So the first file you write is `Sketch.html`, before you plan, read other pages or settle details.
+They should have something to open within two or three minutes, because a sketch shows whether you understood long before the product can. Tell them so first, in three or four sentences with the one guess they should correct while you work. Then write `Sketch.html`, one short page with the screen they'll use most, made-up entries in it and a main button that works. For a game it's the first few seconds of play.
 
-- It's one page with the screen they'll use most, filled with made-up entries, and its main button works. For a game it's the first few seconds of play. Keep it under 150 lines and save nothing.
-- Open with a message of three or four sentences to them, before you write it. Tell them to open `Sketch.html` in a minute, what they'll see, and the one guess they should correct while you build the real thing.
-- In the same step as the sketch, start your searches for the form or checklist people in this job use, what makes the person who receives the finished work send it back, and what goes wrong. Ask in the trade's own words, one question at a time, and name whoever sets the rule. A search for the best software only brings advertising. Then carry on without waiting, and fit in whatever they say. The real screen starts from this one.
+The page shows that screen in three looks, side by side. Each look comes from a different thing they handle or stand beside in this work, such as its labels, its paper or its signs. That thing sets the colors, the lettering and how the one answer that matters most is drawn. Name each look after it and mark the one you're going on with. They can pick another at any time, so everything that makes up a look stays in one file of the product. That file holds one or two kinds of lettering that travel inside the product, up to six sizes, one set of gaps and one color for each state they act on, such as fine, soon and stop. Each state keeps its color on every screen, tag, row and printout.
+
+In the same step, start two things in the background and carry on without waiting. The real screen starts from this one.
+
+- **Your searches.** How people in this job do it, what gets their finished work sent back and what goes wrong. Ask in the trade's own words and name whoever sets the rule. Start each limit in the product at the strictest figure you find for their place, with its source beside it.
+- **A rival.** Give a helper only their message, its own folder inside the project and ten minutes to build the whole product as well as it can, without RageShip or helpers of its own. Its reply lists what the product does for them, a line each, and nothing about how. Whatever they'd need from that list goes into yours while you're still building. Don't open the rival itself, because step 4 compares the two.
 
 ## 2. Know the job
 
-Check the table at the end and open only the pages whose row fits. For most first versions this page is enough. Then settle whichever of these fit the job.
+Check the table at the end and open only the pages whose row fits. For most first versions this page is enough.
 
-- **The work they repeat.** Have the product draft what they make by hand each time, such as an ordered list, a price from their own rates or a message ready to send. One entry covers what comes round again. Where deciding is the hard part, do the best fit in one press, say what changed and offer Undo.
-- **What they'd never think to mention.** The odd cases that are normal in this trade work like any other. Cover what slips the same way as the thing they named.
-- **Who is let down.** Tell that person in time, even with the product closed. Silence isn't a yes. Everything still owed or unanswered shows in one place at any time, not only once it's late.
-- **A second look.** Where a mistake can't be taken back, such as the wrong goods leaving or a dose being given, each single item is checked, on paper too, and a check that shows the answer gets copied. Everywhere else one press, a count or a range like 1-10 is enough, and nobody types a number for every item in the busiest hour. Things of theirs used over and over, such as crates or machines, keep one lasting number. What someone else brings gets a number written on it that day.
+Go deeper than their message, not wider. Before you design anything, write a line on each of these in `.rageship/CONTEXT.md`. They won't mention them, because to them they're obvious.
+
+- What they repeat, what normally goes wrong and who is let down when it does.
+- What the best person in this trade would do here that they haven't asked for, and what they always write down about each person or thing.
+- What happens in an ordinary month that the plain rule doesn't cover. Go through done or paid in part, early, late, twice, swapped, given back, called off and someone who isn't allowed.
+- What would show the result is right, other than you, such as a published example or whoever checks the finished work.
+
+Each line becomes something the product does, with a test. Leave one out only when it needs something you can't reach from here, and say so in the reply. Three things nearly always follow.
+
+- The product does the work they repeat, such as drafting the list, the price or the message from what they've already typed.
+- At the moment they fear most, the screen says what to do next, such as who to ring, on what number and what to ask.
+- Whoever would be let down hears in time, even with the product closed.
 
 If it's for fun, for show or for someone they love, how it feels is the job. Skip whatever here is about records.
 
 ## 3. Build it
 
-Go through their message line by line. This version stops each trouble in it instead of only showing it, and one page answers the question they get blamed for. A worry they named, such as feeling watched, is respected on every screen and list. It should feel like the way they do it now, with less to fill in. Anyone who didn't ask for the change gets the least extra to do. Count the presses and typed words in the job they do most, at its busiest hour, and cut them until it's clearly quicker than today. Large buttons beat typing, and the paper or message that follows a step is offered right there. What they most want to know is one press away. There are five places to go at most. Everyone who needs it can read it and use it, with clear contrast, large buttons and a keyboard alone.
+This version stops every trouble in their message, and it's quicker than the way they do it now. Every question, confirmation, box and set-up step is one more thing a busy person has to do. Add one only where the slip it catches would cost them more than answering it every time.
 
-- What you tell them to open works with a double-click on an ordinary computer and nothing to install. If the full product needs more, a practice copy that shows every side of it opens that way.
-- It runs today on every platform and device they named, with the same entries on each if they'll use both. A page opened as a file on a phone or tablet may forget everything typed into it, so there it's an app they install or a page with its own web address, opened from an icon. If that takes steps, leave a one-page guide they can follow alone that says what it costs and who could see it.
-- They can practise on made-up entries kept apart from their own. Once something real is entered, it opens on that and never on practice. They can paste in any list they have, save a copy elsewhere and bring it back.
-- Each rule lives in one place, apart from the screens and the saving.
-- Every change goes through one way in that checks it, saves it and can undo it. A save that fails or comes from an old screen is refused, and what was typed is kept. One bad entry never locks them out of the rest.
-- When something changes or a new day starts, everything worked out from it updates and any yes that relied on it is asked again. A no stands until a newer yes, and the person who needs a yes can't be the one who gives it, unless the creator says so. The product says which printed sheets and sent messages are out of date. A price already quoted or agreed stays until they change it.
-- Where a decision could be questioned later, what's finished can still be opened with its whole story, including who said yes, when, and the message or photo that proves it. On a shared device, the last person's name is never carried to the next entry.
-- What comes from an old list, or isn't filled in yet, is marked unchecked until someone confirms it. No warning, date or total leans on it without saying so.
-- Slips are questioned as they happen, such as a missing decimal point, an unlikely date or amount or the same person or thing under another name or spelling. Ordinary ways of writing something go straight in. A typed answer is checked as strictly as a picked one. When the product reads free text, it takes only wording it fully understands, shows that beside the original and asks about the rest. Nothing is cut or guessed in silence.
-- A press right after typing works, and a quick second one never lands on what took its place. Half-typed work is still there when they come back, shown as unfinished. It never mixes into the next entry, carries yesterday's date or replaces something saved since.
-- Write the least code that does the whole job, because twice the code takes twice as long to build and to change. Use what the platform or a well-kept library already does before writing your own. Look up its last release and its licence today, because what you remember is out of date, and avoid a licence that would make them pay or publish their own code. Draw boxes, rows and messages through a few shared pieces of code. Keep one file for each screen or job. Run the usual formatter, then break up long page templates by hand so no line passes 120 characters.
-- Settle each question once and write each file whole. Never sit waiting. Give every command a time limit and write the next part while a slow one runs. In a fresh Unix shell, start it with `exec </dev/null` so it can't wait for typing. Make each edit on its own, so one that misses doesn't hold back the rest. After a failure, rerun only what failed.
+It's ready to try when all of these are true.
 
-## 4. Have someone fresh use it on a bad day
+- What you tell them to open works with a double-click and nothing to install, and it runs on every device they named. If the full product needs more, a practice copy opens that way and a one-page guide covers the rest.
+- The first time, it opens on a busy week of made-up entries with one button to start their own, which stays apart. They can paste in a list they already have, save a copy elsewhere and bring it back.
+- Nothing they typed is lost, changed or mixed with something else without them seeing it. That holds after a failed save, an old screen, an interruption, a second press and a new day.
+- Whatever is worked out from an entry changes when the entry does, including a yes someone gave. What was agreed, paid or sent stays until they change it.
+- A slip that would cost them is questioned as it happens. Anything the product isn't sure of is shown as unchecked.
+- Whoever doubts a figure or a decision can see how it was reached, what changed since and why.
+- The answer they came for is the first and biggest thing on the screen, drawn the way they picture it, such as a tank filling up, a week as a strip of days or a score on a board. Everything else is smaller and quieter, and everyone who needs it can read and use it.
+- The check in [screens](references/screens.md) finds nothing on any main screen. The main button is in view without scrolling, the menu takes one line, and a message sits beside what it's about and covers nothing.
 
-Open the product as soon as it's written and do the main job once. The moment that works, and before you write any tests, do these two things in one step.
+The next developer has to find their way around, read it easily and change it safely.
 
-- Tell the creator they can try it with made-up entries while you finish checking, and that it will still change.
-- Start one helper in the background who hasn't seen it built. You don't need to ask them first. Give it their request, its own copy of the product, the next paragraph, the list under Always and three minutes by the clock, and ask for every fault it can repeat, worst first.
+- Each rule lives in one place, apart from the screens and the saving. Every change goes through one way in that checks it, saves it and can undo it.
+- There's one file for each screen or job, and boxes, rows and messages are drawn by a few shared pieces of code.
+- No line is longer than 120 characters, page templates included. The usual formatter leaves those long, so break them by hand.
+- It's the least code that does the whole job. For each piece, take the first of these that fully works: leave it out, use what the project has, use what the platform has, use a well-kept library, write it. Look up a library's last release and its licence today, because what you remember is out of date.
 
-Start empty, do the whole job as they would and replay each trouble in their message, trying to make it happen again. Type things the way these people really would. Get interrupted, mark the wrong one, put it right a day later and change something already agreed. Look at every screen at the size of their device and check that every message on it is true. For a game, play whole rounds as a beginner and as someone good.
+## 4. Check it from three sides at once
 
-While it works, write the tests. About 40 in all are enough for a first version. Quick ones cover each rule at its exact edge. Others press the real screens with at least two of everything, so a change that hits the wrong one shows. Between them they check these.
+The moment the main job works, and before you write any tests, tell the creator they can try it with made-up entries while you finish checking. Then start three helpers in the background, in one go and without asking. Give each the creator's request, the list under Always and three minutes by the clock, or five for the test writer. What's below is their whole job, so they add no other checks and report only what the creator would run into.
 
-- Correcting something obeys every rule that adding it does. Pressing twice counts once. Nothing can be done to what's finished, cancelled or removed.
-- Everything they entered and chose is the same after reopening and after bringing a copy back.
-- A save that's refused says so and keeps what was typed. A message that something was done is true.
-- Each list, search and total holds what belongs and nothing else. Dates, times and amounts read right on screen and on paper.
-- Every button does what it says and leaves the rest alone.
+- **The comparer** hasn't seen either build, because you no longer notice what's odd about your own. It gets a copy of your product and of the rival, called ONE and TWO without saying which is yours. In both, it brings in the untidy list these people would already have, checks what the product now says about them and does the whole job as they really would. Then it says, as the creator, which one they'd keep and each thing the other does better for them, on the screen, on paper, in how it looks or in how little it asks.
+- **The troublemaker** gets yours alone. It tries to make each trouble in the message happen again, gets interrupted, presses twice, types nonsense and an extra zero, and puts a mistake right a day later. It reports every fault it can repeat, worst first.
+- **The test writer** gets your lines from step 2 and the code, and writes only in the tests folder. About 40 tests are enough for a first version. Quick ones cover each rule at its exact edge and each line, with right answers it works out by hand and not from the code. A few press the real screens, reopen the product and bring a copy back. Then it breaks ten copies of the code one way each, such as a limit, a total, a save, a message and a button, running only the quick tests on each, and adds a check for each break they missed.
 
-Each step on a screen fails after two seconds, each test closes what it opened, and the test files run side by side. They use a browser that's already on the computer before they download one.
+A change to a rule, saving or money gets the troublemaker, and you write its tests. For anything smaller, do this part yourself.
 
-Fix everything the helper found in one go, with a test for each kind of fault. If you can't start a helper, do its part yourself. Then write the README, start these two in the background and read the code as the next developer while they run.
+While they work, run the screen check, fix what it finds and write the README. When the reports are in, fix your faults in one go, starting with what loses work or gives a wrong answer. Then go down the list of what the other one does better and match or beat each thing in your own code. Any of them could be why they'd keep the other, so skip one only if it would give them more to do. Last, run every test once from a clean copy that follows the README word for word, and read the code as the next developer.
 
-- A script you throw away breaks ten copies of the code, one way each, such as a limit, a search, a total, a save, a setting, a message and a button. On each it runs only the tests that should notice. Add a check for each break they missed.
-- A clean copy follows the README word for word, because a command nobody has run often fails.
-
-After the last change, run every check once more.
+They're waiting, so this whole step takes about half as long as building did. One round of helpers is enough, and smaller faults go in the reply. Run anything slower than half a minute in the background and carry on with the next part.
 
 ## 5. Hand it over
 
-Clear away your scratch files and the sketch and keep the tests. The short README covers running it, checking it, what each part does, where the rules live and everything the tests need. In `.rageship/CONTEXT.md`, note their decisions, your guesses, what's unchecked and the question still open. Add a line to the project's agent instructions that sends later changes to RageShip and that file. Reply in about 250 words with a few short headings.
+Clear away your scratch files, the rival and the sketch, and keep the tests. The short README covers running it, checking it, what each part does and where the rules live. In `.rageship/CONTEXT.md`, note their decisions, your guesses, what's unchecked and the question still open. Add a line to the project's agent instructions that sends later changes to RageShip and that file.
 
-- The one thing to open, by name, and how it stops the trouble they described.
-- What to do next, in two to four steps. If other people have to change how they work, include what will win them over, such as starting with one person the others respect.
-- What it can't do, what you didn't check, where their information is kept and what would lose it.
-- The guesses that would cost most if wrong and one or two useful features they could add. Offer to show any of them side by side.
-- One question, the one whose answer would change the product most.
+Keep the reply short enough to read in a minute or two. Give the one thing to open and how it stops the trouble they described, what to do next, and what it can't do or you didn't check. Say where their information is kept and what would lose it. Add the guesses that would cost most if wrong, one or two features they could add that you could show side by side, a word on the other looks, and one question whose answer would change the product most.
 
 ## Always
 

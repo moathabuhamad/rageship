@@ -6,7 +6,7 @@ That's enough to start. Your agent can make a version where you draw the ball, t
 
 Animators call that faint view *onion skinning*. You don't need the word. “Make the old drawing fainter” works too.
 
-RageShip is one page of instructions for your coding agent, plus nine short playbooks it opens only when they fit.
+RageShip is one page of instructions for your coding agent, plus ten short playbooks it opens only when they fit.
 
 [Install](../README.md#install) · [Technical reference](technical-reference.md) · [Read the skill](../rageship/SKILL.md)
 
@@ -26,12 +26,16 @@ Do you set a print aside while someone checks out? That's your call. If you have
 ```mermaid
 flowchart TD
     Ask["You describe an idea"] --> Sketch["Sketch it. You can open it in two or three minutes"]
+    Ask --> Rival["A helper builds its own version from your message"]
     Sketch --> Know["Know the job"]
     Know --> Build["Build it"]
     Build --> Works["The main job works. You can try it"]
-    Works --> Fresh["Someone fresh uses it on a bad day"]
-    Works --> Tests["The agent writes the tests"]
-    Fresh --> Fix["Fix what they found"]
+    Works --> Fresh["Someone fresh compares the two"]
+    Works --> Trouble["Another helper tries to break it"]
+    Rival --> Fresh
+    Works --> Tests["A third writes the tests"]
+    Fresh --> Fix["Fix what they found and match what the other did better"]
+    Trouble --> Fix
     Tests --> Fix
     Fix --> Hand["Hand it over"]
     Hand -->|Try| Copy["Play with a private copy"]
@@ -40,10 +44,11 @@ flowchart TD
     Hand -->|A change| Know
 ```
 
-- **Sketch it.** Something new with more than one screen starts with one page, the screen you'll use most, on made-up entries. Its main button works and nothing is saved. The agent tells you its biggest guess, so you can correct it while the real product is being built.
+- **Sketch it.** Something new with more than one screen starts with one page, the screen you'll use most, on made-up entries. It shows that screen in three looks, side by side. Its main button works and nothing is saved. The agent tells you its biggest guess, so you can correct it while the real product is being built.
+- **Build a rival.** At the same moment a helper gets your message and nothing else, and has ten minutes to build the whole thing its own way. You won't see it. It's there to show what the real one is missing.
 - **Know the job.** The agent looks for the checklist people in your job use. It works out what you repeat by hand and who is let down when something slips.
 - **Build it.** The first version should solve the trouble that made you ask and feel like the way you do it now, with less to fill in.
-- **Use it on a bad day.** Once the main job works, you can try it. Meanwhile a helper, usually a second AI agent that hasn't seen it built, does the whole job as you would. It gets interrupted, marks the wrong one and puts it right a day later. In a game, it plays whole rounds. The agent writes the tests, then fixes what the helper found.
+- **Check it from three sides.** Once the main job works, you can try it. Meanwhile three helpers start together. One, who saw neither version built, does the whole job in both and says which one you'd keep, without being told which is which. One tries to break yours. It gets interrupted, presses twice, types nonsense and puts a mistake right a day later. One writes the tests. The agent checks every main screen in a browser, fixes what the helpers found, then matches or beats whatever the rival did better.
 - **Hand it over.** A short reply names the one thing to open, what to do next, what the product can't do and what wasn't checked. It lists the riskiest guesses and asks one question.
 
 A small edit is quicker. The agent makes it, checks what should stay the same and shows you.
@@ -57,9 +62,9 @@ When you ask for your own version of a program people work in all day, the agent
 ```mermaid
 flowchart TD
     Ask["You name the product"] --> Sketch["Sketch the main screen"]
-    Ask --> Work["Helper 1 learns the work and who rejects it"]
-    Ask --> Rivals["Helper 2 studies open rivals"]
-    Ask --> Tech["Helper 3 tests the technology on the hardest part"]
+    Ask --> Work["Learn the work and who rejects it"]
+    Ask --> Rivals["Study open products of the same kind"]
+    Ask --> Tech["Test the technology on the hardest part"]
     Work --> Notes["FIELD.md holds about 20 checks and each technology choice"]
     Rivals --> Notes
     Tech --> Notes

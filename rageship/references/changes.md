@@ -15,12 +15,12 @@ Read `.rageship/CONTEXT.md` if there is one. The real files win over it, and not
 
 1. Run the existing checks and write down what already fails. With no checks, do the main job by hand and note the results.
 2. Find every place that decides or shows the thing you're changing, such as other screens, printed sheets, exports, reminders and the README. If two places decide the same rule, leave one. Name what must stay the same.
-3. Ask what happens to things agreed, paid or sent under the old rule, and from which day the new one counts. Show one real example of each answer and mark your recommendation. Until they choose, leave the past alone and say so.
+3. Ask what happens to things agreed, paid or sent under the old rule, and from which day the new one counts. Before you touch the code, write down each mix of old and new with its right answer worked out by hand, such as something new added on top of something old, something old that's corrected, called off or put back, and something dated before the change but entered after it. Those are your first tests. Show one real example of each answer and mark your recommendation. Until they choose, leave the past alone and say so.
 4. Make the change away from the version they use, in the project's own style. Keep tidying separate. Never drop a safeguard, a rule's test or something they asked for to make the code smaller.
 5. Try the new rule on every action, not only on adding. Correct, copy, repeat, bring in a list, cancel, undo and restore. Save from a screen that was opened before the change.
 6. Open a copy of their real entries in the new version. Compare the number of entries and the totals before and after. Never show unreadable entries as an empty list or save over them.
 7. If who can see or do something changed, do each person's part and try what each should be refused, by direct link too.
-8. Run the same checks again. A new failure belongs to this change until shown otherwise.
+8. Run the same checks again, and the main page's screen check on each screen you touched. A new failure belongs to this change until shown otherwise.
 
 Tell them what changed, what you confirmed stayed the same, what was already failing and how to go back.
 

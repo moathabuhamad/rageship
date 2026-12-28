@@ -2,11 +2,15 @@
 
 ## 0.24.0
 
-- Replace 21 playbooks and a kit of note templates with one page and nine playbooks. The whole skill drops from about 21,900 words to about 7,500. A first version usually needs only the page.
+- Replace 21 playbooks and a kit of note templates with one page and ten playbooks. The whole skill drops from about 21,900 words to about 8,400. A first version usually needs only the page, which is about 2,300, and the screen check.
 - Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
-- Show a sketch the creator can open within two or three minutes, with the one guess they should correct. Say when the main job works so they can try it early.
-- Have a helper who hasn't seen the product built use it on a bad day while the agent writes the tests. In practice builds it kept finding faults the builder had missed. Splitting one small product between helpers took longer and used more tokens, so the skill no longer does that.
-- When someone wants their own version of a professional program, such as “Create an AutoCAD clone”, learn the trade first. Three helpers find out how the work is done, what open rivals get right and which technology holds up on the hardest part. Then build one whole job, compare its files with outside tools and have a fresh helper try it as someone switching from the named product.
+- This is still a working version. The [published test](evals/results/0.24.0.md) used an earlier copy, commit `cf0600b`. The three looks, the rival, the three helpers and the screen check came after it, and no sealed test covers them yet.
+- Show a sketch the creator can open within two or three minutes, with the one guess they should correct. It shows the main screen in three looks, each drawn from something they handle in that work. Say when the main job works so they can try it early.
+- Give one helper nothing but the creator's message and ten minutes to build the whole product too. Later a second helper, who saw neither one built, does the job in both without knowing which is which. The agent matches or beats whatever the other version does better. This writes about twice as many tokens as asking without RageShip.
+- Check from three sides at once to save time. While one helper compares, another tries to break the product and a third writes the tests, then breaks ten copies of the code to see whether the tests notice. Splitting the building of one small product between helpers took longer and used more tokens, so the skill no longer does that.
+- Run a [check in the browser](rageship/references/screens.md) on every main screen, at phone and laptop size. It finds cut-off words, faint text, uneven columns and other things that are easy to miss in a picture.
+- Show a feature as the same screen without it and with it, and let the creator switch between choices in place.
+- When someone wants their own version of a professional program, such as “Create an AutoCAD clone”, learn the trade first. Find out how the work is done, what open products of that kind get right and which technology holds up on the hardest part, with helpers where the searching is long. Then build one whole job, compare its files with outside tools and have a fresh helper try it as someone switching from the named product.
 - Stop each trouble the creator named instead of only showing it, and keep any worry they named in mind on every screen.
 - Cut presses and typing in the busiest job. Check single items only where a mistake can't be taken back.
 - Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and show everything still owed in one place.
