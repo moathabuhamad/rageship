@@ -12,6 +12,8 @@ These sources shaped [RageShip's instructions](../rageship/SKILL.md). Each line 
 
 ## Skills and agents
 
+- [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) informed keeping only hard-to-discover guidance, doing independent work at the same time and giving the agent a check it can run.
+
 - The [Agent Skills specification](https://agentskills.io/specification) and [Anthropic's skill authoring guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) informed one short page that links straight to each playbook.
 - [Anthropic on context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) informed opening a playbook only when its situation comes up.
 - Vercel's [comparison of skills with project instructions](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) informed the line in a project's agent instructions that sends later changes back to RageShip.

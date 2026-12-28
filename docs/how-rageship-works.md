@@ -27,7 +27,8 @@ Do you set a print aside while someone checks out? That's your call. If you have
 flowchart TD
     Ask["You describe an idea"] --> Sketch["Sketch it. You can open it in two or three minutes"]
     Ask --> Rival["A helper builds its own version from your message"]
-    Sketch --> Know["Know the job"]
+    Ask --> Know["Check what the trade expects"]
+    Sketch --> Build
     Know --> Build["Build it"]
     Build --> Works["The main job works. You can try it"]
     Works --> Fresh["Someone fresh compares the two"]
@@ -46,7 +47,7 @@ flowchart TD
 
 - **Sketch it.** Something new with more than one screen starts with one page, the screen you'll use most, on made-up entries. You see three looks side by side. On a phone, tap a small preview to switch the full view without starting over. Its main button works and nothing is saved. The agent tells you its biggest guess, so you can correct it while the real product is being built.
 - **Build a rival.** At the same moment a helper gets your message and nothing else, and has ten minutes to build the whole thing its own way. You won't see it. It's there to show what the real one is missing.
-- **Know the job.** The agent looks for the checklist people in your job use. It works out what you repeat by hand and who is let down when something slips.
+- **Know the job.** While sketching, the agent checks what a skilled person in your trade would do, who suffers when something slips and how to tell the answer is right. It can start building while research continues. It uses the same examples to test the result.
 - **Build it.** The first version should solve the trouble that made you ask and feel like the way you do it now, with less to fill in.
 - **Check it from three sides.** Once the main job works, you can try it. Meanwhile three helpers start together. One, who saw neither version built, does the whole job in both and says which one you'd keep, without being told which is which. One tries to break yours. It gets interrupted, presses twice, types nonsense and puts a mistake right a day later. One writes the tests. The agent checks every main screen in a browser, fixes what the helpers found, then matches or beats whatever the rival did better.
 - **Hand it over.** A short reply names the one thing to open, what to do next, what the product can't do and what wasn't checked. It lists the riskiest guesses and asks one question. For a first version, the private sketch now shows what you could add beside what works today.

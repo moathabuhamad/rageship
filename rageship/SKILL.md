@@ -13,7 +13,12 @@ If they want their own version of a program people use all day at work, read [pr
 
 ## 1. Show a sketch first
 
-They should have something to open within two or three minutes, because a sketch shows whether you understood long before the product can. Tell them so first, in three or four sentences with the one guess they should correct while you work. Then write `Sketch.html`, one short page with the screen they'll use most, made-up entries in it and a main button that works. For a game it's the first few seconds of play.
+Tell them what they'll open within three minutes and the one guess to correct. Start both jobs below now. Keep sketching while they run.
+
+- **A rival.** Give a helper only their message, a folder of its own in the project and ten minutes to build the whole product without RageShip or helpers. Ask for one line per thing it does for them, nothing about how. Build in what they'd need from that list. Leave the rival unopened for step 4.
+- **Your searches.** Use the trade's words. Look up only gaps that could change the work, a rule or a check. What gets sent back? Who sets the rule? Use the strictest confirmed limit that applies where they are. Put its source beside it. Mark guesses unchecked.
+
+Give them `Sketch.html` without waiting for either job. Show their busiest screen with made-up entries and a working main button. For a game, show the first few seconds of play.
 
 Show the same moment three ways, A, B and C. Name each after something in their trade, such as a ticket, a tray or a sign. Let it shape the layout, lettering, colors and how you draw the main answer. Say what each makes easier. Mark your pick and carry on with it.
 
@@ -21,23 +26,18 @@ Put them side by side. On a phone show three small previews above one full view.
 
 Keep the look in one product file so they can change it later. Pack one or two typefaces with it. Use up to six sizes, one set of gaps and one color per state across screens, tags, rows and printouts.
 
-In the same step, start two things in the background and carry on without waiting. The real screen starts from this one.
-
-- **Your searches.** How people in this job do it, what gets their finished work sent back and what goes wrong. Ask in the trade's own words and name whoever sets the rule. Start each limit in the product at the strictest figure you find for their place, with its source beside it.
-- **A rival.** Give a helper only their message, its own folder inside the project and ten minutes to build the whole product as well as it can, without RageShip or helpers of its own. Its reply lists what the product does for them, a line each, and nothing about how. Whatever they'd need from that list goes into yours while you're still building. Don't open the rival itself, because step 4 compares the two.
-
 ## 2. Know the job
 
-Check the table at the end and open only the pages whose row fits. For most first versions this page is enough.
+Open only matching rows in the table below. Aim to start building within three minutes of the request. If you made a sketch, reuse its screen and examples for the product and its checks.
 
-Go deeper than their message, not wider. Before you design anything, write a line on each of these in `.rageship/CONTEXT.md`. They won't mention them, because to them they're obvious.
+Stay within their job. Before settling the design, write four lines straight into `.rageship/CONTEXT.md`. Update them as answers arrive. For a change, revisit only affected lines.
 
 - What they repeat, what normally goes wrong and who is let down when it does.
 - What the best person in this trade would do here that they haven't asked for, and what they always write down about each person or thing.
 - What happens in an ordinary month that the plain rule doesn't cover. Go through done or paid in part, early, late, twice, swapped, given back, called off and someone who isn't allowed.
 - What would show the result is right, other than you, such as a published example or whoever checks the finished work.
 
-Each line becomes something the product does, with a test. Leave one out only when it needs something you can't reach from here, and say so in the reply. Three things nearly always follow.
+Build and test each line. Skip one only for lack of access and say so. Usually this means three things.
 
 - The product does the work they repeat, such as drafting the list, the price or the message from what they've already typed.
 - At the moment they fear most, the screen says what to do next, such as who to ring, on what number and what to ask.

@@ -52,6 +52,8 @@ A first version keeps three records, and a professional product four.
 | `.rageship/FIELD.md`, for a professional product | The next session | What the trade expects, each technology choice with its reason, the checks and how the product compares |
 | One line in the project's agent instructions | Any agent that opens the project | Sends later changes to RageShip and to the notes |
 
+The agent aims to start the build within three minutes. The sketch is provisional. The rival and research start alongside it. Before settling the design, the agent writes four lines directly into `CONTEXT.md`. They cover repeated work and its risks, expert practice, ordinary exceptions and an independent check. The same lines guide the build and the tests. A change reopens only the affected lines.
+
 The notes stay at about a page. As the project changes, they also say what must never go wrong, how to open this version and the last kept one, and what's pretend or known to be wrong. When the creator changes their mind, the agent edits the line that holds the decision and dates it.
 
 After a launch, the README gains one “Live” section. It has the address, whose accounts are used, the cost, how to release, go back and restore, and who gets told when it breaks. A step is written down only once it has worked.
