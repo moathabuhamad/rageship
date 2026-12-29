@@ -2,7 +2,7 @@
 
 ## 0.24.0
 
-- Replace 21 playbooks and a kit of note templates with one page and ten playbooks. The whole skill drops from about 21,900 words to about 8,400. A first version usually needs only the page, which is about 2,300, and the screen check.
+- Replace 21 playbooks and a kit of note templates with one page and ten playbooks. The whole skill drops from about 21,900 words to about 8,500. A first version usually needs only the page, which is about 2,400, and the screen check.
 - Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
 - This is still a working version. The [published test](evals/results/0.24.0.md) used an earlier copy, commit `cf0600b`. The three looks, the rival, the three helpers and the screen check came after it, and no sealed test covers them yet.
 - Show a sketch the creator can open within two or three minutes, with the one guess they should correct. It shows the main screen in three looks, each drawn from something they handle in that work. Say when the main job works so they can try it early.
