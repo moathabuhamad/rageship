@@ -2,7 +2,7 @@
 
 These trials give the same request to one fresh agent with the skill and one without it. They sit outside the installed skill. Run them after changing how the agent behaves.
 
-[Protocol](protocol.md) · [Cases with several rounds](cases.md) · [0.24.0 results](results/0.24.0.md) · [0.23.0 results](results/0.23.0.md) · [0.22.0 results](results/0.22.0.md)
+[Protocol](protocol.md) · [Cases with several rounds](cases.md) · [0.24.0 results](results/0.24.0.md) · [0.24.0 practice](results/0.24.0-practice.md) · [0.23.0 results](results/0.23.0.md) · [0.22.0 results](results/0.22.0.md)
 
 ## Compare first versions
 
