@@ -51,7 +51,8 @@ It's ready to try when all of these are true.
 - The first time, it opens on a busy week of made-up entries with one button to start their own, which stays apart. They can paste in a list they already have, save a copy elsewhere and bring it back.
 - Nothing they typed is lost, changed or mixed with something else without them seeing it. That holds after a failed save, an old screen, an interruption, a second press and a new day.
 - Whatever is worked out from an entry changes when the entry does, including a yes someone gave. What was agreed, paid or sent stays until they change it.
-- A slip that would cost them is questioned as it happens. Anything the product isn't sure of is shown as unchecked.
+- The trouble in their message is stopped, not warned about. A slip of the finger, an empty box or a setting nobody checked can't let it through either. Where something it turns on is missing, unlikely or a guess, the product takes the safe side and says what would settle it, and the person it's there to stop can't wave it on.
+- Any other slip that would cost them is questioned as it happens, and anything the product isn't sure of is shown as unchecked.
 - Whoever doubts a figure or a decision can see how it was reached, what changed since and why.
 - The answer they came for is the first and biggest thing on the screen, drawn the way they picture it, such as a tank filling up, a week as a strip of days or a score on a board. Everything else is smaller and quieter, and everyone who needs it can read and use it.
 - The check in [screens](references/screens.md) finds nothing on any main screen. The main button is in view without scrolling, the menu takes one line, and a message sits beside what it's about and covers nothing.
@@ -61,14 +62,14 @@ The next developer has to find their way around, read it easily and change it sa
 - Each rule lives in one place, apart from the screens and the saving. Every change goes through one way in that checks it, saves it and can undo it.
 - There's one file for each screen or job, and boxes, rows and messages are drawn by a few shared pieces of code.
 - No line is longer than 120 characters, page templates included. The usual formatter leaves those long, so break them by hand.
-- It's the least code that does the whole job. For each piece, take the first of these that fully works: leave it out, use what the project has, use what the platform has, use a well-kept library, write it. Look up a library's last release and its licence today, because what you remember is out of date.
+- It's the least code that does the whole job. Unless you opened professional, about 2,000 lines with the styles and without the tests is enough for a first version. Past that, leave out what they'd miss least and offer it in the reply. For each piece, take the first of these that fully works: leave it out, use what the project has, use what the platform has, use a well-kept library, write it. Look up a library's last release and its licence today, because what you remember is out of date.
 
 ## 4. Check it from three sides at once
 
 The moment the main job works, and before you write any tests, tell the creator they can try it with made-up entries while you finish checking. Then start three helpers in the background, in one go and without asking. Give each the creator's request, the list under Always and three minutes by the clock, or five for the test writer. What's below is their whole job, so they add no other checks and report only what the creator would run into.
 
 - **The comparer** hasn't seen either build, because you no longer notice what's odd about your own. It gets a copy of your product and of the rival, called ONE and TWO without saying which is yours. In both, it brings in the untidy list these people would already have, checks what the product now says about them and does the whole job as they really would. Then it says, as the creator, which one they'd keep and each thing the other does better for them, on the screen, on paper, in how it looks or in how little it asks.
-- **The troublemaker** gets yours alone. It tries to make each trouble in the message happen again, gets interrupted, presses twice, types nonsense and an extra zero, and puts a mistake right a day later. It reports every fault it can repeat, worst first.
+- **The troublemaker** gets yours alone. It tries to make each trouble in the message happen again, first the way it happened to them, then with each thing it turns on wrong, missing or left as it came. It gets interrupted, presses twice, types nonsense and an extra zero, and puts a mistake right a day later. It reports every fault it can repeat, worst first.
 - **The test writer** gets your lines from step 2 and the code, and writes only in the tests folder. About 40 tests are enough for a first version. Quick ones cover each rule at its exact edge and each line, with right answers it works out by hand and not from the code. A few press the real screens, reopen the product and bring a copy back. Then it breaks ten copies of the code one way each, such as a limit, a total, a save, a message and a button, running only the quick tests on each, and adds a check for each break they missed.
 
 A change to a rule, saving or money gets the troublemaker, and you write its tests. For anything smaller, do this part yourself.

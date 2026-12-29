@@ -2,7 +2,7 @@
 
 ## 0.24.0
 
-- Replace 21 playbooks and a kit of note templates with one page and ten playbooks. The whole skill drops from about 21,900 words to about 8,400. A first version usually needs only the page, which is about 2,300, and the screen check.
+- Replace 21 playbooks and a kit of note templates with one page and ten playbooks. The whole skill drops from about 21,900 words to about 8,500. A first version usually needs only the page, which is about 2,400, and the screen check.
 - Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
 - This is still a working version. The [published test](evals/results/0.24.0.md) used an earlier copy, commit `cf0600b`. The three looks, the rival, the three helpers and the screen check came after it, and no sealed test covers them yet.
 - Show a sketch the creator can open within two or three minutes, with the one guess they should correct. It shows the main screen in three looks, each drawn from something they handle in that work. Say when the main job works so they can try it early.
@@ -11,14 +11,14 @@
 - Run a [check in the browser](rageship/references/screens.md) on every main screen, at phone and laptop size. It finds cut-off words, faint text, uneven columns and other things that are easy to miss in a picture.
 - Show a feature as the same screen without it and with it, and let the creator switch between choices in place.
 - When someone wants their own version of a professional program, such as “Create an AutoCAD clone”, learn the trade first. Find out how the work is done, what open products of that kind get right and which technology holds up on the hardest part, with helpers where the searching is long. Then build one whole job, compare its files with outside tools and have a fresh helper try it as someone switching from the named product.
-- Stop each trouble the creator named instead of only showing it, and keep any worry they named in mind on every screen.
+- Stop each trouble the creator named instead of only warning about it. A typing slip, an empty box or a setting nobody checked can't let it through either. When something it depends on is missing or unlikely, the product takes the safe side and says what would settle it.
 - Cut presses and typing in the busiest job. Check single items only where a mistake can't be taken back.
 - Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and show everything still owed in one place.
 - Leave every product decision to the creator. If they want a login page, it's in the first version and works for real. Health, children's and money records are theirs to keep. Only a part that takes card numbers itself or could injure someone is held back until someone qualified has checked it.
 - Run on the devices people named from the first day, with their own information. Earlier versions kept that for launch.
 - Follow a change through. What was worked out from it updates, and a yes that relied on it is asked again. An agreed price stays.
 - Question slips as they happen, check a typed answer as strictly as a picked one and never cut or guess in silence. Mark what came from an old list as unchecked until someone confirms it.
-- Write the least code that does the whole job, in small files that a formatter keeps readable. Tests press the real screens.
+- Write the least code that does the whole job, in small files that a formatter keeps readable. Aim for about 2,000 lines in a first version and offer what was left out in the reply. Tests press the real screens.
 - Make the product readable and usable for everyone who needs it.
 - Keep a copy before any change to an existing product. A question or a look changes nothing.
 - Leave a README and one short notes file. Projects that already have more records under `.rageship/` keep using them.
