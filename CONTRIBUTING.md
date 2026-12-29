@@ -15,6 +15,6 @@ The `rageship/` folder is one self-contained [Agent Skill](https://agentskills.i
 
 Run `python3 scripts/validate.py` with Python 3.9+ and PyYAML. It checks packaging, metadata, the changelog version, local links and that `SKILL.md` links every playbook. Update the technical reference when you change what the skill loads or writes.
 
-When you change how the agent behaves, run the affected [trials](evals/README.md) and record what happened, including results that don't favor RageShip.
+When you change how the agent behaves, run the affected [trials](https://github.com/moathabuhamad/rageship-evals) and record what happened, including results that don't favor RageShip.
 
 Contributions use the [MIT license](LICENSE). Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).

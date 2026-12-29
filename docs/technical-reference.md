@@ -170,7 +170,7 @@ CI runs [`scripts/validate.py`](../scripts/validate.py) on every push and pull r
 - Every playbook is linked from `SKILL.md` and from no other installed file.
 - Local Markdown links across the repository resolve.
 
-It doesn't check external links, heading anchors or how an agent behaves. The [trials](../evals/README.md) look at behavior. They run by hand, outside the installed skill. Read their limits before you quote a result.
+It doesn't check external links, heading anchors or how an agent behaves. The [trials](https://github.com/moathabuhamad/rageship-evals) look at behavior. They run by hand, outside the installed skill. Read their limits before you quote a result.
 
 ## Install, update and remove
 
