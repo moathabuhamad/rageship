@@ -15,7 +15,7 @@ RageShip is one page of instructions for your coding agent, plus ten short playb
 | You decide | The agent handles |
 | --- | --- |
 | What the product has, a login page included | Learning how your trade does the job and which odd cases are normal |
-| How it looks and feels, your rules and what must stay the same | Choosing the technology, building it and testing it |
+| How it looks and feels, your rules and what must stay the same | Choosing the technology, designing the parts, building it and testing it |
 | What to try, keep, undo or stop | Private copies to try and a way back to the version you had |
 | Spending, publishing, messaging people, tracking visitors, who gets in and deleting anything of yours | Preparing each step, then waiting for your yes |
 
@@ -28,7 +28,8 @@ flowchart TD
     Ask["You describe an idea"] --> Sketch["Sketch it. You can open it in two or three minutes"]
     Ask --> Rival["A helper builds its own version from your message"]
     Sketch --> Know["Know the job"]
-    Know --> Build["Build it"]
+    Know --> Design["Design it. The stack, the parts and what each one keeps"]
+    Design --> Build["Build it"]
     Build --> Works["The main job works. You can try it"]
     Works --> Fresh["Someone fresh compares the two"]
     Works --> Trouble["Another helper tries to break it"]
@@ -44,12 +45,13 @@ flowchart TD
     Hand -->|A change| Know
 ```
 
-- **Sketch it.** Something new with more than one screen starts with one page, the screen you'll use most, on made-up entries. It shows that screen in three looks, side by side. Its main button works and nothing is saved. The agent tells you its biggest guess, so you can correct it while the real product is being built.
+- **Sketch it.** Something new with more than one screen starts with one page, the screen you'll use most, on made-up entries. Its main button works and nothing is saved. The agent tells you its biggest guess, so you can correct it while the real product is being built.
 - **Build a rival.** At the same moment a helper gets your message and nothing else, and has ten minutes to build the whole thing its own way. You won't see it. It's there to show what the real one is missing.
 - **Know the job.** The agent looks for the checklist people in your job use. It works out what you repeat by hand and who is let down when something slips.
-- **Build it.** The first version should solve the trouble that made you ask and feel like the way you do it now, with less to fill in.
+- **Design it.** Before the real build, the agent chooses the technology, splits the product into parts and decides what each part keeps. It writes that down in half a page for the next developer.
+- **Build it.** The first version should solve the trouble that made you ask and feel like the way you do it now, with less to fill in. Before you save a choice, it shows you what that will change.
 - **Check it from three sides.** Once the main job works, you can try it. Meanwhile three helpers start together. One, who saw neither version built, does the whole job in both and says which one you'd keep, without being told which is which. One tries to break yours. It gets interrupted, presses twice, types nonsense and puts a mistake right a day later. One writes the tests. The agent checks every main screen in a browser, fixes what the helpers found, then matches or beats whatever the rival did better.
-- **Hand it over.** A short reply names the one thing to open, what to do next, what the product can't do and what wasn't checked. It lists the riskiest guesses and asks one question.
+- **Hand it over.** A short reply names the one thing to open, what to do next, what the product can't do and what wasn't checked. Three plain lines say how it's built. It lists the riskiest guesses and asks one question.
 
 A small edit is quicker. The agent makes it, checks what should stay the same and shows you.
 
@@ -110,6 +112,18 @@ You name the place and the agent picks the tools. “I want my friends to join m
 
 Two copies on two devices don't share anything. If you want the same work on both, the agent [picks a way to share it](../rageship/references/sharing.md) and tells you what it costs and who could see it.
 
+### What the engineers would argue about
+
+Three salons share their stylists, and two clients keep getting booked into the same hour. You'd ask for one shared calendar. An engineer would ask other things. Can two phones save at the same moment? If the price of braids goes up in May, what happens to April's bookings? Where's the copy if the hosting company closes the account?
+
+The agent answers those before it builds, in three steps.
+
+- **The stack.** It compares the simplest technology that could do the job with the strongest alternative, and tries out the one thing that has to work. Standard work goes to well-kept tools.
+- **The big picture.** It names the parts, what each one owns and what still works when one fails.
+- **The inside.** It decides what the product keeps, what must always be true and what later changes must never touch. April's bookings keep April's price.
+
+You see three lines of this at the end. They say what it's made with and why that suits you, which choice would be hardest to change and what would mean you've outgrown it. Ask “why did you build it that way?” when you want the rest.
+
 ## When a fix keeps missing
 
 > **You:** You've changed the pen twice. My cartoon still freezes when I add a page. Leave the pen alone.
@@ -146,6 +160,8 @@ You can also save a copy elsewhere and bring it back. The agent tests that and t
 ## What people in your trade already know
 
 A theatre director moves a rehearsal. The product should have the new message ready for her to send and say which printed schedules are out of date. She may never think to mention those. The agent should cover them anyway, because they're normal in the job.
+
+The same goes for what she hands out. The schedule on the stage door needs its date on it, because last week's is still in somebody's pocket.
 
 ### Check the rule and the software separately
 

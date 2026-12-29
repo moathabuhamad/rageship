@@ -46,7 +46,7 @@ A first version leaves three things behind, and a professional product four.
 | Record | For | Holds |
 | --- | --- | --- |
 | `README.md` | The next developer | How to run it and check it, what each part does and where the rules live |
-| `.rageship/CONTEXT.md` | The next session | What the creator decided, what the agent guessed, what's unchecked and the question still open |
+| `.rageship/CONTEXT.md` | The next session | How it's designed and why, what the creator decided, what the agent guessed, what's unchecked and the question still open |
 | `.rageship/FIELD.md`, for a professional product | The next session | What the trade expects, each technology choice with its reason, the checks and how the product compares |
 | One line in the project's agent instructions | Any agent that opens the project | Sends later changes to RageShip and to the notes |
 
@@ -87,15 +87,22 @@ The skill names no framework, database, provider or host, and it has no default 
 These instructions shape the choice.
 
 - It runs on every platform and device the creator named.
+- The simplest stack that could do the job is compared with the strongest other one, and wins if it still holds in three years.
+- For each piece the agent takes the first that fully works. It leaves the piece out, uses what the project or platform has, uses a well-kept library, or writes it.
+- It looks up the last release, licence and price of each choice instead of trusting what it remembers. When the product depends on one thing the stack must do, it tries that first.
 - An existing project keeps its own style.
 - The least code that does the whole job wins.
 - For sharing, the agent weighs three ways. One device can hold the records and send the others a sheet or a message. One computer can share with others nearby. Or the records can live online, in an account the creator already owns or with a hosting service.
 - If there's a login, the part that handles passwords comes from a maintained service or library. The agent reads its current official docs first.
 - For hosting, the agent recommends one place with today's official price and prefers one the creator already owns. The creator picks.
 
+The choice goes into `.rageship/CONTEXT.md` under Design, with the reason, what it rules out and what would make the project move on. The parts and the information they keep are described there too, in half a page at most. The creator hears three plain lines of it.
+
 Some requirements hold whatever the tools are. Start a code review there.
 
-- Each rule lives in one place, apart from the screens and the saving.
+- Parts depend on each other one way. Each rule lives in one place, apart from the screens and the saving. A practice copy uses those same rules.
+- Whatever is closed, paid or given to someone keeps its result and its terms when a rule or price changes later.
+- Saved information carries the version that wrote it, with a tested step that brings older ones up to date. One unreadable record doesn't stop the product from opening.
 - Every change goes through one way in that checks it, saves it and can undo it.
 - A save from an old screen is refused, and what was typed is kept.
 - With shared records, checking a rule and saving happen in one step, so the last place can't go twice. Trying again after a lost answer counts once.

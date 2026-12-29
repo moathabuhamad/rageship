@@ -46,7 +46,7 @@ Let the creator sound like someone typing in the middle of a frustrating afterno
 
 A few details keep the voices distinct.
 
-- Use the creator's words for their product. "Drift", "edition", "round of feedback". Keep engineering terms for the technical docs.
+- Use the creator's words for their product. "Drift", "edition", "round of feedback". Say how something is built in plain words, with the engineer's word once in brackets when it's worth knowing by name.
 - State what was checked and what wasn't. "Tested with pretend payments" is a selling point.
 - One exclamation mark per piece at most, and only in the creator's voice.
 - Capitals belong to the creator. RageShip never shouts.

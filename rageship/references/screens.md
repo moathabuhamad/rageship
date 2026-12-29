@@ -1,17 +1,17 @@
 # Check every screen
 
-The block below runs inside an open page and lists what looks wrong at that size, such as words cut off, a button alone on a second line, faint text or a column that stops halfway down. You'll miss most of these in a picture, so run it first and look second.
+The block below runs inside an open page and lists what looks wrong at that size, such as words cut off, a button alone on a second line or faint text. You'll miss most of these in a picture, so run it first and look second.
 
 1. Copy the block into a file in your scratch folder with a command. Don't retype it.
 2. Open the product in a browser with a week of made-up entries in it, some with long names. Go through every main screen the way they would, and run the block on each one, before and after its main button is pressed. Do that 360, 390 and 1366 pixels wide and at the size of any other device they named.
-3. Fix each thing at its cause, in the look's file or the shared piece that draws it, so it's gone everywhere. A long table becomes a list on a phone. Two uneven columns become one, or the short one gets what's further down the page.
-4. Take one picture of each screen at full size, one screen to a picture, and look at it as the person who has to show it to others. Fix what makes it look unfinished. If the block is wrong about something, leave that as it is.
+3. Fix each thing at its cause, in the file that sets the look or the shared piece that draws it, so it's gone everywhere. A long table becomes a list on a phone.
+4. Take one picture of each screen at full size, one screen to a picture, and look at it as the person who has to use it. Fix what's broken or hard to read. If the block is wrong about something, leave that as it is.
 
 With no browser to hand, go through the block's messages one by one against your code, and say in the reply that you haven't seen the screens.
 
 ```js
 () => {
-  const W = innerWidth, H = innerHeight, found = {}
+  const W = innerWidth, found = {}
   const box = el => el.getBoundingClientRect(), css = el => getComputedStyle(el)
   const say = (what, el) => (found[what] ??= new Set()).add(el ? (el.innerText || el.getAttribute('aria-label') || el.tagName).trim().replace(/\s+/g, ' ').slice(0, 40) : '')
   const shown = el => box(el).width > 1 && box(el).height > 1 && el.checkVisibility({ opacityProperty: true, visibilityProperty: true })
@@ -47,15 +47,7 @@ With no browser to hand, go through the block's messages one by one against your
       const list = Object.values(rows), last = list.at(-1)
       if (list.length === 2 && last.length === 1 && box(last[0]).width < r.width / 2) say('drops alone onto a second line', last[0])
     }
-    if (/flex|grid/.test(s.display) && kids.length === 2 && r.width > 700 && Math.abs(box(kids[0]).top - box(kids[1]).top) < 40) {
-      const ends = kids.map(k => Math.max(0, ...text.filter(t => k.contains(t)).map(t => box(t).bottom)))
-      if (Math.min(...kids.map(k => box(k).width)) > 220 && Math.abs(ends[0] - ends[1]) > H * 0.6) say('one column stops far above the other', kids[ends[0] < ends[1] ? 0 : 1])
-    }
   }
-  const spread = text.map(box)
-  if (W > 1000 && spread.length && Math.max(...spread.map(r => r.right)) - Math.min(...spread.map(r => r.left)) < W * 0.45) say('more than half the width is empty')
-  if (new Set(text.map(el => css(el).fontFamily)).size > 2) say('more than two kinds of lettering')
-  if (new Set(text.map(el => css(el).fontSize)).size > 8) say('more than eight sizes of lettering')
   return Object.entries(found).map(([what, where]) => what + ' (' + where.size + '): ' + [...where].slice(0, 4).join(' | '))
 }
 ```

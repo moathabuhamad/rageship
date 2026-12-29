@@ -9,7 +9,7 @@ Read `.rageship/CONTEXT.md` if there is one. The real files win over it, and not
 - **A question or a look** changes nothing. Do the job as they would, stopping before anything real is saved, sent or paid. Say what you found, worst first. If you built it, say so.
 - **A small edit** touches no rule, saved entry, access or money. Make it away from the live version, check it and what should stay the same, then show it.
 - **Something broke.** If real users are being hurt, protect them first. Otherwise see it happen on the version they saw before you edit. Fix the cause and leave a test that fails without the fix.
-- **Anything bigger** follows the steps below, along with sections 1 to 4 of the main page where they apply.
+- **Anything bigger** follows the steps below, along with sections 1 to 5 of the main page where they apply.
 
 ## A bigger change
 

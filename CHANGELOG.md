@@ -2,18 +2,24 @@
 
 ## 0.24.0
 
-- Replace 21 playbooks and a kit of note templates with one page and ten playbooks. The whole skill drops from about 21,900 words to about 8,500. A first version usually needs only the page, which is about 2,400, and the screen check.
+- Replace 21 playbooks and a kit of note templates with one page and ten playbooks. The whole skill drops from about 21,900 words to about 8,900. A first version usually needs only the page, which is about 2,900, and the screen check.
 - Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
-- This is still a working version. The [published test](evals/results/0.24.0.md) used an earlier copy, commit `cf0600b`. The three looks, the rival, the three helpers and the screen check came after it, and no sealed test covers them yet.
-- Show a sketch the creator can open within two or three minutes, with the one guess they should correct. It shows the main screen in three looks, each drawn from something they handle in that work. Say when the main job works so they can try it early.
+- This is still a working version. The [published test](evals/results/0.24.0.md) used an earlier copy, commit `cf0600b`. The design step, the rival, the three helpers and the screen check came after it, and no sealed test covers them yet.
+- Show a sketch the creator can open within two or three minutes, with the one guess they should correct. Say when the main job works so they can try it early.
+- Design the product before building it, the way a software team would. Compare the simplest stack that could do the job with the strongest other one, name the parts and what each one owns, and settle what the product keeps and what later changes must never touch. The design is half a page in the project's notes.
+- Tell the creator how it's built in three plain lines. They say what it's made with and why, which choice would be hardest to change and what would mean they've outgrown it. The engineer's word comes once in brackets.
+- Stop telling the agent how the product should look. In a [blind comparison](evals/results/0.24.0-practice.md#looks-by-eye) the owner preferred the plain builds. Colors, lettering and gaps now sit in one file so the look can change later.
 - Give one helper nothing but the creator's message and ten minutes to build the whole product too. Later a second helper, who saw neither one built, does the job in both without knowing which is which. The agent matches or beats whatever the other version does better. This writes about twice as many tokens as asking without RageShip.
 - Check from three sides at once to save time. While one helper compares, another tries to break the product and a third writes the tests, then breaks ten copies of the code to see whether the tests notice. Splitting the building of one small product between helpers took longer and used more tokens, so the skill no longer does that.
-- Run a [check in the browser](rageship/references/screens.md) on every main screen, at phone and laptop size. It finds cut-off words, faint text, uneven columns and other things that are easy to miss in a picture.
+- Run a [check in the browser](rageship/references/screens.md) on every main screen, at phone and laptop size. It finds cut-off words, faint text, a button alone on a second line and other things that are easy to miss in a picture.
 - Show a feature as the same screen without it and with it, and let the creator switch between choices in place.
 - When someone wants their own version of a professional program, such as “Create an AutoCAD clone”, learn the trade first. Find out how the work is done, what open products of that kind get right and which technology holds up on the hardest part, with helpers where the searching is long. Then build one whole job, compare its files with outside tools and have a fresh helper try it as someone switching from the named product.
 - Stop each trouble the creator named instead of only warning about it. A typing slip, an empty box or a setting nobody checked can't let it through either. When something it depends on is missing or unlikely, the product takes the safe side and says what would settle it.
 - Cut presses and typing in the busiest job. Check single items only where a mistake can't be taken back.
-- Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and show everything still owed in one place.
+- Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and show everything still owed in one place. An offer, a bill or a sheet on the wall carries everything the best in that trade put on theirs.
+- Show what a choice will do before it's saved, such as when an order will be ready and who it makes late. A new entry goes in the best place, not at the back of the list.
+- Start a figure the creator would have to look up at the usual one in their trade, marked as a guess until they confirm it.
+- Keep made-up entries and real ones apart. A pasted list or a saved copy always goes into the creator's own, each pasted line shows how it was read, and anyone typing into the made-up ones is told those won't be kept.
 - Leave every product decision to the creator. If they want a login page, it's in the first version and works for real. Health, children's and money records are theirs to keep. Only a part that takes card numbers itself or could injure someone is held back until someone qualified has checked it.
 - Run on the devices people named from the first day, with their own information. Earlier versions kept that for launch.
 - Follow a change through. What was worked out from it updates, and a yes that relied on it is asked again. An agreed price stays.

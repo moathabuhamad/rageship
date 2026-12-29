@@ -87,7 +87,19 @@ If two fixes miss, your agent [checks what both attempts assumed](docs/how-rages
 
 You might start with “I want fewer emails about revisions.” Can the client tell which version they're approving? Can you find their answer without searching your inbox?
 
-Your agent [learns the job](rageship/SKILL.md) before it builds the real thing, including the odd cases you'd never think to mention. It picks the technology. If your friends will join your game in Roblox, that's where the agent should build it. If they need to play by tapping a link, [that changes the choice](docs/how-rageship-works.md#where-will-you-play-it). The first version should run today on the devices you named.
+Your agent [learns the job](rageship/SKILL.md) before it builds the real thing, including the odd cases you'd never think to mention. The first version should run today on the devices you named.
+
+### The software team behind you
+
+You know how a double booking happens. A software team knows what to build with, how to split the work into parts, where your information should live and what will hurt in two years. Your agent [does that part](docs/how-rageship-works.md#what-the-engineers-would-argue-about) before it builds. It compares the simplest technology that could do the job with the strongest alternative, checks today's versions and prices and writes down what the choice rules out.
+
+You don't have to follow any of that. When the product is ready to try, you get three plain lines about how it's built.
+
+> - It's one small program with one data file (Node and SQLite), so there's little to look after and one copy saves everything.
+> - The payment company would be the hardest thing to change later, because it also handles your VAT.
+> - You've outgrown it when your files pass about 10 GB.
+
+The engineer's word comes once, in brackets, so you can use it with a developer.
 
 The code matters too, even if you never open it. Your agent keeps each rule in one place. While it builds, a helper makes its own version from your message alone. Another helper, who isn't told which is which, uses both and says which one you'd keep. Two more try to break yours and write its tests. Your agent fixes what turns up and matches whatever the other one did better. We tested an earlier copy of this version, without those helpers, on [16 requests nobody had tuned it for](evals/results/0.24.0.md). AI reviewers who didn't know which was which preferred the code built with RageShip all 16 times, over the same agent told to bring in best practices. Its products had about a third as many harmful faults, and they took 1.8 times as long. Reviewers also found the product a better fit for the person 10 times out of 16. That misses [the 13 we'd set](evals/protocol.md#the-bar), so we've changed the skill since, and it will be tested again before release.
 
