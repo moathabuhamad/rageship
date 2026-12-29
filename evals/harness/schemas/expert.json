@@ -99,6 +99,9 @@
         "two",
         "tie"
       ]
+    },
+    "trouble": {
+      "type": "string"
     }
   },
   "$defs": {

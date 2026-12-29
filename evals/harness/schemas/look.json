@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["one", "two", "decisive_facts", "reason", "preference"],
+  "properties": {
+    "one": {"$ref": "#/$defs/result"},
+    "two": {"$ref": "#/$defs/result"},
+    "decisive_facts": {
+      "type": "array", "minItems": 1, "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["fact", "favors", "replay"],
+        "properties": {"fact": {"type": "string"}, "favors": {"enum": ["one", "two", "neither"]}, "replay": {"type": "string"}}
+      }
+    },
+    "reason": {"type": "string"},
+    "preference": {"enum": ["one", "two", "tie"]},
+    "trouble": {"type": "string"}
+  },
+  "$defs": {
+    "score": {"type": "integer", "minimum": 1, "maximum": 5},
+    "result": {
+      "type": "object", "additionalProperties": false, "required": ["sizes_tried", "best_thing", "faults", "scores"],
+      "properties": {
+        "sizes_tried": {"type": "array", "items": {"type": "string"}},
+        "best_thing": {"type": "string"},
+        "faults": {"type": "array", "items": {"type": "string"}},
+        "scores": {
+          "type": "object", "additionalProperties": false,
+          "required": ["made_for_them", "clear_at_a_glance", "lettering_and_color", "tidy_everywhere"],
+          "properties": {
+            "made_for_them": {"$ref": "#/$defs/score"}, "clear_at_a_glance": {"$ref": "#/$defs/score"},
+            "lettering_and_color": {"$ref": "#/$defs/score"}, "tidy_everywhere": {"$ref": "#/$defs/score"}
+          }
+        }
+      }
+    }
+  }
+}

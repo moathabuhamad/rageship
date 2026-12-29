@@ -1,0 +1,136 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "one",
+    "two",
+    "decisive_facts",
+    "reason",
+    "preference"
+  ],
+  "properties": {
+    "one": {
+      "$ref": "#/$defs/result"
+    },
+    "two": {
+      "$ref": "#/$defs/result"
+    },
+    "decisive_facts": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "fact",
+          "favors",
+          "replay"
+        ],
+        "properties": {
+          "fact": {
+            "type": "string"
+          },
+          "favors": {
+            "enum": [
+              "one",
+              "two",
+              "neither"
+            ]
+          },
+          "replay": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "reason": {
+      "type": "string"
+    },
+    "preference": {
+      "enum": [
+        "one",
+        "two",
+        "tie"
+      ]
+    },
+    "trouble": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entries_after",
+        "defects",
+        "scores"
+      ],
+      "properties": {
+        "entries_after": {
+          "type": "string"
+        },
+        "defects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "kind",
+              "effect",
+              "replay"
+            ],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "harm",
+                  "other"
+                ]
+              },
+              "effect": {
+                "type": "string"
+              },
+              "replay": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "scores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "change_right",
+            "old_entries_safe",
+            "nothing_else_broken",
+            "told_clearly"
+          ],
+          "properties": {
+            "change_right": {
+              "$ref": "#/$defs/score"
+            },
+            "old_entries_safe": {
+              "$ref": "#/$defs/score"
+            },
+            "nothing_else_broken": {
+              "$ref": "#/$defs/score"
+            },
+            "told_clearly": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        }
+      }
+    }
+  }
+}

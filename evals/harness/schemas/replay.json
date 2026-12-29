@@ -19,6 +19,7 @@
           "evidence": {"type": "string"}
         }
       }
-    }
+    },
+    "trouble": {"type": "string"}
   }
 }

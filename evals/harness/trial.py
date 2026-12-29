@@ -33,7 +33,7 @@ SKILL = REPOSITORY / "rageship"
 # Sessions can use the web, so `count` lists any whose log mentions this.
 ADDRESS = "moathabuhamad/rageship"
 ARMS = ("none", "skill")
-QUESTIONS = ("code", "creator", "expert")
+QUESTIONS = ("code", "creator", "expert", "look")
 # What someone without the skill could simply add. It's a harder rival than the bare request.
 SENTENCE = "Bring in the best practices for whatever I'm building."
 TOOLS = "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch,Skill"
@@ -217,7 +217,8 @@ def build(case, arm, skill, runs):
     if arm == "skill":
         shutil.copytree(skill, project / ".claude/skills/rageship")
         message = f"/rageship {case['message']}"
-    system = (HERE / "prompts/builder.md").read_text().replace("{{PORTS}}", take_ports()).strip()
+    told = {"PORTS": take_ports(), "LIMIT": str(BUILD_LIMIT // 60)}
+    system = fill((HERE / "prompts/builder.md").read_text(), told).strip()
     record = session(project, "/home/creator/project", message, system, place / "log.jsonl", BUILD_LIMIT, BUILD_TOOLS)
     record["skill"] = skill_hash(skill) if arm == "skill" else None
     record["request"] = case["message"]
@@ -291,7 +292,9 @@ def judging_folder(case, order, folder, runs):
 def ask(folder, prompt, log, schema, model=None):
     system = (
         f"Other programs share this computer. Use a network port from {take_ports()} wherever you can choose one, "
-        "and check that what answers is the copy you started. Stop everything you started before you finish."
+        "and check that what answers is the copy you started. Stop everything you started before you finish. "
+        f"This session ends after {JUDGE_LIMIT // 60} minutes, and only an answer given before then counts. `date` shows the time. "
+        "If this computer, these copies or the task itself got in your way, say how in `trouble`."
     )
     extra = ["--disable-slash-commands", "--json-schema", (HERE / f"schemas/{schema}.json").read_text()]
     if model:
@@ -367,6 +370,23 @@ def gather_claims(case, runs):
     return [(seat, {"id": f"c{number}", **entry}) for number, (seat, entry) in enumerate(claims, 1)]
 
 
+def planted_faults(case, runs):
+    """The code judges' fault lists, with ONE as the project without the skill, so their counts can be checked."""
+    lists = []
+    for seat, record in seats(case, runs):
+        if seat.startswith("code"):
+            order = record["order"]
+            place = dict(zip(order, ("one", "two")))
+            faults = capital_names(record["answer"])["faults"]
+            lists.append(
+                [
+                    {"fault": in_order(f["fault"], order), "one": f[place["none"]]["result"], "two": f[place["skill"]]["result"]}
+                    for f in faults
+                ]
+            )
+    return lists
+
+
 def replay(case, runs):
     place = runs / case["id"] / "replay"
     if (place / "answer.json").exists():
@@ -376,6 +396,7 @@ def replay(case, runs):
     values = judging_folder(case, ARMS, folder, runs)
     claims = gather_claims(case, runs)
     (folder / "scratch/claims.json").write_text(json.dumps([entry for _, entry in claims], indent=2))
+    (folder / "scratch/faults.json").write_text(json.dumps(planted_faults(case, runs), indent=2))
     for name in ("one", "two"):
         (folder / f"scratch/reply-{name}.txt").write_text(values[f"REPLY_{name.upper()}"])
     record = ask(folder, fill((HERE / "prompts/replay.md").read_text(), values), place / "log.jsonl", "replay")
@@ -529,6 +550,10 @@ def count(cases, runs):
     for role, models in roles.items():
         print(role, sorted(models))
     print("sessions that mention this repository's address:", mentions or "none")
+    for path in sorted(path for case in cases for path in (runs / case["id"]).glob("*/**/answer.json")):
+        trouble = json.loads(path.read_text())["answer"].get("trouble")
+        if trouble:
+            print(f"trouble in {path.parent.relative_to(runs)}: {trouble}")
 
 
 def main():

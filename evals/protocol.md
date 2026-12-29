@@ -85,6 +85,7 @@ A miss here doesn't undo a pass on the everyday cases, and a pass here doesn't m
 
 ### After attempt 1
 
+- **29 December 2026. Small changes to the script and prompts before attempt 2.** Every session is now told how long it has, builders and judges alike. Judges can say what got in their way, such as a broken copy. The replay session gets the full list of planted faults, because in attempt 1 it couldn't repeat a judge's count without it. Two new judges, one for [looks](harness/prompts/judge-look.md) and one for [a later change](harness/prompts/judge-change.md), are for practice only and don't count in an attempt. The script doesn't start the second one yet. The bar stays the same.
 - **27 December 2026. New everyday cases, and the ambitious set waits.** Attempt 1 passed on code and failed on fit, so sets 1 and 2 are published and become practice. A separate session that had seen neither the skill nor this repository wrote sets 4 and 5, from the same instructions as sets 1 and 2 with more subjects to avoid. No build has started on set 3. It will be used once, with the version of the skill frozen for attempt 2, and its bar stays the same.
 
 ### Before the first proof build
