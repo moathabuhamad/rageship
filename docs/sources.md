@@ -12,9 +12,12 @@ These sources shaped [RageShip's instructions](../rageship/SKILL.md). Each line 
 
 ## Skills and agents
 
-- The [Agent Skills specification](https://agentskills.io/specification) and [Anthropic's skill authoring guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) informed one short page that links straight to each playbook.
-- [Anthropic on context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) informed opening a playbook only when its situation comes up.
-- Vercel's [comparison of skills with project instructions](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) informed the line in a project's agent instructions that sends later changes back to RageShip.
+- The [Agent Skills specification](https://agentskills.io/specification) and [Anthropic's skill authoring guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) informed one short page that links straight to each role, ready-made templates for anything with a fixed shape and saying when to open each page.
+- Claude Code's pages on [skills](https://code.claude.com/docs/en/skills) and [project instructions](https://code.claude.com/docs/en/memory), and Codex's page on [building skills](https://learn.chatgpt.com/docs/build-skills), informed where each instruction sits, so it survives a long chat and a new one.
+- [Superpowers](https://github.com/obra/superpowers/tree/522986d) by Jesse Vincent informed writing what to do instead of what to avoid, and describing when to use the skill without retelling its steps.
+- The [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD/tree/2047f07) is another take on a team of named roles. Its writing on [project context](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07/docs/existing-codebases/theory-of-project-context.md) informed keeping only what the code can't say. In RageShip the agent picks the role, so the creator never has to.
+- [Anthropic on context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) informed opening a page only when a message needs it.
+- Vercel's [comparison of skills with project instructions](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) informed the block in a project's agent instructions that sends later changes back to RageShip.
 - [Anthropic's orchestrator and workers pattern](https://www.anthropic.com/research/building-effective-agents) informed giving helpers separate pieces and checking the combined product.
 - The [pstack playbooks](https://github.com/cursor/plugins/tree/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills) informed setting one reading of a request against another and questioning what two failed fixes both assumed.
 - [AWS Labs AI-DLC workflows](https://github.com/awslabs/aidlc-workflows/tree/4657db72b82efefc7c00f58254fc0bc545a546fa) informed running the existing checks before a change, settling wishes that clash and asking once whether to save a correction.
@@ -23,14 +26,14 @@ These sources shaped [RageShip's instructions](../rageship/SKILL.md). Each line 
 - [Ponytail](https://github.com/dietrichgebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67) informed the order to try before writing new code, and rules written as steps instead of advice.
 - [How to be more ambitious](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) by Felix Rieseberg informed going deeper than the request, not wider.
 
-- Anthropic's [harness for long-running apps](https://www.anthropic.com/engineering/harness-design-long-running-apps) and [compiler built by a team of agents](https://www.anthropic.com/engineering/building-c-compiler) informed the professional playbook. They cover a separate tester with a fixed list of checks and comparing results with an outside program.
+- Anthropic's [harness for long-running apps](https://www.anthropic.com/engineering/harness-design-long-running-apps) and [compiler built by a team of agents](https://www.anthropic.com/engineering/building-c-compiler) informed the parts about professional programs. They cover a separate tester with a fixed list of checks and comparing results with an outside program.
 
 ## Project notes
 
-- [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) and its [paper](https://arxiv.org/abs/2603.16021) by Jake Van Clief and David McDermott inspired the notes RageShip leaves in a project, in `.rageship/CONTEXT.md`.
+- [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) and its [paper](https://arxiv.org/abs/2603.16021) by Jake Van Clief and David McDermott inspired the notes RageShip leaves in a project, in `.rageship/CONTEXT.md`, and giving each fact one home.
 - [ICM Architect](https://github.com/RinDig/icm-architect/tree/8bc2f5610d3843b3ffa31a142effe6b6337fef3c) informed the handover test, which runs a clean copy of a project using only its README.
-- [Harness engineering](https://openai.com/index/harness-engineering/) from OpenAI informed keeping what the next session needs inside the project.
-- [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) from Anthropic informed reading the notes first and never dropping a rule's test to make the code smaller.
+- [Harness engineering](https://openai.com/index/harness-engineering/) from OpenAI informed keeping what the next session needs inside the project, and a test that stops parts from depending on each other the wrong way.
+- [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) from Anthropic informed running the tests before building on anything, saving after each piece and never dropping a rule's test to make the code smaller.
 
 ## Quality and release
 

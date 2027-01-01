@@ -6,7 +6,7 @@ This page is for developers who install or audit the skill. [How RageShip works]
 
 ## What RageShip is
 
-RageShip is an [Agent Skill](https://agentskills.io/specification). It's eleven Markdown files that tell a coding agent how to build, change and launch software with someone who doesn't write it. It has no hooks, servers or binaries. The only code is one short check in [`screens.md`](../rageship/references/screens.md), which reads the open page in the agent's own browser and changes nothing.
+RageShip is an [Agent Skill](https://agentskills.io/specification). It's ten Markdown files that tell a coding agent how to build, change and launch software with someone who doesn't write it. It has no hooks, servers or binaries. Two files carry a block of code for the agent to copy. The [screen check](../rageship/references/screen-check.md) reads the open page in the agent's own browser and changes nothing. The drawing in [`project-memory.md`](../rageship/references/project-memory.md) is one HTML page that draws the product from a short list of facts, works offline and loads nothing from elsewhere.
 
 The agent decides how to follow the instructions. RageShip can't stop a tool call. Read every “never” and “ask first” as guidance to the model, and put hard limits in the host and the project using [these controls](#controls-to-add-around-it).
 
@@ -14,47 +14,57 @@ The agent decides how to follow the instructions. RageShip can't stop a tool cal
 
 ```text
 rageship/
-├── SKILL.md       the whole job, from the request to the handover
-└── references/    ten playbooks, opened only when their moment comes
+├── SKILL.md       the project manager, for every message
+└── references/    seven roles, the project memory and the screen check
 ```
 
-Only `SKILL.md` links to the playbooks.
+Only `SKILL.md` links to the other pages.
 
 ## What loads when
 
-The host loads `SKILL.md` when it selects the skill or someone calls it by name. For most first versions that page is enough. The professional page is named near the top because it changes the first step, and the screens page is named where the agent decides the product is ready to try. The rest are in a table at the end, and the agent opens only the pages whose row fits.
+The host loads `SKILL.md` when it selects the skill or someone calls it by name. It holds five steps that apply to every message, the order of a first version and the list of things that always wait for a yes. The agent opens the other pages by this table.
 
-| When | Playbook |
+| When | Page |
 | --- | --- |
-| The creator wants their own version of a program people use all day at work, such as a drawing program or a spreadsheet | [professional](../rageship/references/professional.md) |
-| The product has a screen, before the agent calls it ready to try | [screens](../rageship/references/screens.md) |
-| The creator wants a login, the product takes card payments, a mistake in it could injure someone, or other people's information can be reached online or on someone else's device | [security](../rageship/references/security.md) |
-| Two devices for the same work, several people sharing it, or customers booking or buying online | [sharing](../rageship/references/sharing.md) |
-| The creator wants to compare looks, rules or features, or can't say how it should look | [choices](../rageship/references/choices.md) |
-| Words, a sketch or a correction that could mean different things | [interpretation](../rageship/references/interpretation.md) |
-| The product already exists, or the creator says Try, Keep, Stop or undo | [changes](../rageship/references/changes.md) |
-| A second failed fix, a fault that came back, slowness or trouble for real users | [repair](../rageship/references/repair.md) |
-| It's about to be published, it's already live, or it will send, charge or change files by itself | [release](../rageship/references/release.md) |
-| Work goes to a helper or a team | [handoff](../rageship/references/handoff.md) |
+| A new product, or more than one new idea in a message | [pre-sales](../rageship/references/pre-sales.md) |
+| A new product, a rule of the creator's trade, or something that leaves their hands, such as an offer or a bill | [trade-expert](../rageship/references/trade-expert.md) |
+| A new screen, a choice to compare, or a creator who can't say what they want | [designer](../rageship/references/designer.md) |
+| A new product or part, several people or devices, a login, payments, an outside service, or a product with no drawing | [solution-architect](../rageship/references/solution-architect.md) |
+| New code, or a change to a rule or to what's kept | [software-architect](../rageship/references/software-architect.md) |
+| A change to a rule, saving, money or access, a fault, slowness, or a fix that missed | [qa-lead](../rageship/references/qa-lead.md) |
+| It's going online, it's already live, it will run by itself, or someone else takes it over | [devops](../rageship/references/devops.md) |
+| The drawing, the notes or the project's instructions are missing | [project-memory](../rageship/references/project-memory.md) |
+| The product has a screen, before the agent calls it ready | [screen-check](../rageship/references/screen-check.md) |
 
-A shop with customer accounts would open security and sharing. A flip book for one person may open nothing else. What actually gets read depends on the agent and the host.
+`SKILL.md` is about 1,750 words. A first version with a database opens most of the table, about 7,000 words in all, and around 1,000 of those are the drawing's code. A change of wording opens nothing. What actually gets read depends on the agent and the host.
+
+The roles are pages, not separate agents. One agent reads the ones it needs and does the work. A second agent comes in before a launch, for anything that takes money or opens other people's details, and for a version of a professional program. It gets the product, the request, the drawing and ten minutes, and it changes nothing.
+
+### When a chat gets long
+
+Hosts condense a long chat, and that decides where instructions have to sit.
+
+- After Claude Code condenses a chat, it [brings back the first 5,000 tokens](https://code.claude.com/docs/en/skills) of a skill that was in use. `SKILL.md` is well under that. Pages from `references/` aren't brought back, so the skill tells the agent to open a page again when it has dropped out of view.
+- Since version 0.176.0, Codex CLI [shows the model only a skill's name and location](https://learn.chatgpt.com/docs/build-skills) at first, without its description. A new chat may not think of RageShip by itself. The block in the project's own instructions covers that, so the agent writes it before the first line of code.
+- Claude Code reads `AGENTS.md` [only when there's no `CLAUDE.md`](https://code.claude.com/docs/en/memory). The agent puts the block where the host will really read it.
 
 ## Records written in the creator's project
 
-A first version leaves three things behind, and a professional product four.
+Each fact has one home. The [project memory page](../rageship/references/project-memory.md) has each of these ready to fill in.
 
-| Record | For | Holds |
+| Record | Answers | Read |
 | --- | --- | --- |
-| `README.md` | The next developer | How to run it and check it, what each part does and where the rules live |
-| `.rageship/CONTEXT.md` | The next session | How it's designed and why, what the creator decided, what the agent guessed, what's unchecked and the question still open |
-| `.rageship/FIELD.md`, for a professional product | The next session | What the trade expects, each technology choice with its reason, the checks and how the product compares |
-| One line in the project's agent instructions | Any agent that opens the project | Sends later changes to RageShip and to the notes |
+| A block in the project's agent instructions, under 15 lines | How to run and check it, what must never happen, and to use RageShip for every request | Always loaded |
+| `Drawing.html` | What it is, its parts and rules, what's hard to change and which stage it's in | At the start of a chat |
+| `.rageship/CONTEXT.md` | Why it's like that, what the creator decided, what's a guess, what's unchecked and the open question | Before a change that doesn't simply fit |
+| `README.md` | How to run, check and release it, and where the main things are | By a developer |
+| `.rageship/FIELD.md`, only for a professional program | About twenty checks from the trade, and how the product compares | While building and testing |
 
-The notes stay at about a page. As the project changes, they also say what must never go wrong, how to open this version and the last kept one, and what's pretend or known to be wrong. When the creator changes their mind, the agent edits the line that holds the decision and dates it.
+The agent writes these as it goes, because a chat can stop at any point. The notes stay at about a page. When the creator changes their mind, the agent edits the line that holds the decision and dates it. File lists and summaries of the code are left out, because those go stale first. A mistake that happened twice becomes a test, or one line in the block if no test can catch it.
 
 After a launch, the README gains one “Live” section. It has the address, whose accounts are used, the cost, how to release, go back and restore, and who gets told when it breaks. A step is written down only once it has worked.
 
-Before a move to a team, the README also covers why the main choices were made, where a usual change goes and what launch would swap out. The handover lists every account with who owns it and who can give access.
+Before a move to a team, the handover lists every account with who owns it and who can give access.
 
 Three rules help in an audit.
 
@@ -96,11 +106,13 @@ These instructions shape the choice.
 - If there's a login, the part that handles passwords comes from a maintained service or library. The agent reads its current official docs first.
 - For hosting, the agent recommends one place with today's official price and prefers one the creator already owns. The creator picks.
 
-The choice goes into `.rageship/CONTEXT.md` under Design, with the reason, what it rules out and what would make the project move on. The parts and the information they keep are described there too, in half a page at most. The creator hears three plain lines of it.
+The reason, what the choice rules out and what would make the project move on go into `.rageship/CONTEXT.md` under Design, with the parts and the information they keep, in half a page at most. The creator sees the same design as a drawing, in plain words.
+
+A choice that's hard to undo waits for the creator's answer. That covers where the information lives, who gets in, how money moves and a service the product will depend on. The question is about what each answer means for them, and the agent still picks the tools.
 
 Some requirements hold whatever the tools are. Start a code review there.
 
-- Parts depend on each other one way. Each rule lives in one place, apart from the screens and the saving. A practice copy uses those same rules.
+- Parts depend on each other one way, and one test fails when they don't. Each rule lives in one place, apart from the screens and the saving. A practice copy uses those same rules.
 - Whatever is closed, paid or given to someone keeps its result and its terms when a rule or price changes later.
 - Saved information carries the version that wrote it, with a tested step that brings older ones up to date. One unreadable record doesn't stop the product from opening.
 - Every change goes through one way in that checks it, saves it and can undo it.
@@ -117,7 +129,7 @@ What has to happen depends on what the product holds and does.
 | What goes online | Before asking the creator for a yes |
 | --- | --- |
 | Nothing personal in it | Check the files, the links and the rights to anything used. Know how to take it down. |
-| Accounts, bookings, sales or other people's details | Also rehearse on a private copy in the same place, try it as someone who should be refused and restore a saved copy once. |
+| Accounts, bookings, sales or other people's details | Also rehearse on a private copy in the same place, have a second agent try to get what it shouldn't and restore a saved copy once. |
 | Something that could injure someone, or that takes card numbers directly | That one part stays in test mode until someone qualified has looked at it. The rest can go ahead. |
 
 Records about health, children or money can be kept and shared if the creator wants that. The agent says that rules may apply where they are and that it hasn't checked the law.
@@ -151,8 +163,9 @@ Anything that sends, charges or changes files by itself is built and tried on co
 | If the agent doesn't have | What to expect |
 | --- | --- |
 | Web search | It works without looking up the trade first. Facts it couldn't confirm are marked where they belong. |
-| Helpers | The agent that built it also tries it on a bad day, and there's no second version to compare it with. With helpers, one builds a rival from the creator's message. Later one tries both without knowing which is which, one tries to break the product and one writes the tests. That costs about twice the tokens of asking without RageShip. |
+| Helpers | The agent goes through the second QA lead's brief itself and says that nobody else has checked it. Everything else works the same. |
 | Version history | It makes a dated copy before any change. The creator's entries get copied either way, because version history often leaves them out. |
+| Long chats without losing the start | It opens a page again when it has dropped out of view. If it stops following the skill, call it by name again. |
 | A browser or the target device | Screens go unchecked, and the reply and the notes should say so. |
 | Access to the real service | It runs against a stand-in and says it hasn't run on the real one. |
 | Monitoring | Nobody is watching between sessions, and it says so. |
@@ -174,7 +187,7 @@ CI runs [`scripts/validate.py`](../scripts/validate.py) on every push and pull r
 - There's one skill, with a valid name and description, and its version has a heading in the changelog.
 - `SKILL.md` is under 500 lines.
 - The skill folder holds only Markdown, and its links stay inside the folder.
-- Every playbook is linked from `SKILL.md` and from no other installed file.
+- Every page in `references/` is linked from `SKILL.md` and from no other installed file.
 - Local Markdown links across the repository resolve.
 
 It doesn't check external links, heading anchors or how an agent behaves. The [trials](https://github.com/moathabuhamad/rageship-evals) look at behavior. They run by hand, outside the installed skill. Read their limits before you quote a result.
@@ -188,7 +201,7 @@ It doesn't check external links, heading anchors or how an agent behaves. The [t
 
 Follow the [installation steps](../README.md#install). For a fresh Claude Code project, create `.claude/skills/` first. Some CLI versions skip the Claude Code link without it, even if Codex installs.
 
-**Check each host separately.** From each path above, confirm that `SKILL.md` and the ten files in `references/` are readable. The Claude Code folder may link to the shared copy. Reopen the project if the agent doesn't see the skill. Then type `$rageship` in Codex or `/rageship` in Claude Code and ask it to explain the difference between Try and Keep without changing any files. Hosts differ in how they match a request to a skill, so call it by name the first time.
+**Check each host separately.** From each path above, confirm that `SKILL.md` and the nine files in `references/` are readable. The Claude Code folder may link to the shared copy. Reopen the project if the agent doesn't see the skill. Then type `$rageship` in Codex or `/rageship` in Claude Code and ask it to explain the difference between Try and Keep without changing any files. Hosts differ in how they match a request to a skill, so call it by name the first time.
 
 | Installed with | Update this project | Remove from this project |
 | --- | --- | --- |

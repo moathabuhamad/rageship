@@ -2,32 +2,45 @@
 
 ## 0.24.0
 
-- Replace 21 playbooks and a kit of note templates with one page and ten playbooks. The whole skill drops from about 21,900 words to about 8,900. A first version usually needs only the page, which is about 2,900, and the screen check.
-- Start from what a good agent does when it's asked to bring in the best practices, then add only what practice builds showed it tends to miss.
-- This is still a working version. The [published test](evals/results/0.24.0.md) used an earlier copy, commit `cf0600b`. The design step, the rival, the three helpers and the screen check came after it, and no sealed test covers them yet.
-- Show a sketch the creator can open within two or three minutes, with the one guess they should correct. Say when the main job works so they can try it early.
-- Design the product before building it, the way a software team would. Compare the simplest stack that could do the job with the strongest other one, name the parts and what each one owns, and settle what the product keeps and what later changes must never touch. The design is half a page in the project's notes.
-- Tell the creator how it's built in three plain lines. They say what it's made with and why, which choice would be hardest to change and what would mean they've outgrown it. The engineer's word comes once in brackets.
-- Stop telling the agent how the product should look. In a [blind comparison](evals/results/0.24.0-practice.md#looks-by-eye) the owner preferred the plain builds. Colors, lettering and gaps now sit in one file so the look can change later.
-- Give one helper nothing but the creator's message and ten minutes to build the whole product too. Later a second helper, who saw neither one built, does the job in both without knowing which is which. The agent matches or beats whatever the other version does better. This writes about twice as many tokens as asking without RageShip.
-- Check from three sides at once to save time. While one helper compares, another tries to break the product and a third writes the tests, then breaks ten copies of the code to see whether the tests notice. Splitting the building of one small product between helpers took longer and used more tokens, so the skill no longer does that.
-- Run a [check in the browser](rageship/references/screens.md) on every main screen, at phone and laptop size. It finds cut-off words, faint text, a button alone on a second line and other things that are easy to miss in a picture.
-- Show a feature as the same screen without it and with it, and let the creator switch between choices in place.
-- When someone wants their own version of a professional program, such as “Create an AutoCAD clone”, learn the trade first. Find out how the work is done, what open products of that kind get right and which technology holds up on the hardest part, with helpers where the searching is long. Then build one whole job, compare its files with outside tools and have a fresh helper try it as someone switching from the named product.
-- Stop each trouble the creator named instead of only warning about it. A typing slip, an empty box or a setting nobody checked can't let it through either. When something it depends on is missing or unlikely, the product takes the safe side and says what would settle it.
-- Cut presses and typing in the busiest job. Check single items only where a mistake can't be taken back.
-- Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and show everything still owed in one place. An offer, a bill or a sheet on the wall carries everything the best in that trade put on theirs.
-- Show what a choice will do before it's saved, such as when an order will be ready and who it makes late. A new entry goes in the best place, not at the back of the list.
-- Start a figure the creator would have to look up at the usual one in their trade, marked as a guess until they confirm it.
-- Keep made-up entries and real ones apart. A pasted list or a saved copy always goes into the creator's own, each pasted line shows how it was read, and anyone typing into the made-up ones is told those won't be kept.
-- Leave every product decision to the creator. If they want a login page, it's in the first version and works for real. Health, children's and money records are theirs to keep. Only a part that takes card numbers itself or could injure someone is held back until someone qualified has checked it.
-- Run on the devices people named from the first day, with their own information. Earlier versions kept that for launch.
-- Follow a change through. What was worked out from it updates, and a yes that relied on it is asked again. An agreed price stays.
-- Question slips as they happen, check a typed answer as strictly as a picked one and never cut or guess in silence. Mark what came from an old list as unchecked until someone confirms it.
-- Write the least code that does the whole job, in small files that a formatter keeps readable. Aim for about 2,000 lines in a first version and offer what was left out in the reply. Tests press the real screens.
-- Make the product readable and usable for everyone who needs it.
-- Keep a copy before any change to an existing product. A question or a look changes nothing.
-- Leave a README and one short notes file. Projects that already have more records under `.rageship/` keep using them.
+**This shape has no test results yet.** The [published test](evals/results/0.24.0.md) used commit `cf0600b`, and the [practice results](evals/results/0.24.0-practice.md) used later copies. Both had a different flow.
+
+### The team
+
+- Bring a software team's roles into the chat. Your agent is the project manager. It opens the page for pre-sales, the trade expert, the designer, the solution architect, the software architect, the QA lead or DevOps when a message needs one. Each role leaves something that can be checked.
+- Follow the same five steps for every message. Hear what it means, hold it against the drawing, bring in who it needs, build and check it, then reply. Earlier versions put most of their weight on the first build.
+- Keep one drawing of the product for life, in `Drawing.html`. It shows the parts, what passes between them, the rules, what's hard to change and the stage it's in. It opens offline, on a phone too, and the agent changes only the facts at the top.
+- Build what fits the drawing straight away. Redraw first when a part or a rule changes. Ask one question, with a recommendation, only when the choice is hard to undo.
+- Say so before building something that will hurt later. If the creator still wants it, build it and note it on the drawing, unless it breaks a safeguard.
+- Say which stage the work is in and teach one thing worth learning in most replies, with the engineer's word once in brackets.
+- Bring in a second agent that hasn't seen the work before a launch, and for anything that takes money or opens other people's details. It tries to break the product and changes nothing.
+- Drop the helper that built its own version from the same message, the one that compared the two and the one that wrote the tests. They added time and tokens, and nobody hiring a software company would expect them.
+
+### What the project remembers
+
+- Give each fact one home. The project's own instructions say how to run it and what must never happen, the drawing says what it is, one page of notes says why, and the README is for developers.
+- Write the lines in the project's instructions before the first code. Some hosts no longer show the model a skill's description, so a new chat may not think of RageShip without them.
+- Keep the page every message needs short, at about 1,750 words, and tell the agent to open a role's page again when a long chat has pushed it out of view.
+- Turn a mistake that happened twice into a test. Add a test that fails when one part uses another that it shouldn't.
+- Keep using older records under `.rageship/` where a project has them.
+
+### The product
+
+- Start from what a good agent does when it's asked to bring in the best practices, then add what practice builds showed it tends to miss. The whole skill drops from about 21,900 words to about 8,900.
+- Compare the simplest stack that could do the job with the strongest other one, and settle what the product keeps and what later changes must never touch, before building.
+- Let the creator try the main job as soon as it works, before the tests are written.
+- Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and put everything on an offer, a bill or a sheet that the best in the trade put on theirs.
+- Stop each trouble the creator named instead of only warning about it. When something it depends on is missing or unlikely, the product takes the safe side and says what would settle it.
+- Show what a choice will do before it's saved, such as when an order will be ready and who it makes late.
+- Keep made-up entries and real ones apart. A pasted list shows how each line was read before it counts.
+- Run a [check in the browser](rageship/references/screen-check.md) on every main screen, at phone and laptop size.
+- Stop telling the agent how the product should look. In a [blind comparison](evals/results/0.24.0-practice.md#looks-by-eye) the owner preferred the plain builds. Colors, lettering and gaps sit in one file so the look can change later.
+- Leave every product decision to the creator. If they want a login page, it's in the first version and works for real. Only a part that takes card numbers itself or could injure someone is held back until someone qualified has checked it.
+- Run on the devices people named from the first day, with their own information.
+- Write the least code that does the whole job. Aim for about 2,000 lines in a first version and offer what was left out.
+- When someone wants their own version of a professional program, such as “Create an AutoCAD clone”, learn how the work is done, study open products of that kind, try the technology on the hardest part, then build one whole job and have a second agent try it as someone switching from the named product.
+
+### Testing
+
 - Compare RageShip with a [one-sentence request for best practices](evals/protocol.md) instead of a bare request, with the bar set in advance. Correct the published 0.23.0 comparison.
 
 ## 0.23.0

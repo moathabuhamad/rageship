@@ -8,7 +8,9 @@
 
 RageShip helps your coding agent build software with you, even if you've never written code. In this example, you could draw a bouncing ball, add a few frames and press Play. Maybe the last drawing gets in the way. Tell your agent to make it fainter.
 
-You can work out what you like by trying it. Your agent handles the engineering, from getting the drawings to move to making sure you can [open them again tomorrow](docs/how-rageship-works.md#what-finish-it-tomorrow-means). You decide what goes live.
+You can work out what you like by trying it. The engineering is handled for you, from getting the drawings to move to making sure you can [open them again tomorrow](docs/how-rageship-works.md#what-finish-it-tomorrow-means). You decide what goes live.
+
+A founder who hires a software company gets people who ask what the trouble is, draw the plan, know the trade, write the code and try to break it. Someone prompting alone gets none of them. RageShip [brings those roles into your chat](#the-team-in-your-chat), one at a time, when your message needs them.
 
 RageShip is one [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. Bring an existing project or start in an empty folder.
 
@@ -26,7 +28,7 @@ for this project. Check that you can use it here. Keep my other
 project instructions intact.
 ```
 
-For the first request, type `$rageship` in Codex or `/rageship` in Claude Code, then describe your idea. After that, talk normally. If your agent misses the skill in a new session, call it by name again.
+For the first request, type `$rageship` in Codex or `/rageship` in Claude Code, then describe your idea. After that, talk normally. RageShip leaves a few lines in your project that tell your agent to keep using it. If a new session misses it anyway, call it by name again.
 
 <details>
 <summary>Install it yourself</summary>
@@ -83,50 +85,70 @@ Rageprompting is what happens on the third try. You asked for one change, the ag
 
 If two fixes miss, your agent [checks what both attempts assumed](docs/how-rageship-works.md#when-a-fix-keeps-missing). It can [save a test for the next change](docs/technical-reference.md#how-a-correction-survives-the-next-change) so the car keeps drifting the way you like.
 
-## What your agent needs to figure out
+## The team in your chat
 
-You might start with “I want fewer emails about revisions.” Can the client tell which version they're approving? Can you find their answer without searching your inbox?
+One agent does the work. RageShip tells it whose job it's doing, and each job has to leave something you can check. You never have to know who to ask for.
 
-Your agent [learns the job](rageship/SKILL.md) before it builds the real thing, including the odd cases you'd never think to mention. The first version should run today on the devices you named.
+| Who steps in | When | What they leave |
+| --- | --- | --- |
+| [Pre-sales](rageship/references/pre-sales.md) | You have an idea, or five at once | What's in this version, what isn't and how you'll know it worked |
+| [Trade expert](rageship/references/trade-expert.md) | It has to work the way your trade does | The odd cases you'd never think to mention |
+| [Designer](rageship/references/designer.md) | There's a screen, or you can't say what you want | Screens you can use without being told how |
+| [Solution architect](rageship/references/solution-architect.md) | Something new, or something hard to undo | The technology, the parts and where your information lives |
+| [Software architect](rageship/references/software-architect.md) | Any real code | Code the next developer can change safely |
+| [QA lead](rageship/references/qa-lead.md) | A rule, money or a fault | Tests, and a list of what was tried |
+| [DevOps](rageship/references/devops.md) | It's going live or changing hands | A launch, a saved copy and a way back |
 
-### The software team behind you
+Before anything goes live, and whenever money or other people's details are involved, a second agent that hasn't seen the work tries to break it, if your app can start one.
 
-You know how a double booking happens. A software team knows what to build with, how to split the work into parts, where your information should live and what will hurt in two years. Your agent [does that part](docs/how-rageship-works.md#what-the-engineers-would-argue-about) before it builds. It compares the simplest technology that could do the job with the strongest alternative, checks today's versions and prices and writes down what the choice rules out.
+### One drawing you can always open
 
-You don't have to follow any of that. When the product is ready to try, you get three plain lines about how it's built.
+You can't judge code you don't read, so you get a picture of the product instead. The agent aims to have it ready in about three minutes, while it builds the real thing, and brings it up to date whenever the product changes.
 
-> - It's one small program with one data file (Node and SQLite), so there's little to look after and one copy saves everything.
-> - The payment company would be the hardest thing to change later, because it also handles your VAT.
-> - You've outgrown it when your files pass about 10 GB.
+![An example drawing for a kayak hire. The hut and the customers ask the booking rule for a kayak, the rule saves to one shared book, and the book feeds today's board and a nightly copy. Below are what's in this version, what's left for later, the rules it keeps, what's hard to change and one word worth knowing.](docs/assets/drawing-example.png)
 
-The engineer's word comes once, in brackets, so you can use it with a developer.
+Each new message is held against it. If what you ask fits, it gets built. If it would change something that's hard to undo, you get one question first.
 
-The code matters too, even if you never open it. Your agent keeps each rule in one place. While it builds, a helper makes its own version from your message alone. Another helper, who isn't told which is which, uses both and says which one you'd keep. Two more try to break yours and write its tests. Your agent fixes what turns up and matches whatever the other one did better. We tested an earlier copy of this version, without those helpers, on [16 requests nobody had tuned it for](evals/results/0.24.0.md). AI reviewers who didn't know which was which preferred the code built with RageShip all 16 times, over the same agent told to bring in best practices. Its products had about a third as many harmful faults, and they took 1.8 times as long. Reviewers also found the product a better fit for the person 10 times out of 16. That misses [the 13 we'd set](evals/protocol.md#the-bar), so we've changed the skill since, and it will be tested again before release.
+> **You** — now let them pay when they book!!
+>
+> **RageShip** — **Design.** It's waiting for one answer from you. I can take the whole price when they book, or hold a deposit and charge the rest at the hut. Full payment is less work for you. With a deposit you'll be chasing people in August. I'd take full payment. Shall I?
+
+### You learn a little each time
+
+Most replies teach one thing about what you just asked for. It's about your product, with the engineer's word once in brackets.
+
+> Your solution architect made the check and the booking one step, so two people can't both get the last kayak (a transaction).
+
+The words collect at the bottom of the drawing, ready for the day you talk to a developer.
+
+### What we know so far
+
+This shape is new and **hasn't been tested yet**. We tested an [earlier copy of this version](evals/results/0.24.0.md), which worked differently, on 16 requests nobody had tuned it for. AI reviewers who didn't know which was which preferred the code built with RageShip all 16 times, over the same agent told to bring in best practices. Its products had about a third as many harmful faults, and they took 1.8 times as long. Reviewers found the product a better fit for the person 10 times out of 16, which misses [the 13 we'd set](evals/protocol.md#the-bar). It will be tested again before release.
 
 Your decisions are saved [in your project](docs/technical-reference.md#records-written-in-the-creators-project), so you can pick up later.
 
 ### When you want your own version of a big program
 
-Try “Create an AutoCAD clone.” Your agent first [learns the trade](docs/how-rageship-works.md#when-you-want-your-own-autocad). It finds out how people in that job work and why their drawings get sent back, studies open products of the same kind and tests which technology can carry the hardest part. Then your agent builds one whole job properly, and a fresh helper tries it as someone switching from the product you named.
+Try “Create an AutoCAD clone.” Your agent first [learns the trade](docs/how-rageship-works.md#when-you-want-your-own-autocad). It finds out how people in that job work and why their drawings get sent back, studies open products of the same kind and tests which technology can carry the hardest part. Then it builds one whole job properly, and a second agent tries it as someone switching from the product you named.
 
 ### When you don't know what you want
 
-Say so. Your agent can [show you choices](rageship/references/choices.md). Suppose your team emails you about every purchase.
+Say so. Your agent can [show you choices](rageship/references/designer.md). Suppose your team emails you about every purchase.
 
 - **Looks.** The same screen, laid out two or three ways. “B, with A's colors” is a complete answer.
 - **Features you hadn't thought of.** “When someone asks for a thing you bought last month, the list could say so.”
 - **Rules only you can settle.** See what happens to the same order if big purchases need a second yes.
 
-You can also send a [rough drawing](rageship/references/interpretation.md), a photo of the form you use now or a recording.
+You can also send a [rough drawing](rageship/references/designer.md), a photo of the form you use now or a recording.
 
-How people get in is up to you. If you want a login page, it [should work for real in the first version](rageship/references/security.md). If you don't, you can still switch between made-up people and see what each of them would see.
+How people get in is up to you. If you want a login page, it [should work for real in the first version](rageship/references/solution-architect.md). If you don't, you can still switch between made-up people and see what each of them would see.
 
 ## You decide what ships
 
-- **Try.** Open a [private copy](rageship/references/changes.md), kept apart from your real entries. Ask for changes, compare or undo.
+- **Try.** Open a [private copy](rageship/SKILL.md), kept apart from your real entries. Ask for changes, compare or undo.
 - **Keep.** Save the version you like. It stays private and recoverable.
 - **Publish.** You approve the exact version, the place, the cost and who can open it. RageShip walks you through account setup and checks the live result when it has access.
-- **Look after it.** When you come back, RageShip [checks the live version](rageship/references/release.md), the last saved copy and security notices. Nobody watches between sessions unless a service does.
+- **Look after it.** When you come back, RageShip [checks the live version](rageship/references/devops.md), the last saved copy and security notices. Nobody watches between sessions unless a service does.
 
 A part that takes card numbers itself or could injure someone stays in test mode until someone qualified has checked it.
 
@@ -134,4 +156,4 @@ RageShip guides your agent. Its tools and permissions [determine what it can do]
 
 ## Read more
 
-[Skill instructions](rageship/SKILL.md) · [Playbooks](rageship/references/) · [Sources](docs/sources.md) · [Brand kit](docs/brand.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
+[Skill instructions](rageship/SKILL.md) · [The team's pages](rageship/references/) · [Sources](docs/sources.md) · [Brand kit](docs/brand.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)

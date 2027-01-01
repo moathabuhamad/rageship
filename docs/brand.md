@@ -60,12 +60,12 @@ RageShip guides a coding agent. What the agent can actually do depends on its mo
 | "Guides your coding agent to research your field" | "Knows every industry" |
 | "Before your shop opens, the agent tries getting in where it shouldn't and restores a saved copy" | "Secure", "compliant", "production-ready" as guarantees |
 | "Asks for someone qualified to check a part that takes card numbers or could injure someone" | "Build anything" |
-| "One agent does the work and can use helpers if the host has them" | "A full engineering team" without the qualifier |
+| "One agent takes each role when your message needs it, and a second one checks before launch if the host can start one" | "A full engineering team" without the qualifier |
 | "You approve the exact version that goes live" | "Ships automatically" |
 
 ### Choosing examples
 
-Choose a product the agent can [help launch](../rageship/references/release.md). A game, a store with hosted checkout or a subscription tool with ordinary sign-in can all work. Show enough of one task for someone to judge it for themselves.
+Choose a product the agent can [help launch](../rageship/references/devops.md). A game, a store with hosted checkout or a subscription tool with ordinary sign-in can all work. Show enough of one task for someone to judge it for themselves.
 
 Leave banking, health records and products for children out of the headline. Extra rules may apply where the reader lives. An ERP or a studio-sized open-world game is also a poor first example. Pick something a reader can try after following the page.
 
