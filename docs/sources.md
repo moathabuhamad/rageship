@@ -1,79 +1,46 @@
-# Design and implementation sources
+# Sources
 
-These sources informed [RageShip’s workflow](how-rageship-works.md). For each project, the agent researches the creator’s field and checks current primary sources. The skill leaves the framework, provider and host open, so the project guides cite the relevant vendor documentation. Offline, the agent works from local evidence and flags assumptions it still needs to check.
+These sources shaped [RageShip's instructions](../rageship/SKILL.md). Each line says what one informed or what to read it for. In a project, the agent looks things up itself when it can and marks what it couldn't confirm.
 
-## Coordination
+## Working with the creator
 
-- [Team Topologies](https://teamtopologies.com/key-concepts)
-- [Anthropic’s orchestrator–workers pattern](https://www.anthropic.com/research/building-effective-agents)
-- [Scrum Guide](https://scrumguides.org/scrum-guide.html)
-- [Azure Architecture Center’s domain analysis](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis)
+- [GOV.UK on user needs](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs) covers learning what people need before you build.
+- [Nielsen Norman Group's usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) cover catching slips early, undo and showing choices people can recognize.
+- [Horvitz's mixed-initiative principles](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/) cover when an assistant should act on its best guess and when it should ask.
+- [Microsoft Research's human–AI interaction guidelines](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/) cover saying what a system can't do and learning from a correction.
+- [Shneiderman on creativity support tools](https://www.cs.umd.edu/~ben/papers/Shneiderman2006Creativity.pdf) informed Try, Keep and undo.
 
-## Product guidance and creative control
+## Skills and agents
 
-- [Microsoft HAX guidance on interruption timing](https://www.microsoft.com/en-us/haxtoolkit/guideline/time-services-based-on-context/)
-- [Shneiderman's direct manipulation](https://doi.org/10.1109/MC.1983.1654471)
-- [Horvitz's mixed-initiative principles](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/)
-- [Microsoft Research's human–AI interaction guidelines](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)
-- [Shneiderman on creativity support tools](https://www.cs.umd.edu/~ben/papers/Shneiderman2006Creativity.pdf) informed reversible exploration. A creator with a clear direction can skip comparisons.
+- The [Agent Skills specification](https://agentskills.io/specification) and [Anthropic's skill authoring guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) informed one short page that links straight to each role, ready-made templates for anything with a fixed shape and saying when to open each page.
+- Claude Code's pages on [skills](https://code.claude.com/docs/en/skills) and [project instructions](https://code.claude.com/docs/en/memory), and Codex's page on [building skills](https://learn.chatgpt.com/docs/build-skills), informed where each instruction sits, so it survives a long chat and a new one.
+- [Superpowers](https://github.com/obra/superpowers/tree/522986d) by Jesse Vincent informed writing what to do instead of what to avoid, and describing when to use the skill without retelling its steps.
+- The [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD/tree/2047f07) is another take on a team of named roles. Its writing on [project context](https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07/docs/existing-codebases/theory-of-project-context.md) informed keeping only what the code can't say. In RageShip the agent picks the role, so the creator never has to.
+- [Anthropic on context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) informed opening a page only when a message needs it.
+- Vercel's [comparison of skills with project instructions](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) informed the block in a project's agent instructions that sends later changes back to RageShip.
+- [Anthropic's orchestrator and workers pattern](https://www.anthropic.com/research/building-effective-agents) informed giving helpers separate pieces and checking the combined product.
+- The [pstack playbooks](https://github.com/cursor/plugins/tree/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills) informed setting one reading of a request against another and questioning what two failed fixes both assumed.
+- [AWS Labs AI-DLC workflows](https://github.com/awslabs/aidlc-workflows/tree/4657db72b82efefc7c00f58254fc0bc545a546fa) informed running the existing checks before a change, settling wishes that clash and asking once whether to save a correction.
+- Later [pstack playbooks](https://github.com/cursor/plugins/tree/515153c48278e228906827ef27ff4b20584603b8/pstack/skills) by Lauren Tan informed telling a helper that its brief is the whole job, and switching between choices in place.
+- [gstack](https://github.com/garrytan/gstack/tree/3b2175495361a54c47cfed5d01e4de1aa62250bd) by Garry Tan informed rerunning what a helper says works and showing working choices on one page.
+- [Ponytail](https://github.com/dietrichgebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67) informed the order to try before writing new code, and rules written as steps instead of advice.
+- [How to be more ambitious](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) by Felix Rieseberg informed going deeper than the request, not wider.
 
-## Designing the experience
+- Anthropic's [harness for long-running apps](https://www.anthropic.com/engineering/harness-design-long-running-apps) and [compiler built by a team of agents](https://www.anthropic.com/engineering/building-c-compiler) informed the parts about professional programs. They cover a separate tester with a fixed list of checks and comparing results with an outside program.
 
-- [GOV.UK Service Manual: user needs](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs)
-- [Nielsen Norman Group usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)
-- GOV.UK guidance on [prototyping](https://www.gov.uk/service-manual/design/making-prototypes), [usability tests](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) and [measuring outcomes](https://www.gov.uk/service-manual/measuring-success/measuring-the-success-of-your-service) informed which task to try and how to check whether it helps. A prototype may need rebuilding. A personal project may need only the creator’s judgment.
-- [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
-- [W3C's radio group pattern](https://www.w3.org/WAI/ARIA/apg/patterns/radio/)
+## Project notes
 
-## Examples of industry and platform research
-
-- [Collections Trust’s Spectrum 5.1 guidance on location and movement control](https://collectionstrust.org.uk/wp-content/uploads/2017/09/5-1-EN-03-Location-and-movement-control-print.pdf#page=2) informs the museum example in the technical guide.
-- [Roblox places](https://create.roblox.com/docs/production/publishing/publish-games-and-places), [Studio testing modes](https://create.roblox.com/docs/studio/testing-modes) and [Unreal Engine packaging](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project) illustrate how the intended product changes both the project files and the checks.
-
-## Agent tools and project guidance
-
-- The [pstack playbooks](https://github.com/cursor/plugins/tree/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills) informed how RageShip tests competing interpretations, challenges assumptions after repeated failures and prepares checks another session can repeat. RageShip runs independently.
-- [Agent Skills specification](https://agentskills.io/specification) and [Anthropic's skill authoring guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices). These inform the short entry point and direct links to playbooks.
-- [Superpowers](https://github.com/obra/superpowers), [Spec Kit](https://github.com/github/spec-kit) and Vercel's [comparison of skills with project instructions](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals). These informed the workspace kit and optional project pointer.
-- [Anthropic on context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) informed loading evidence at the point of use. [Nielsen Norman Group on progressive disclosure](https://www.nngroup.com/articles/progressive-disclosure/) addresses the related question of how much to present to a person at once.
-- [OpenAI's skill discovery and invocation guide](https://learn.chatgpt.com/docs/build-skills) and [Claude Code's skills guide](https://code.claude.com/docs/en/skills) describe how to find and invoke installed skills.
-- [Claude Code Agent Teams](https://code.claude.com/docs/en/agent-teams)
-- [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills)
-
-## Performance
-
-- [Chrome DevTools Performance panel](https://developer.chrome.com/docs/devtools/performance/reference)
-- [Lighthouse](https://developer.chrome.com/docs/devtools/lighthouse/)
-- [Lighthouse CI](https://github.com/GoogleChrome/lighthouse-ci)
-
-## Project memory
-
-- [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) and its [paper](https://arxiv.org/abs/2603.16021) by Jake Van Clief and David McDermott inspired the workspace layout. Each folder defines what to read, what to do and where to write the result. The agent opens files as needed and keeps each fact in one place. RageShip revisits earlier work when the creator changes direction, so it leaves out numbered pipeline stages.
-- [ICM Architect](https://github.com/RinDig/icm-architect/tree/8bc2f5610d3843b3ffa31a142effe6b6337fef3c) informed the check for navigating a project without chat history and naming how to verify a contract. RageShip uses existing project results and keeps the skill independent.
-- [OpenWiki](https://github.com/langchain-ai/openwiki)
-- [Cline Memory Bank](https://github.com/cline/cline/blob/main/docs/best-practices/memory-bank.mdx)
-- [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
+- [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) and its [paper](https://arxiv.org/abs/2603.16021) by Jake Van Clief and David McDermott inspired the folder RageShip fills in each project. A map sends each agent to the few pages its job needs, and each fact has one home.
+- [ICM Architect](https://github.com/RinDig/icm-architect/tree/8bc2f5610d3843b3ffa31a142effe6b6337fef3c) informed the handover test, which runs a clean copy of a project using only its README.
+- [Harness engineering](https://openai.com/index/harness-engineering/) from OpenAI informed keeping what the next session needs inside the project, and a test that stops parts from depending on each other the wrong way.
+- [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) from Anthropic informed running the tests before building on anything, saving after each piece and never dropping a rule's test to make the code smaller.
 
 ## Quality and release
 
-- [StrongDM Software Factory](https://factory.strongdm.ai/) and [Simon Willison's account of it](https://simonwillison.net/2026/Feb/7/software-factory/). Source of held-back scenarios, the satisfaction count and stand-ins for outside services.
-- [Harness engineering](https://openai.com/index/harness-engineering/) from OpenAI. Source of the short route file, plans kept in the repository and recurring cleanup.
-- [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) from Anthropic. Source of the resume routine and the rule against editing checks to pass.
-- [Ralph](https://ghuntley.com/ralph/) by Geoffrey Huntley, [Beads](https://github.com/gastownhall/beads) and [Gas Town](https://github.com/gastownhall/gastown) by Steve Yegge, [Spec Kit](https://github.com/github/spec-kit) and the [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD). Sources of one unit at a time, blocked-by, writing state before work, clarification markers and builders stopping short of done.
-- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
-- [NIST SSDF](https://csrc.nist.gov/pubs/sp/800/218/final)
-- [Google's code review guide](https://google.github.io/eng-practices/review/reviewer/looking-for)
-- [Google SRE's monitoring guidance](https://sre.google/sre-book/monitoring-distributed-systems/)
-
-## Team handoff
-
-- [original ADR guidance](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-- [Google SRE production readiness](https://sre.google/sre-book/evolving-sre-engagement-model/)
-
-## Engineering checks
-
-- [OpenSSF’s guide to evaluating open source software](https://best.openssf.org/Concise-Guide-for-Evaluating-Open-Source-Software.html) covers maintenance, licensing, safe interfaces and stability when choosing dependencies.
-- [DevEx](https://www.michaelagreiler.com/wp-content/uploads/2024/06/DevEx-WhatDrivesProductivity.pdf) and [Martin Fowler on non-deterministic tests](https://martinfowler.com/articles/nonDeterminism.html) informed short, repeatable checks with controlled time, inputs and outside effects.
-- [Google SRE on automation](https://sre.google/sre-book/automation-at-google/) discusses the cost of automating unreliable processes. Large service operations have different economics from a creator’s personal workflow.
-- GitHub’s [secure use guidance](https://docs.github.com/en/actions/reference/security/secure-use) covers permissions and dependency pinning for projects using Actions.
-- OWASP covers [REST controls](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html), [SQL parameters](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html), [output handling](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html), [CSRF](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Request_Forgery_Prevention_Cheat_Sheet.html), [sessions](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html), [password storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) and [secret management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html).
+- [Google's code review guide](https://google.github.io/eng-practices/review/reviewer/looking-for.html) informed reading the code as the next developer and leaving a test that fails without the fix.
+- [Spec Kit](https://github.com/github/spec-kit) informed marking a missing fact where it belongs.
+- [StrongDM's Software Factory](https://factory.strongdm.ai/) and [Simon Willison's account of it](https://simonwillison.net/2026/Feb/7/software-factory/) informed testing against a stand-in when the real service can't be reached.
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) covers refusing access where the information is kept.
+- OWASP's cheat sheets on [sessions](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html), [password storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) and [secrets](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) cover signing out, passwords and leaked keys.
+- [OpenSSF's guide to evaluating open source software](https://best.openssf.org/Concise-Guide-for-Evaluating-Open-Source-Software.html) covers how to tell whether a library is maintained.
+- [Google SRE on production readiness](https://sre.google/sre-book/evolving-sre-engagement-model/) covers what a team needs before it takes over a product.

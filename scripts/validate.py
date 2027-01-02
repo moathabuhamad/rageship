@@ -43,6 +43,13 @@ def check_package(root=ROOT):
     if f"## {version}" not in (root / "CHANGELOG.md").read_text(encoding="utf-8").splitlines():
         raise ValueError("Skill and changelog must agree")
 
+    blank = skill / "assets" / "project-folder"
+    guide = (blank / "CONTEXT.md").read_text(encoding="utf-8")
+    unnamed = [p.name for p in sorted(blank.glob("*.md"))
+               if p.name != "CONTEXT.md" and f"`{p.name}`" not in guide]
+    if unnamed:
+        raise ValueError(f"Name these blank pages in {blank.name}/CONTEXT.md: {', '.join(unnamed)}")
+
     playbooks = set((skill / "references").rglob("*.md"))
     routed = set()
     for path in root.rglob("*"):
