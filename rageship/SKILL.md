@@ -91,7 +91,7 @@ Write these in this order. A small change takes two or three lines and a first v
 
 They're waiting, so something useful reaches them early. Put these seven on your task list. The sixth is the one that gets forgotten.
 
-1. **Start the folder and the research.** Copy the blank pages to `.rageship/`, put their message in `product.md` and send out the researchers. It takes a minute and everything after it depends on it.
+1. **Start the folder and the research.** Copy the blank pages to `.rageship/`, put what they asked for in `product.md` and send out the researchers. It takes a minute and everything after it depends on it.
 2. **Answer them straight away.** Say what you understood and what the first version will do. Then ask up to three questions, all at once, each with your guess so they can just say yes. Ask what would change the product most, such as what happened the last time it went wrong. Say you're going ahead on your guesses, and don't wait.
 3. **Show the drawing in about three minutes,** from what you know so far. Write the block in the project's instructions while you're at it.
 4. **Put it together.** Read what the researchers wrote, settle the parts and what each keeps, and ask the person about anything that changes what they'd get.
