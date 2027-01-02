@@ -10,7 +10,7 @@ RageShip helps your coding agent build software with you, even if you've never w
 
 You can work out what you like by trying it. The engineering is handled for you, from getting the drawings to move to making sure you can [open them again tomorrow](docs/how-rageship-works.md#what-finish-it-tomorrow-means). You decide what goes live.
 
-A founder who hires a software company gets people who ask what the trouble is, draw the plan, know the trade, write the code and try to break it. Someone prompting alone gets none of them. RageShip [brings those roles into your chat](#the-team-in-your-chat), one at a time, when your message needs them.
+A founder who hires a software company gets people who ask what the trouble is, draw the plan, know the trade, write the code and try to break it. Someone prompting alone gets none of them. RageShip [brings those roles into your chat](#the-team-in-your-chat). While you talk about what you want, they look up how your trade works and how software like yours should be built, and [save it in your project](#a-folder-that-gets-to-know-your-product) for every agent that works on it.
 
 RageShip is one [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code and other compatible coding agents. Bring an existing project or start in an empty folder.
 
@@ -87,27 +87,47 @@ If two fixes miss, your agent [checks what both attempts assumed](docs/how-rages
 
 ## The team in your chat
 
-One agent does the work. RageShip tells it whose job it's doing, and each job has to leave something you can check. You never have to know who to ask for.
+Three things happen when you start something new, and they overlap.
+
+1. **You talk with the main agent** about what you want and what goes wrong today.
+2. **Research runs in the background** on your trade, the technology that fits and the best way to write this kind of software.
+3. **Building agents make it** from what the first two found.
+
+If your app can't start more than one agent, the same agent does these in order. You never have to know who to ask for.
 
 | Who steps in | When | What they leave |
 | --- | --- | --- |
-| [Pre-sales](rageship/references/pre-sales.md) | You have an idea, or five at once | What's in this version, what isn't and how you'll know it worked |
-| [Trade expert](rageship/references/trade-expert.md) | It has to work the way your trade does | The odd cases you'd never think to mention |
-| [Designer](rageship/references/designer.md) | There's a screen, or you can't say what you want | Screens you can use without being told how |
+| [Pre-sales](rageship/references/pre-sales.md) | You have an idea, or five at once | The trouble, what's in this version and what isn't |
+| [Trade expert](rageship/references/trade-expert.md) | It has to work the way your trade does | The rules and odd cases you'd never think to mention |
 | [Solution architect](rageship/references/solution-architect.md) | Something new, or something hard to undo | The technology, the parts and where your information lives |
-| [Software architect](rageship/references/software-architect.md) | Any real code | Code the next developer can change safely |
-| [QA lead](rageship/references/qa-lead.md) | A rule, money or a fault | Tests, and a list of what was tried |
+| [Software architect](rageship/references/software-architect.md) | Any real code | The best practices for software like yours, and code that follows them |
+| [Designer](rageship/references/designer.md) | There's a screen, or you can't say what you want | Screens you can use without being told how |
+| [QA lead](rageship/references/qa-lead.md) | A rule, money or a fault | Tests, and a list of what nobody has checked |
 | [DevOps](rageship/references/devops.md) | It's going live or changing hands | A launch, a saved copy and a way back |
 
 Before anything goes live, and whenever money or other people's details are involved, a second agent that hasn't seen the work tries to break it, if your app can start one.
 
+### A folder that gets to know your product
+
+RageShip comes with [five blank pages](rageship/assets/project-folder/). They're the same for a kayak hire and a racing game. In your project they become `.rageship/`, filled with what matters for yours.
+
+| Page | For a kayak hire, it might say |
+| --- | --- |
+| `product.md` | “Two people turned up for the last kayak on Saturday.” Customers pay in full when they book. |
+| `industry.md` | Nobody goes out when the wind is over the limit, so a whole morning can be called off at once. |
+| `architecture.md` | One shared database, because the hut and the customers need the same bookings. |
+| `engineering.md` | Check that a kayak is free and save the booking in one step, or two people get the last one. |
+| `CONTEXT.md` | The map. It tells each agent which page its job needs. |
+
+Each line should change what gets built and say where it came from, which is you, a source with its date, or a guess. Advice that would fit any product stays out. The pages are plain text, so they work with any coding agent and with a developer you hire later.
+
 ### One drawing you can always open
 
-You can't judge code you don't read, so you get a picture of the product instead. The agent aims to have it ready in about three minutes, while it builds the real thing, and brings it up to date whenever the product changes.
+You can't judge code you don't read, so you get a picture of the product instead. The agent aims to have it ready in about three minutes, while the research runs, and brings it up to date whenever the product changes.
 
 ![An example drawing for a kayak hire. The hut and the customers ask the booking rule for a kayak, the rule saves to one shared book, and the book feeds today's board and a nightly copy. Below are what's in this version, what's left for later, the rules it keeps, what's hard to change and one word worth knowing.](docs/assets/drawing-example.png)
 
-Each new message is held against it. If what you ask fits, it gets built. If it would change something that's hard to undo, you get one question first.
+Each new message is held against what the team knows. If what you ask fits, it gets built. If it would change something that's hard to undo, you get one question first.
 
 > **You** — now let them pay when they book!!
 >
@@ -124,8 +144,6 @@ The words collect at the bottom of the drawing, ready for the day you talk to a 
 ### What we know so far
 
 This shape is new and **hasn't been tested yet**. We tested an [earlier copy of this version](evals/results/0.24.0.md), which worked differently, on 16 requests nobody had tuned it for. AI reviewers who didn't know which was which preferred the code built with RageShip all 16 times, over the same agent told to bring in best practices. Its products had about a third as many harmful faults, and they took 1.8 times as long. Reviewers found the product a better fit for the person 10 times out of 16, which misses [the 13 we'd set](evals/protocol.md#the-bar). It will be tested again before release.
-
-Your decisions are saved [in your project](docs/technical-reference.md#records-written-in-the-creators-project), so you can pick up later.
 
 ### When you want your own version of a big program
 

@@ -1,59 +1,62 @@
 # Project memory
 
-A chat ends, gets condensed or moves to another agent. Only these files carry over, so each fact has one home. Below are the block, the notes and the drawing, ready to fill in.
+A chat ends, gets condensed or moves to another agent. The folder carries over, so what the team knows lives there and not in the chat. Below are how to fill it, the block that points to it, the brief for another agent and the drawing.
 
-| File | Answers | Read it |
+## Fill the folder
+
+Copy the whole `assets/project-folder/` from this skill to `.rageship/` in their project, with one command. The pages are the same for every product, and what you write on them is only about this one.
+
+| Page | Holds | Comes from |
 | --- | --- | --- |
-| The RageShip block in the project's agent instructions | What must I know on every message? | Always loaded |
-| `Drawing.html` | What is it, and where does it stand? | At the start of a chat |
-| `.rageship/CONTEXT.md` | Why is it like this, and what's still a guess? | Before a change that doesn't simply fit |
-| `README.md` | How do I run, check and release it? | When a developer needs it |
+| `CONTEXT.md` | The map, the stage, the open questions and what's not checked | You |
+| `product.md` | The trouble, the people, this version and every decision | The person |
+| `industry.md` | How this trade does it, with the odd cases and its words | Looking it up, then the person |
+| `architecture.md` | The stack, the parts, what's kept and why | Your choice, tested where it's risky |
+| `engineering.md` | Best practice for this kind of product on this stack | Official docs and what goes wrong here |
 
-- **Write down what the code can't say.** That's why something is the way it is, what they decided, what was turned down, what's a guess and what has already gone wrong. Leave out file lists and summaries of the code, because those go stale first.
-- **Keep what's true now.** Change the line that holds a decision and date it, instead of adding another below. A page is enough. Version history keeps the rest.
-- **Save it as you go,** at each new stage and before you reply. The chat can stop at any point.
-- **A mistake that happened twice becomes a test.** If no test can catch it, it becomes one line in the block, with what to do instead.
-- Leave out passwords, real people's details and copies of the chat. If the project has older records under `.rageship/`, keep using those.
+- **Every line changes what someone would build.** “Validate input” changes nothing. “A hire can end after midnight, so store the return time and not the day” does. Generic advice buries the lines that matter.
+- **Say where it came from.** They said it, a source with the date you read it, or GUESS. Look up what you can. Start each open question with OPEN and who can answer it.
+- **Add a page when something else decides what gets built,** such as a law, a device or a file format. Give it a row in the map.
+- **Each fact has one page.** The others point to it. If the code or a test already says it, leave it out.
+- **Keep what's true now.** Change the line and its date. Version history keeps the old one. About a page each is enough, and a heading with nothing under it goes.
+- **Write as you go,** at each new stage and before you reply, because the chat can stop at any point.
+- **A mistake that happened twice becomes a test.** If no test can catch it, it becomes a gotcha in `engineering.md`.
+- Leave out passwords, real people's details and copies of the chat. If the project already has records under `.rageship/` or its own docs, keep them and point the map at them.
 
 ## The block
 
-Write it before the first line of code. It goes in the file this agent loads at the start of every session, usually `AGENTS.md`. Where there's a `CLAUDE.md`, some agents read only that, so put it there or have that file import the other. Keep it under 15 lines and leave everything else in the file alone.
+Write it before the first line of code. It goes in the file this agent loads at the start of every session, usually `AGENTS.md`. Where there's a `CLAUDE.md`, some agents read only that, so put it there or have that file import the other. Leave everything else in the file alone.
 
 ```md
 ## RageShip
 
 Use the RageShip skill for every request about this product, small changes and questions included.
 
-- At the start of a chat, read the top of `Drawing.html` and run the check below before you build on it.
-- Before you change a rule, what's kept, who gets in or a service it uses, read `.rageship/CONTEXT.md`.
+- Start at `.rageship/CONTEXT.md` and read the pages it names for your job. Write down what you learn on the page it belongs to.
 - Run it with `…`. Check it with `…`, which takes about … seconds.
 - This must never happen: …
-- Watch out for: …
 ```
 
-## The notes
+## The brief for another agent
+
+It hasn't seen the chat, so the folder is all it knows. Fill this in, and don't repeat what's already on a page.
 
 ```md
-# Why it's like this
-
-## Design
-Made with … because …. The strongest other choice was …. This rules out …. Move on when ….
-Parts and who may use whom: …
-Always true: …
-Never changes once it's closed, paid or sent: …
-
-## Decided
-- 2 March, by them: …
-
-## Turned down or left for later
-## Guesses, and what each would cost if it's wrong
-## Not checked
-## The open question
+Your whole job is …. It's done when …. Take about … minutes.
+Work the way … tells you (the path to the role's page in this skill).
+Start at `.rageship/CONTEXT.md` and read the pages it names for this job.
+Change only …. Leave … as it is.
+Send back what you changed, what you saw working, and anything on the pages that turned out wrong.
+Don't publish, spend, message anyone, delete their entries or start other agents. You've been given no passwords, so say if you need one.
 ```
+
+A builder works the way the software architect's page says, and opens the designer's page and the screen check when its part has a screen. For a researcher, the job is the page it fills. “Fill `industry.md` for a kayak hire on a lake in Austria. Every line has to change what we'd build, and says where you read it.” Tell it what the person has already settled, and that it can add a page when something else decides what gets built.
+
+Run what a builder says works before you rely on it. If it had to guess, a page was missing something, so fill that gap before the next one starts.
 
 ## The drawing
 
-Copy this block into `Drawing.html` with a command, without retyping it, and change only what's inside `drawing`. Write it in their language, headings included. Nine boxes and about ten arrows are the most anyone can follow, so leave out what they'd never notice.
+It shows the person what the pages say, so draw it from them. Copy this block into `Drawing.html` in the project's main folder with a command, without retyping it, and change only what's inside `drawing`. Write it in their language, headings included. Nine boxes and about ten arrows are the most anyone can follow, so leave out what they'd never notice.
 
 ```html
 <!DOCTYPE html>

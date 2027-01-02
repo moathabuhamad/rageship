@@ -6,26 +6,30 @@
 
 ### The team
 
+- Talk, research and build at the same time. While the creator talks with the main agent, other agents look up the trade, the technology and the best practices for that kind of software. Building agents then work from what was found.
 - Bring a software team's roles into the chat. Your agent is the project manager. It opens the page for pre-sales, the trade expert, the designer, the solution architect, the software architect, the QA lead or DevOps when a message needs one. Each role leaves something that can be checked.
-- Follow the same five steps for every message. Hear what it means, hold it against the drawing, bring in who it needs, build and check it, then reply. Earlier versions put most of their weight on the first build.
+- Follow the same five steps for every message. Hear what it means, hold it against what the team knows, bring in who it needs, build and check it, then reply. Earlier versions put most of their weight on the first build.
 - Keep one drawing of the product for life, in `Drawing.html`. It shows the parts, what passes between them, the rules, what's hard to change and the stage it's in. It opens offline, on a phone too, and the agent changes only the facts at the top.
-- Build what fits the drawing straight away. Redraw first when a part or a rule changes. Ask one question, with a recommendation, only when the choice is hard to undo.
-- Say so before building something that will hurt later. If the creator still wants it, build it and note it on the drawing, unless it breaks a safeguard.
+- Build what fits straight away. Change the page and the drawing first when a part or a rule changes. Ask one question, with a recommendation, only when the choice is hard to undo.
+- Say so before building something that will hurt later. If the creator still wants it, build it and write it down, unless it breaks a safeguard.
 - Say which stage the work is in and teach one thing worth learning in most replies, with the engineer's word once in brackets.
 - Bring in a second agent that hasn't seen the work before a launch, and for anything that takes money or opens other people's details. It tries to break the product and changes nothing.
 - Drop the helper that built its own version from the same message, the one that compared the two and the one that wrote the tests. They added time and tokens, and nobody hiring a software company would expect them.
 
-### What the project remembers
+### The project folder
 
-- Give each fact one home. The project's own instructions say how to run it and what must never happen, the drawing says what it is, one page of notes says why, and the README is for developers.
-- Write the lines in the project's instructions before the first code. Some hosts no longer show the model a skill's description, so a new chat may not think of RageShip without them.
-- Keep the page every message needs short, at about 1,750 words, and tell the agent to open a role's page again when a long chat has pushed it out of view.
+- Fill `.rageship/` for every product from [five blank pages](rageship/assets/project-folder/), which are a map, the product, the trade, the architecture and the coding practices. 0.23.0 had 25 blank files. Every agent starts at the map and reads only the pages its job needs.
+- Write a line only if it changes what someone would build, and say whether the creator said it, a source did or it's a guess. Advice that fits any product stays out.
+- Look up best practice for that kind of product on the chosen technology, at today's versions. Each one says what goes wrong without it, where the code shows it done right and what catches a slip.
+- Ask the creator up to three questions at the start, each with a guess, without waiting for the answers. Write every answer down once, with its date.
+- Brief every other agent the same way, with one job, the pages to read, the files it may change and what to send back.
+- Point to the map from the project's own instructions before the first code. Some hosts no longer show the model a skill's description, so a new chat may not think of RageShip without it.
 - Turn a mistake that happened twice into a test. Add a test that fails when one part uses another that it shouldn't.
 - Keep using older records under `.rageship/` where a project has them.
 
 ### The product
 
-- Start from what a good agent does when it's asked to bring in the best practices, then add what practice builds showed it tends to miss. The whole skill drops from about 21,900 words to about 8,900.
+- Start from what a good agent does when it's asked to bring in the best practices, then add what practice builds showed it tends to miss. The whole skill drops from about 21,900 words to about 10,800.
 - Compare the simplest stack that could do the job with the strongest other one, and settle what the product keeps and what later changes must never touch, before building.
 - Let the creator try the main job as soon as it works, before the tests are written.
 - Learn the trade before designing. Draft the work people repeat, treat the odd cases of that trade as normal and put everything on an offer, a bill or a sheet that the best in the trade put on theirs.

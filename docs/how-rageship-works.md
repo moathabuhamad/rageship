@@ -6,7 +6,7 @@ That's enough to start. Your agent can make a version where you draw the ball, t
 
 Animators call that faint view *onion skinning*. You don't need the word. “Make the old drawing fainter” works too.
 
-A software company would put several people on that cartoon. RageShip is one page that makes your agent the project manager, and nine short pages it opens when your message needs someone else, such as the solution architect or the QA lead.
+A software company would put several people on that cartoon. RageShip makes your agent the project manager and gives it a page for each of the others, such as the solution architect and the QA lead. What they find out goes into a folder in your project, and every agent works from there.
 
 [Install](../README.md#install) · [Technical reference](technical-reference.md) · [Read the skill](../rageship/SKILL.md)
 
@@ -21,14 +21,37 @@ A software company would put several people on that cartoon. RageShip is one pag
 
 Do you set a print aside while someone checks out? That's your call. If you haven't said, the agent takes the usual choice in your field and tells you at the end.
 
+## Talk, research and build
+
+```mermaid
+flowchart TD
+    You["You talk with the main agent"] <--> Main["It asks what goes wrong today and shows you the drawing"]
+    Blank["Five blank pages, the same for every product"] --> Folder
+    Main -->|"What you want"| Folder[(".rageship/ in your project")]
+    Trade["Research on your trade"] -->|"Rules and odd cases"| Folder
+    Tech["Research on technology and code"] -->|"What fits and best practices"| Folder
+    Folder --> Build["Building agents"]
+    Folder --> Check["QA agents"]
+    Build -->|"What they learned"| Folder
+    Build --> Try["You try it"]
+    Check --> Try
+```
+
+- **You talk.** The agent asks up to three questions at the start, each with its own guess, so “yes” is a full answer. It doesn't wait for you. After that it asks one thing at a time.
+- **Research runs beside you.** One agent looks up how your trade does the job. Another compares technology and looks up the best practice for software like yours. If something else decides what gets built, such as a law or a device, a third looks into that.
+- **The folder fills up.** [Five blank pages](../rageship/assets/project-folder/) turn into a description of your product. [Here's what's in it](#what-the-project-remembers).
+- **Agents build from it.** A building agent hasn't seen your chat. It gets one job, reads the pages for that job and writes back what it learned. A small product gets one builder, because in our practice builds splitting one took longer. A big one gets up to three.
+
+If your app can't start more than one agent, the main agent does all of this in order and fills the same pages.
+
 ## What happens to each message
 
 ```mermaid
 flowchart TD
     You["You say something, calm or in capitals"] --> Hear["Hear what you mean"]
-    Hear --> Hold{"Hold it against the drawing"}
+    Hear --> Hold{"Hold it against what the team knows"}
     Hold -->|It fits| Team["Bring in whoever it needs"]
-    Hold -->|It bends a part or a rule| Redraw["Redraw that part"] --> Team
+    Hold -->|It bends a part or a rule| Redraw["Change the page and the drawing"] --> Team
     Hold -->|It's hard to undo later| Ask["Ask you one question, with a recommendation"]
     Ask -->|Your answer| Redraw
     Team --> Build["Build it, then check it as deep as it could hurt"]
@@ -39,7 +62,7 @@ flowchart TD
 ```
 
 - **Hear what you mean.** One angry message can hold a new wish, something the agent misread and something that broke. It sorts them and answers each one. Capitals mean it matters, and they never count as a yes to spending, deleting or publishing.
-- **Hold it against the drawing.** `Drawing.html` is one picture of your product, with the parts, what passes between them, the rules it keeps and what's hard to change. Most messages fit, and the agent builds them straight away. Some bend a part, so the drawing changes first. A few would be hard to undo, such as where your customers' details live. Then you get one question, with what each answer would mean for you in a year.
+- **Hold it against what the team knows.** The folder says what your product is, and `Drawing.html` shows you the same thing as one picture. Most messages fit, and the agent builds them straight away. Some bend a part or a rule, so the page and the drawing change first. A few would be hard to undo, such as where your customers' details live. Then you get one question, with what each answer would mean for you in a year.
 - **Bring in who it needs.** A change of wording needs nobody. “Let them pay when they book” needs the solution architect, the software architect and the QA lead.
 - **Build it, then check it.** A new color gets a look. A new price rule gets tried by hand and leaves a test behind. Anything with money, a login or a launch also goes to a second agent that hasn't seen the work.
 - **Tell you.** You hear which stage it's in, what changed, what to try and what wasn't checked. Then there's one thing worth learning and one question.
@@ -50,16 +73,17 @@ If something you ask for will hurt later, the agent says so before it builds it,
 
 ```mermaid
 flowchart LR
-    A["Within a minute, what it understood and its biggest guess"] --> B["In about three minutes, the drawing"]
-    B --> C["The main job works. You try it"]
-    C --> D["The QA lead checks it while you play"]
-    D --> E["It's ready"]
+    A["It tells you what it understood and asks up to three things"] --> B["In about three minutes, the drawing"]
+    B --> C["The research is in and the building starts"]
+    C --> D["The main job works. You try it"]
+    D --> E["The QA lead checks it while you play"]
+    E --> F["It's ready"]
 ```
 
 You aren't left waiting for a finished product. The times are what the page asks for, and nobody has measured them on this version yet.
 
 - **Pre-sales** works out the trouble behind your request and the smallest thing that would end it. What's left for later goes on the drawing, so nothing is dropped without you knowing.
-- **The trade expert** looks up how your job is done. It works out what you repeat by hand and who is let down when something slips.
+- **The trade expert** looks up how your job is done. It works out what you repeat by hand and who is let down when something slips, and fills `industry.md`.
 - **The designer** makes the answer you came for the biggest thing on the screen. How it looks stays your call.
 - **The two architects** choose the technology, split the product into parts and decide what each part keeps. [Here's what they argue about](#what-the-engineers-would-argue-about).
 - **The QA lead** gets interrupted, presses twice, types nonsense and puts a mistake right a day later. Whatever turns up is fixed in one go.
@@ -76,7 +100,7 @@ flowchart TD
     Ask --> Work["Learn the work and who rejects it"]
     Ask --> Rivals["Study open products of the same kind"]
     Ask --> Tech["Test the technology on the hardest part"]
-    Work --> Notes["FIELD.md holds about 20 checks"]
+    Work --> Notes["industry.md holds about 20 checks"]
     Rivals --> Notes
     Draw --> Job
     Tech --> Job["One whole job, from an empty file to the finished page"]
@@ -131,7 +155,7 @@ The two architects answer those before anything real is built, in three steps.
 
 You see the answers on the drawing, in plain words with the engineer's word in small print under each box. It says which choice would be hardest to change and what would mean you've outgrown it. Ask “why did you build it that way?” when you want the rest.
 
-The reasons go in the project's notes, and one test fails if the parts start leaning on each other the wrong way. That's for the developer who takes over, or for your agent in six months.
+The reasons go in `architecture.md`, and one test fails if the parts start leaning on each other the wrong way. That's for the developer who takes over, or for your agent in six months.
 
 ## When a fix keeps missing
 
@@ -211,14 +235,21 @@ You sign in, accept the terms and pay. The agent never asks for a password in th
 
 ## What the project remembers
 
-A chat ends, or gets so long that your app condenses it. So what matters is kept [in the project](../rageship/references/project-memory.md), and each fact has one place.
+A chat ends, or gets so long that your app condenses it. So what the team knows is kept [in the project](../rageship/references/project-memory.md), and each fact has one page.
 
-- **A few lines in your project's instructions** that every agent reads first. They say how to run and check the product, what must never happen and to keep using RageShip.
-- **`Drawing.html`** is what the product is and which stage it's in. You and the agent read the same page.
-- **`.rageship/CONTEXT.md`** is why it's like that, what you decided and what's still a guess, in about a page.
-- **The README** tells a developer how to run, check and release it.
+| In `.rageship/` | What it holds | Who fills it |
+| --- | --- | --- |
+| `CONTEXT.md` | The map of which page each job needs, the stage, the open questions and what nobody has checked | The project manager |
+| `product.md` | The trouble, the people, what's in this version and what you decided | Pre-sales, from you |
+| `industry.md` | The rules of your trade, the odd cases, its words and what has to be on a bill or an offer | The trade expert |
+| `architecture.md` | The technology, the parts, what's kept, who gets in and why | The solution architect |
+| `engineering.md` | The best practices for this kind of product on this technology, and what went wrong here before | The software architect |
 
-The next session can start there, and so can a developer who takes over.
+- **Every line changes what someone would build.** “Validate input” would fit any product, so it stays out. “A hire can end after midnight, so store the return time and not the day” belongs there.
+- **Every line says where it came from.** You said it, a source with the date it was read, or a guess until you confirm it.
+- **Pages get added when they're needed.** A clinic might have one for the law, and a robot one for its motors.
+
+Outside the folder, a few lines in your project's own instructions send every agent to the map. `Drawing.html` is for you, and the README is for a developer. The next session can start there, and so can a developer who takes over.
 
 ## What the host provides
 

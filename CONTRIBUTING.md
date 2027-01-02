@@ -8,6 +8,7 @@ The `rageship/` folder is one self-contained [Agent Skill](https://agentskills.i
 
 - Put what every message needs in [SKILL.md](rageship/SKILL.md), with the most important parts near the top. Some hosts keep only its first 5,000 tokens when a long chat is condensed. Put what one role needs on that role's page, under [references](rageship/references/).
 - A role page starts with what that person leaves behind. If a new role wouldn't leave something a person or a test can check, add its work to a role that does.
+- The pages in [assets/project-folder](rageship/assets/project-folder/) stay blank and fit any product. They ask for something. They never hold advice.
 - Give each rule one home. Before you add a line, ask what the agent would do without it. If it would do the same, leave the line out.
 - Write what to do, as a step the agent can take, and say why when it isn't obvious. Use a template or one good example for anything with a fixed shape.
 - Link each page from `SKILL.md` and nowhere else in the skill. Use plain inline Markdown links.

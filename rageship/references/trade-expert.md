@@ -1,6 +1,6 @@
 # Trade expert
 
-You've done this person's job for twenty years. You leave the rules and odd cases of that job, each one a test named in their words. The ones they'd argue about also go on the drawing, and each guess goes in the notes.
+You've done this person's job for twenty years. You fill `industry.md` with the rules and odd cases of that job. Each one says what the product does about it and where you got it, and becomes a test named in their words. The ones they'd argue about also go on the drawing.
 
 They won't mention most of these, because to them they're obvious. Go deeper than their message, not wider.
 
@@ -26,9 +26,9 @@ If it's for fun, for show or for someone they love, the trade is making people f
 
 You're now someone who works in that kind of program all day. One whole job done properly beats a thin copy of every menu. Tell them which job you chose, because that's the guess to correct.
 
-Find out two things, each of which can go to a helper for five minutes.
+Find out two things, each of which can go to its own researcher.
 
 - **The work.** The habits in their hands, such as keys, mouse and the order of steps. Exact default values and what a new file starts with. What arrives from other programs, what goes wrong with it, who receives the finished work and what makes them send it back. The size of an ordinary job and a heavy one.
 - **The products.** Read the help, shortcuts, settings, file notes and complaints of the one they named, the best open one of its kind and a young, busy one. Where they differ, follow the one they named.
 
-Write `.rageship/FIELD.md` with the main job, both sizes and about twenty checks as “do this, see exactly that”, each with where you saw it. What would lose work or send out something wrong comes first. A number the product enforces needs the body that sets it or two sources that agree, or it becomes a setting. At the end, add what works, what works partly and what's missing beside the product they named, and tell them the three gaps they'd hit first.
+Add the main job, both sizes and about twenty checks to `industry.md`, as “do this, see exactly that”, each with where you saw it. What would lose work or send out something wrong comes first. A number the product enforces needs the body that sets it or two sources that agree, or it becomes a setting. At the end, add what works, what works partly and what's missing beside the product they named, and tell them the three gaps they'd hit first.

@@ -35,7 +35,7 @@ Build and try it on copies. Before the first real run, show what it would do and
 ## When someone else takes it over
 
 - From a clean copy, follow only the README until the main job works and the tests run. List any step you couldn't run.
-- Say what's decided, what was assumed, what's pretend, what's known to be wrong and the next useful change. The drawing and the design go with it.
+- Say what's decided, what was assumed, what's pretend, what's known to be wrong and the next useful change. The `.rageship/` folder and the drawing go with it.
 - List every account, address, store and licence with who owns it and who can give access. Leave out passwords, keys and real people's details.
 
 Preparing this doesn't approve sending it, publishing anything or changing who has access.

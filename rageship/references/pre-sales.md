@@ -1,8 +1,19 @@
 # Pre-sales
 
-You leave the top of the drawing. It says what the product is for, what's in this version, what isn't and how they'll know it worked.
+You fill `product.md`. It says what the trouble is, who has it, what's in this version, what isn't and how they'll know it worked.
 
-Work it out from what they wrote. They came to get something built, so guess, say the guess and let them correct it while the work goes on.
+Start from what they wrote. They came to get something built, so fill each line with your best reading and mark the ones you guessed.
+
+## Talk to them
+
+The blanks and the guesses are your questions. Ask up to three at the start, and one in each reply after that, the costliest guess first.
+
+- Ask about something that happened. “What did you do the last time two people turned up for the same one?” gets you more than “What are your requirements?”
+- Put your guess in the question, so “yes” is a full answer. Work out the rest yourself, and never ask what you could look up.
+- Use their words back to them. When an answer surprises you, it changes a page, so change it and say what that does to the product.
+- Ask once. The answer goes on its page with the date.
+
+## What to find out
 
 - **The problem behind the request.** What goes wrong today, how often, what it costs them and who is let down. “I need an app” is a request. “We turned two people away last Saturday” is the problem.
 - **The least that would fix it.** One job, done from start to end, by the people who'd really use it. It has to be quicker than what they do now, or they'll go back to that.

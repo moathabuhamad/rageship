@@ -30,7 +30,7 @@ These sources shaped [RageShip's instructions](../rageship/SKILL.md). Each line 
 
 ## Project notes
 
-- [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) and its [paper](https://arxiv.org/abs/2603.16021) by Jake Van Clief and David McDermott inspired the notes RageShip leaves in a project, in `.rageship/CONTEXT.md`, and giving each fact one home.
+- [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) and its [paper](https://arxiv.org/abs/2603.16021) by Jake Van Clief and David McDermott inspired the folder RageShip fills in each project. A map sends each agent to the few pages its job needs, and each fact has one home.
 - [ICM Architect](https://github.com/RinDig/icm-architect/tree/8bc2f5610d3843b3ffa31a142effe6b6337fef3c) informed the handover test, which runs a clean copy of a project using only its README.
 - [Harness engineering](https://openai.com/index/harness-engineering/) from OpenAI informed keeping what the next session needs inside the project, and a test that stops parts from depending on each other the wrong way.
 - [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) from Anthropic informed running the tests before building on anything, saving after each piece and never dropping a rule's test to make the code smaller.
