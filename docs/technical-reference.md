@@ -213,7 +213,7 @@ CI runs [`scripts/validate.py`](../scripts/validate.py) on every push and pull r
 - Every page in `references/` is linked from `SKILL.md` and from no other installed file.
 - Local Markdown links across the repository resolve.
 
-It doesn't check external links, heading anchors or how an agent behaves. The [trials](https://github.com/moathabuhamad/rageship-evals) look at behavior. They run by hand, outside the installed skill. Read their limits before you quote a result.
+It doesn't check external links, heading anchors or how an agent behaves. The maintainer's trials look at behavior, under [rules set in advance](../evals/protocol.md). Their test files are private and only the results are published. Read [their limits](../evals/protocol.md#what-even-a-pass-cant-show) before you quote one.
 
 ## Install, update and remove
 

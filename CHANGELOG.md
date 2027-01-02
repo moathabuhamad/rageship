@@ -58,7 +58,7 @@
 - Keep a one-page overview of how the product is built, for the next developer or agent. Set up a formatter and linter when a project of several files has none.
 - Review the code before offering a version of several files. Start from a clean copy, read it as the next developer, rehearse a likely change, plant faults and send bad input. Use a reviewer who didn't write it when helpers are available and other people will rely on the product.
 - Save only what a person changed, so an edit from an old screen can't undo someone else's. Mark saved data with its format version.
-- Add three-round trials, builds in two more industries and [code reviews with names hidden](https://github.com/moathabuhamad/rageship-evals/blob/main/results/0.23.0.md), including where RageShip did worse and what the test got wrong.
+- Add three-round trials, builds in two more industries and code reviews with names hidden, including where RageShip did worse and what the test got wrong.
 - Write down the project's code conventions once, so every agent follows the same ones.
 
 ## 0.22.0
@@ -69,7 +69,7 @@
 - Raise assumed business decisions with the creator. An open question that lives only in the notes hasn't been asked.
 - Accept sketches, photos, screenshots and recordings. Give “swarm it”, “zerg it”, “mega cook” and “fire yourself” safe meanings.
 - Limit parallel work. Start with three workers, expand after a clean batch and ask before a larger or paid run.
-- Bring back [behavioral trials](https://github.com/moathabuhamad/rageship-evals) outside the installed skill, with several rounds of feedback in each case. Only first rounds have run so far.
+- Bring back behavioral trials outside the installed skill, with several rounds of feedback in each case. Only first rounds have run so far.
 
 ## 0.21.0
 

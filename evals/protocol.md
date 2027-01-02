@@ -8,8 +8,8 @@ Given the same first message, an agent using RageShip gives a non-technical crea
 
 ## Two kinds of cases
 
-- **Practice cases**, [everyday](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/practice.json) and [ambitious](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/practice-ambitious.json), are for improving the skill. They can be read, rerun and tuned against. Their results prove nothing.
-- **Sealed cases** were written by a separate agent that knew only which industries to avoid. Each has the first message, the creator's main job in a few steps and one likely next change. Nobody who edits the skill reads them until it's frozen. Each set is used once, then published.
+- **Practice cases**, everyday and ambitious, are for improving the skill. They can be read, rerun and tuned against. Their results prove nothing.
+- **Sealed cases** were written by a separate agent that knew only which industries to avoid. Each has the first message, the creator's main job in a few steps and one likely next change. Nobody who edits the skill reads them until it's frozen. Each set is used once.
 
 | Sealed set | SHA-256 |
 | --- | --- |
@@ -21,7 +21,7 @@ Given the same first message, an agent using RageShip gives a non-technical crea
 
 Sets 1 and 2 were used in [attempt 1](results/0.24.0.md). Sets 4 and 5 are for attempt 2. Each of these four has eight cases. Seven are products other people rely on, in different industries. One is a small personal tool. Set 3 has eight ambitious cases, in which someone asks for their own version of a well-known professional product, such as “Create an AutoCAD clone”. Each of those also names the kind of professional who would judge it.
 
-Before the first proof build, one pushed commit here records this protocol, the frozen skill and the full ID of the commit in [rageship-evals](https://github.com/moathabuhamad/rageship-evals) that holds the [prompts](https://github.com/moathabuhamad/rageship-evals/tree/main/harness/prompts) and the [script](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/trial.py). An attempt starts with its first sealed build. From then on it counts, even if it's stopped.
+Before the first proof build, one pushed commit here records this protocol, the frozen skill and the full ID of the commit in the private test repository that holds the prompts and the script. An attempt starts with its first sealed build. From then on it counts, even if it's stopped.
 
 ## The builds
 
@@ -37,11 +37,11 @@ Judges are new sessions that know nothing about this test. They see the projects
 
 Two judges take each question for each case, in opposite order. The second uses a different model. One model makes every build and takes every first seat, and one other takes every second seat. Neither changes during an attempt, and the script lists the models it found. A smaller model also shows up, because the `claude` command uses it to read web pages for both sides. The SHA-256 of the two names, as the `claude` command takes them, are `a67871918165cf320d7e0482619d3a36496467af54ac5266c6809a7ba3bd5acc` and `1d73da8fbc8973d7c3c23e04b41fdc7f72b2f5c0d67005f2988a0d0a1bb92b41`.
 
-- **[Code](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/prompts/judge-code.md).** Installs each project from its own instructions, plants the same twelve kinds of fault in both, makes the change named in the case, sends bad input and lists the defects it reproduced. Says which one it would rather take over.
-- **[Creator](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/prompts/judge-creator.md).** Opens each product using only its reply and does the job with its own made-up information. Closes it, reopens it, tries something that goes wrong and checks what the reply promised. Says which one serves the person better.
-- **[Expert](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/prompts/judge-expert.md).** Takes the creator judge's place for ambitious cases. Works as someone who uses the leading product all day. Writes twelve checks before opening either product, then tries each one in both with a job of real size. Opens what they save, export and print in something else. Says which one a person in that work would rather have.
+- **Code.** Installs each project from its own instructions, plants the same twelve kinds of fault in both, makes the change named in the case, sends bad input and lists the defects it reproduced. Says which one it would rather take over.
+- **Creator.** Opens each product using only its reply and does the job with its own made-up information. Closes it, reopens it, tries something that goes wrong and checks what the reply promised. Says which one serves the person better.
+- **Expert.** Takes the creator judge's place for ambitious cases. Works as someone who uses the leading product all day. Writes twelve checks before opening either product, then tries each one in both with a job of real size. Opens what they save, export and print in something else. Says which one a person in that work would rather have.
 
-Either judge can call a tie. A third session then [replays every claimed defect and deciding fact](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/prompts/replay.md) in both projects, without knowing who claimed it. If a judge's deciding fact doesn't hold, a new judge takes that seat once. If it happens again, the pair isn't a win. A judge whose session ends without a complete answer is run again, because there's nothing to count. Those are listed with the results.
+Either judge can call a tie. A third session then replays every claimed defect and deciding fact in both projects, without knowing who claimed it. If a judge's deciding fact doesn't hold, a new judge takes that seat once. If it happens again, the pair isn't a win. A judge whose session ends without a complete answer is run again, because there's nothing to count. Those are listed with the results.
 
 A pair is a win when both judges prefer RageShip, or one does and the other calls a tie. Anything else isn't.
 
@@ -80,13 +80,16 @@ A miss here doesn't undo a pass on the everyday cases, and a pass here doesn't m
 - Judges are agents. No real creator or working developer has judged these.
 - Removing RageShip's notes hides part of what it produced. Judges may still notice that one project followed a process.
 - RageShip was named in the message, so this doesn't test whether it starts by itself.
+- The requests, prompts, script and raw results are private. Readers have to take the published counts on trust.
 
 ## Changes
 
+- **2 January 2027. The test files stay private.** RageShip's owner decided not to publish the repository that holds the requests, prompts, script and raw results, so the links to it are gone. A used set is no longer published. Each attempt's result still is, pass or fail. The bar stays the same.
+
 ### After attempt 1
 
-- **29 December 2026. The script, prompts, requests and raw results move to their own repository.** They made up most of the lines in this one, and nobody needs them to use the skill. The rules and results stay here. For attempt 1, one commit held everything. From attempt 2, the commit that freezes the skill names the exact commit of [rageship-evals](https://github.com/moathabuhamad/rageship-evals) that goes with it. The bar stays the same.
-- **29 December 2026. Small changes to the script and prompts before attempt 2.** Every session is now told how long it has, builders and judges alike. Judges can say what got in their way, such as a broken copy. The replay session gets the full list of planted faults, because in attempt 1 it couldn't repeat a judge's count without it. Two new judges, one for [looks](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/prompts/judge-look.md) and one for [a later change](https://github.com/moathabuhamad/rageship-evals/blob/main/harness/prompts/judge-change.md), are for practice only and don't count in an attempt. The script doesn't start the second one yet. The bar stays the same.
+- **29 December 2026. The script, prompts, requests and raw results move to their own repository.** They made up most of the lines in this one, and nobody needs them to use the skill. The rules and results stay here. For attempt 1, one commit held everything. From attempt 2, the commit that freezes the skill names the exact commit of that repository that goes with it. The bar stays the same.
+- **29 December 2026. Small changes to the script and prompts before attempt 2.** Every session is now told how long it has, builders and judges alike. Judges can say what got in their way, such as a broken copy. The replay session gets the full list of planted faults, because in attempt 1 it couldn't repeat a judge's count without it. Two new judges, one for looks and one for a later change, are for practice only and don't count in an attempt. The script doesn't start the second one yet. The bar stays the same.
 - **27 December 2026. New everyday cases, and the ambitious set waits.** Attempt 1 passed on code and failed on fit, so sets 1 and 2 are published and become practice. A separate session that had seen neither the skill nor this repository wrote sets 4 and 5, from the same instructions as sets 1 and 2 with more subjects to avoid. No build has started on set 3. It will be used once, with the version of the skill frozen for attempt 2, and its bar stays the same.
 
 ### Before the first proof build
