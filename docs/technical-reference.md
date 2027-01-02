@@ -224,7 +224,7 @@ It doesn't check external links, heading anchors or how an agent behaves. The [t
 
 Follow the [installation steps](../README.md#install). For a fresh Claude Code project, create `.claude/skills/` first. Some CLI versions skip the Claude Code link without it, even if Codex installs.
 
-**Check each host separately.** From each path above, confirm that `SKILL.md` and the nine files in `references/` and the five in `assets/project-folder/` are readable. The Claude Code folder may link to the shared copy. Reopen the project if the agent doesn't see the skill. Then type `$rageship` in Codex or `/rageship` in Claude Code and ask it to explain the difference between Try and Keep without changing any files. Hosts differ in how they match a request to a skill, so call it by name the first time.
+**Check each host separately.** From each path above, confirm that `SKILL.md`, the nine files in `references/` and the five in `assets/project-folder/` are readable. The Claude Code folder may link to the shared copy. Reopen the project if the agent doesn't see the skill. Then type `$rageship` in Codex or `/rageship` in Claude Code and ask it to explain the difference between Try and Keep without changing any files. Hosts differ in how they match a request to a skill, so call it by name the first time.
 
 | Installed with | Update this project | Remove from this project |
 | --- | --- | --- |
@@ -235,4 +235,4 @@ If files from an older version are still there after an update, delete the insta
 
 To see your version, read `metadata.version` in the installed `SKILL.md` and compare it with the [changelog](../CHANGELOG.md).
 
-Removing the skill leaves the README, the `.rageship/` folder and the line in the agent instructions. They're plain text and stay readable. Delete the line too, because it points to a skill that's gone.
+Removing the skill leaves the README, `Drawing.html`, the `.rageship/` folder and the RageShip block in the agent instructions. They stay readable. Take the first line out of the block, because it points to a skill that's gone. The rest still sends an agent to the folder.
